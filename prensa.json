@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-11-28T18:08:45Z",
+ "actualizado": "2026-11-28T22:08:43Z",
  "items": [
+  {
+   "t": "El ahorro como factor de resiliencia",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261128/11695976/ahorro-factor-resiliencia.html",
+   "f": "2026-11-28T20:05:52Z",
+   "c": "general"
+  },
+  {
+   "t": "El riesgo que no cabe en Excel",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261128/11695954/riesgo-excel.html",
+   "f": "2026-11-28T20:04:53Z",
+   "c": "general"
+  },
   {
    "t": "Vivienda asume que no tiene competencias para crear un registro de viviendas vacías por tumbar el TS el de pisos turísticos",
    "m": "20minutos",
@@ -42,20 +56,6 @@
    "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-propuestas-economicas-29n-propone-cada-partido-vivienda-impuestos-pensiones-empleo-energia-turismo-20261128085954.html",
    "f": "2026-11-28T07:59:54Z",
    "c": "pensiones"
-  },
-  {
-   "t": "Renfe fue advertida hace un año del desgaste de las ruedas de sus trenes",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/11/28/6b09cebbe9cf4a055a8b457a.html",
-   "f": "2026-11-28T06:35:11Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Trump resucita la guerra comercial contra China: una ofensiva de aranceles y chips que golpea también a sus aliados asiáticos",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/macroeconomia/2026/11/28/6b080af9fc6c833c0c8b45a9.html",
-   "f": "2026-11-28T06:18:25Z",
-   "c": "tecnologia"
   }
  ]
 }
