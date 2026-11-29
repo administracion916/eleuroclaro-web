@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T06:09:11Z",
+ "actualizado": "2026-11-29T08:09:07Z",
  "items": [
   {
    "t": "La segunda ola de renovables en Catalunya",
@@ -23,6 +23,20 @@
    "c": "transporte"
   },
   {
+   "t": "Los bonos de los gigantes tecnológicos, más rentabilidad y un riesgo que cala en todo el mercado",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/los-bonos-de-los-gigantes-tecnologicos-mas-rentabilidad-y-un-riesgo-que-cala-en-todo-el-mercado.html",
+   "f": "2026-11-29T04:30:00Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Prosus: las inversiones y la IA dan soporte a la recuperación desde mínimos en Bolsa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/prosus-las-inversiones-y-la-ia-dan-soporte-a-la-recuperacion-desde-minimos-en-bolsa.html",
+   "f": "2026-11-29T04:30:00Z",
+   "c": "tecnologia"
+  },
+  {
    "t": "De qué sirve tener a españoles en el corazón del poder económico europeo",
    "m": "El País",
    "u": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
@@ -41,20 +55,6 @@
    "m": "El País",
    "u": "https://elpais.com/economia/negocios/2026-11-29/ir-a-votar-es-solo-el-primer-paso.html",
    "f": "2026-11-29T04:30:00Z",
-   "c": "general"
-  },
-  {
-   "t": "Las grandes tecnológicas pierden billones en Bolsa ¿Acabará Trump comprando sus acciones?",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-grandes-tecnologicas-pierden-billones-bolsa-acabara-trump-comprando-sus-acciones_7066798_0.html",
-   "f": "2026-11-29T04:00:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "¿Se está quedando Arabia Saudí sin dinero?",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/se-esta-quedando-arabia-saudi-sin-dinero_7066789_0.html",
-   "f": "2026-11-29T04:00:00Z",
    "c": "general"
   }
  ]
