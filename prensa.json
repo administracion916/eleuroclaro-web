@@ -1,12 +1,33 @@
 {
- "actualizado": "2026-11-29T16:09:16Z",
+ "actualizado": "2026-11-29T18:09:16Z",
  "items": [
   {
-   "t": "First Citizens asumirá todas las sucursales de United Fidelity tras su quiebra",
+   "t": "Alfonso Muñoz, funcionario de la Seguridad Social: \"Que las pensiones se revaloricen ya en enero dependerá de la rapidez a la que se forme gobierno\"",
    "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/first-citizens-asumira-todas-las-sucursales-united-fidelity-tras-su-quiebra_7067252_0.html",
-   "f": "2026-11-29T15:45:54Z",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alfonso-munoz-funcionario-seguridad-social-que-las-pensiones-se-revaloricen-ya-enero-dependera-rapidez-que-se-forme-gobierno_7067277_0.html",
+   "f": "2026-11-29T17:48:43Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "Se dispara la participación en Madrid, Cataluña y País Vasco con subidas de más de 16 puntos a las 18 h",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/nacional/se-dispara-participacion-madrid-cataluna-pais-vasco-con-subidas-mas-16-puntos-las-18-h_7067268_0.html",
+   "f": "2026-11-29T17:39:47Z",
    "c": "general"
+  },
+  {
+   "t": "La OPEP+ mantendrá la oferta de petróleo en el arranque de 2027 por la elevada incertidumbre",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/opep-mantendra-oferta-petroleo-arranque-2027-por-elevada-incertidumbre_7067264_0.html",
+   "f": "2026-11-29T16:59:15Z",
+   "c": "energia"
+  },
+  {
+   "t": "La OPEP+ acuerda mantener la producción de petróleo a principios del 2027",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261129/11696306/opep-produccion-petroleo-2027.html",
+   "f": "2026-11-29T15:52:10Z",
+   "c": "energia"
   },
   {
    "t": "Doce chefs europeos con estrella Michelin aspiran a conquistar el título de Chef Balfegó 2026",
@@ -14,13 +35,6 @@
    "u": "https://www.europapress.es/economia/noticia-doce-chefs-europeos-estrella-michelin-aspiran-conquistar-titulo-chef-balfego-2026-20261129111049.html",
    "f": "2026-11-29T10:10:49Z",
    "c": "general"
-  },
-  {
-   "t": "El Supremo obliga a una pensionista a devolver 2.800 euros al INSS tras rescatar un plan de pensiones de 14.300 euros",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/supremo-obliga-una-pensionista-devolver-2-800-euros-inss-tras-rescatar-un-plan-pensiones-14-300-euros_7066950_0.html",
-   "f": "2026-11-29T09:03:20Z",
-   "c": "pensiones"
   },
   {
    "t": "La segunda ola de renovables en Catalunya",
@@ -37,23 +51,9 @@
    "c": "general"
   },
   {
-   "t": "Las pequeñas aerolíneas se llevan el peor golpe de la crisis del queroseno",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261129/11695859/pequenas-aerolineas-llevan-peor-golpe-crisis-queroseno.html",
-   "f": "2026-11-29T05:00:00Z",
-   "c": "transporte"
-  },
-  {
    "t": "Los bonos de los gigantes tecnológicos, más rentabilidad y un riesgo que cala en todo el mercado",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/los-bonos-de-los-gigantes-tecnologicos-mas-rentabilidad-y-un-riesgo-que-cala-en-todo-el-mercado.html",
-   "f": "2026-11-29T04:30:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Prosus: las inversiones y la IA dan soporte a la recuperación desde mínimos en Bolsa",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/prosus-las-inversiones-y-la-ia-dan-soporte-a-la-recuperacion-desde-minimos-en-bolsa.html",
    "f": "2026-11-29T04:30:00Z",
    "c": "tecnologia"
   }
