@@ -1,18 +1,46 @@
 {
- "actualizado": "2026-11-28T22:08:43Z",
+ "actualizado": "2026-11-29T03:08:01Z",
  "items": [
   {
-   "t": "El ahorro como factor de resiliencia",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261128/11695976/ahorro-factor-resiliencia.html",
-   "f": "2026-11-28T20:05:52Z",
+   "t": "Del \"infalible\" sistema eléctrico español a una red al límite y un 'milagro' renovable que no llega al recibo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/11/28/6b087459e9cf4a3f3c8b457b.html",
+   "f": "2026-11-29T01:10:42Z",
+   "c": "energia"
+  },
+  {
+   "t": "Hernández de Cos, un \"milagro político\" y el primer español en llegar a la cima de la política económica europea",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/macroeconomia/2026/11/29/6b09a69a21efa0e7208b4573.html",
+   "f": "2026-11-29T00:26:23Z",
    "c": "general"
   },
   {
-   "t": "El riesgo que no cabe en Excel",
+   "t": "Nvidia: el banco central de la IA",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261128/11695954/riesgo-excel.html",
-   "f": "2026-11-28T20:04:53Z",
+   "u": "https://www.lavanguardia.com/economia/20261129/11695855/nvidia-banco-central-ia.html",
+   "f": "2026-11-28T23:27:40Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Las pequeñas aerolíneas se llevan el peor golpe de la crisis del queroseno",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261129/11695859/pequenas-aerolineas-llevan-peor-golpe-crisis-queroseno.html",
+   "f": "2026-11-28T23:05:00Z",
+   "c": "transporte"
+  },
+  {
+   "t": "GTA: una lección de disciplina",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261129/11695852/gta-leccion-disciplina.html",
+   "f": "2026-11-28T23:05:00Z",
+   "c": "general"
+  },
+  {
+   "t": "Este 'tecnobro' quiere ser líder en la producción de monos para experimentos",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/macroeconomia/2026/11/29/6b09b95fe4d4d8942a8b459e.html",
+   "f": "2026-11-28T23:02:45Z",
    "c": "general"
   },
   {
@@ -28,34 +56,6 @@
    "u": "https://elpais.com/economia/negocios/2026-11-28/nike-la-cronica-de-una-crisis-a-camara-lenta-asi-es-su-plan-para-recuperar-la-leyenda-de-la-victoria.html",
    "f": "2026-11-28T16:30:00Z",
    "c": "general"
-  },
-  {
-   "t": "Los españoles que viven en pisos superan en 16 puntos la media europea",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-espanoles-que-viven-pisos-superan-16-puntos-media-europea_7067069_0.html",
-   "f": "2026-11-28T15:45:33Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "Cambios para jubilarse en 2027: habrá que tener 67 años o una carrera laboral de 38 años y medio para cobrar el 100% de la pensión",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cambios-para-jubilarse-2027-habra-que-tener-67-anos-una-carrera-laboral-38-anos-medio-para-cobrar-100-pension_7066947_0.html",
-   "f": "2026-11-28T13:21:29Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "Corea del Sur inicia las obras del “mayor centro de datos” de Asia",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261128/11695664/corea-sur-inicia-obras-mayor-centro-datos-asia.html",
-   "f": "2026-11-28T08:07:26Z",
-   "c": "general"
-  },
-  {
-   "t": "Propuestas económicas 29N: qué propone cada partido sobre vivienda, impuestos, pensiones, empleo, energía y turismo",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-propuestas-economicas-29n-propone-cada-partido-vivienda-impuestos-pensiones-empleo-energia-turismo-20261128085954.html",
-   "f": "2026-11-28T07:59:54Z",
-   "c": "pensiones"
   }
  ]
 }
