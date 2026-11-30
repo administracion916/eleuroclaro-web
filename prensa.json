@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-11-30T10:09:33Z",
+ "actualizado": "2026-11-30T12:09:15Z",
  "items": [
   {
-   "t": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-   "m": "El País",
-   "u": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
-   "f": "2026-11-30T10:04:30Z",
-   "c": "general"
-  },
-  {
-   "t": "Precio del aceite de oliva virgen extra desde hoy, lunes, 30 de noviembre de 2026, en los supermercados: cuánto cuesta en Mercadona, Carrefour o Alcampo",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d272fe4d4d81c448b4582.html",
-   "f": "2026-11-30T09:51:59Z",
-   "c": "precios"
-  },
-  {
-   "t": "Un avión que iba de Melbourne a Dallas regresa a Australia después de cuatro horas de vuelo tras encontrar restos de la aeronave en la pista",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d43f4fc6c8312428b4575.html",
-   "f": "2026-11-30T09:44:21Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El Ibex recibe el resultado electoral con un alza moderada, similar a la del resto de Europa",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-11-30T09:44:17Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Los españoles prevén gastar 667 euros en regalos esta Navidad, según un estudio de Shein",
+   "t": "El Euríbor cierra noviembre en el 3,314%, su valor más alto desde julio de 2024",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-espanoles-preven-gastar-667-euros-regalos-navidad-estudio-shein-20261130104112.html",
-   "f": "2026-11-30T09:41:12Z",
-   "c": "general"
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-euribor-cierra-noviembre-3314-valor-mas-alto-julio-2024-20261130125839.html",
+   "f": "2026-11-30T11:58:39Z",
+   "c": "tipos"
   },
   {
-   "t": "El superávit por cuenta corriente baja un 36% en septiembre a 2.900 millones pese a la mejora del turismo",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-superavit-cuenta-corriente-baja-36-septiembre-2900-millones-pese-mejora-turismo-20261130103839.html",
-   "f": "2026-11-30T09:38:39Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Álvarez (UGT) admite que le \"preocupa todo\" de un Gobierno PP-Vox y pide saber si mantendrán reformas",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/laboral-00346/noticia-alvarez-ugt-admite-le-preocupa-todo-gobierno-pp-vox-pide-saber-si-mantendran-reformas-20261130103828.html",
-   "f": "2026-11-30T09:38:28Z",
+   "t": "La Seguridad Social paga hasta el 100% del sueldo a los padres que reduzcan su jornada para cuidar de un hijo con cáncer o una enfermedad grave",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/11/30/seguridad-social-paga-100-sueldo-padres-reduzcan-jornada-cuidar-hijo-cancer-enfermedad-grave.html",
+   "f": "2026-11-30T11:57:10Z",
    "c": "empleo"
   },
   {
-   "t": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
-   "f": "2026-11-30T09:21:49Z",
+   "t": "SpaceX y Tesla se acercan a una fusión para consolidar el imperio de Musk",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d60eefdddff882b8b4596.html",
+   "f": "2026-11-30T11:54:05Z",
    "c": "empresas"
+  },
+  {
+   "t": "Berkley se dispara un 7% en Bolsa tras el resultado electoral",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/berkley-se-dispara-un-7-en-bolsa-tras-el-resultado-electoral.html",
+   "f": "2026-11-30T11:51:13Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Los bancos de inversión y grandes firmas de análisis piden \"cautela\" fiscal a un gobierno de PP y Vox",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-bancos-inversion-grandes-firmas-analisis-piden-cautela-fiscal-un-gobierno-pp-vox_7067550_0.html",
+   "f": "2026-11-30T11:43:59Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Cambios en el precio del tabaco este 30 de noviembre de 2026: Chesterfield y Marlboro, entre las marcas afectadas",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d5e10fc6c837a4f8b4598.html",
+   "f": "2026-11-30T11:41:58Z",
+   "c": "precios"
+  },
+  {
+   "t": "El euríbor toca máximos de 2024 tras subir al 3,314% en noviembre",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-11-30/el-euribor-toca-maximos-de-2024-tras-subir-al-3314-en-noviembre.html",
+   "f": "2026-11-30T11:39:17Z",
+   "c": "tipos"
+  },
+  {
+   "t": "CEOE y CEPYME ofrecen diálogo y colaboración al próximo Gobierno de PP- Vox",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ceoe-cepyme-ofrecen-dialogo-colaboracion-proximo-gobierno-pp-vox_7067547_0.html",
+   "f": "2026-11-30T11:31:59Z",
+   "c": "general"
   }
  ]
 }
