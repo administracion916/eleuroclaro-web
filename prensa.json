@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-11-30T14:10:00Z",
+ "actualizado": "2026-11-30T16:09:48Z",
  "items": [
+  {
+   "t": "Nvidia refuerza sus programas de control de exportaciones y seguridad nacional para supervisar sus chips",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-nvidia-refuerza-programas-control-exportaciones-seguridad-nacional-supervisar-chips-20261130165713.html",
+   "f": "2026-11-30T15:57:13Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Los propietarios catalanes piden al futuro Gobierno de Feijóo derogar la ley de Vivienda",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261130/11697240/propietarios-catalanes-piden-futuro-gobierno-feijoo-derogar-ley-vivienda.html",
+   "f": "2026-11-30T15:16:42Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Occident eleva al 3,5% la rentabilidad garantizada de sus seguros de ahorro",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-11-30/occident-eleva-al-35-la-rentabilidad-garantizada-de-sus-seguros-de-ahorro.html",
+   "f": "2026-11-30T15:12:31Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Energéticas e IA serán los sectores del Ibex beneficiados tras las elecciones, según los inversores",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261130/11697211/energeticas-ia-seran-sectores-ibex-beneficiados-elecciones-inversores.html",
+   "f": "2026-11-30T14:17:33Z",
+   "c": "energia"
+  },
+  {
+   "t": "Garamendi ve lógica la marcha de Sánchez, felicita a Feijóo y alaba su mensaje de \"gobernar para todos\"",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/laboral-00346/noticia-garamendi-ve-logica-marcha-sanchez-felicita-feijoo-alaba-mensaje-gobernar-todos-20261130150320.html",
+   "f": "2026-11-30T14:03:20Z",
+   "c": "general"
+  },
+  {
+   "t": "Los bancos españoles, entre los más beneficiados del Ibex 35 de un gobierno de PP y Vox",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/bancos-beneficiados-gobierno-pp-vox_7067579_0.html",
+   "f": "2026-11-30T13:58:10Z",
+   "c": "bancos"
+  },
+  {
+   "t": "El déficit público baja al 1,22% del PIB hasta septiembre, pero el del Estado crece al 1,57% hasta octubre",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deficit-publico-baja-122-pib-septiembre-estado-crece-157-octubre-20261130145221.html",
+   "f": "2026-11-30T13:52:21Z",
+   "c": "impuestos"
+  },
   {
    "t": "Euríbor hoy, lunes 30 de noviembre: cierra el mes con un nuevo récord al alza",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/2026/11/30/6b0d5e40e9cf4aa92e8b459a.html",
    "f": "2026-11-30T13:15:26Z",
    "c": "tipos"
-  },
-  {
-   "t": "Foment pide a Feijóo como ganador de las elecciones mejoras sobre productividad",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261130/11697165/foment-pide-feijoo-ganador-elecciones-mejoras-sobre-productividad.html",
-   "f": "2026-11-30T13:04:08Z",
-   "c": "economia"
-  },
-  {
-   "t": "Palladium abrirá en la calle Gran Vía su tercer hotel de la marca Only You en Madrid",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-11-30/palladium-abrira-en-la-calle-gran-via-su-tercer-hotel-de-la-marca-only-you-en-madrid.html",
-   "f": "2026-11-30T12:58:01Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Adif informa de retrasos en la línea Madrid-Barcelona por una incidencia en la infraestructura",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/transportes-00343/noticia-adif-informa-retrasos-linea-madrid-barcelona-incidencia-infraestructura-20261130135402.html",
-   "f": "2026-11-30T12:54:02Z",
-   "c": "general"
-  },
-  {
-   "t": "Un avión que iba de Melbourne a Dallas regresa a Australia después de cuatro horas de vuelo tras encontrar piezas de la aeronave en la pista",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d43f4fc6c8312428b4575.html",
-   "f": "2026-11-30T12:38:59Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El Ibex recibe el resultado electoral con un alza moderada, similar a la del resto de Europa",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-11-30T12:31:18Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El Euribor marca máximos desde el 2024 y llega al 3,314% en noviembre",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261130/11697096/euribor-marca-maximos-2024-llega-3-314-noviembre.html",
-   "f": "2026-11-30T12:24:51Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Las bajas médicas cambian desde mañana: estas son las nuevas situaciones que cubrirá la Seguridad Social",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d5a23fdddfff92f8b45aa.html",
-   "f": "2026-11-30T12:20:11Z",
-   "c": "empleo"
   }
  ]
 }
