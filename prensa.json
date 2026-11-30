@@ -1,11 +1,39 @@
 {
- "actualizado": "2026-11-30T06:09:10Z",
+ "actualizado": "2026-11-30T08:09:25Z",
  "items": [
   {
-   "t": "Las Bolsas prolongan las ganancias al calor de la IA",
+   "t": "La Bolsa celebra el resultado electoral: el Ibex sube más del 1% y supera los 19.600 puntos",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-11-30T05:30:32Z",
+   "f": "2026-11-30T08:08:23Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Arteche invertirá 190 millones de 2027 a 2029 con el compromiso de un ‘pay out’ del 30%",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-11-30/arteche-invertira-190-millones-de-2027-a-2029-con-el-compromiso-de-un-pay-out-del-30.html",
+   "f": "2026-11-30T07:44:33Z",
+   "c": "empresas"
+  },
+  {
+   "t": "UGT felicita a Feijóo y ofrece \"plena disposición\" al nuevo Gobierno para negociar acuerdos sociales",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/laboral-00346/noticia-ugt-felicita-feijoo-ofrece-plena-disposicion-nuevo-gobierno-negociar-acuerdos-sociales-20261130083238.html",
+   "f": "2026-11-30T07:32:38Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Amortizar anticipadamente la hipoteca, comprar un coche eléctrico... Los 10 consejos de la OCU para ahorrar en la próxima declaración de la Renta",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/consejos-ocu-ahorrar-proxima-declaracion-renta_7064279_0.html",
+   "f": "2026-11-30T06:44:08Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Trump dice que Huang es \"el mejor de la historia\" y que Nvidia \"no sería la misma\" sin él",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/11/30/6b0d168fe4d4d818538b457a.html",
+   "f": "2026-11-30T06:24:20Z",
    "c": "tecnologia"
   },
   {
@@ -28,34 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261130/11696320/espana-deficit-548-000-plazas-residencias-estudiantes.html",
    "f": "2026-11-30T05:00:00Z",
    "c": "impuestos"
-  },
-  {
-   "t": "Políticas públicas sin actualizar",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261130/11696318/politicas-publicas-actualizar.html",
-   "f": "2026-11-30T05:00:00Z",
-   "c": "general"
-  },
-  {
-   "t": "Estos son los valores que se pueden ver impulsados por un Gobierno del PP y Vox",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/estos-son-los-valores-que-se-pueden-ver-impulsados-por-un-gobierno-del-pp-y-vox.html",
-   "f": "2026-11-30T04:30:00Z",
-   "c": "general"
-  },
-  {
-   "t": "El precio de rechazar a un paciente de VIH en las clínicas de estética",
-   "m": "El País",
-   "u": "https://elpais.com/economia/negocios/2026-11-30/el-precio-de-rechazar-a-un-paciente-de-vih-en-las-clinicas-de-estetica.html",
-   "f": "2026-11-30T04:30:00Z",
-   "c": "precios"
-  },
-  {
-   "t": "O te compro una casa o te visto de luto",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/o-te-compro-una-casa-o-te-visto-de-luto.html",
-   "f": "2026-11-30T04:25:00Z",
-   "c": "general"
   }
  ]
 }
