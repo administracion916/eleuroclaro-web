@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-11-30T08:09:25Z",
+ "actualizado": "2026-11-30T10:09:33Z",
  "items": [
   {
-   "t": "La Bolsa celebra el resultado electoral: el Ibex sube más del 1% y supera los 19.600 puntos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-11-30T08:08:23Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Arteche invertirá 190 millones de 2027 a 2029 con el compromiso de un ‘pay out’ del 30%",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-11-30/arteche-invertira-190-millones-de-2027-a-2029-con-el-compromiso-de-un-pay-out-del-30.html",
-   "f": "2026-11-30T07:44:33Z",
-   "c": "empresas"
-  },
-  {
-   "t": "UGT felicita a Feijóo y ofrece \"plena disposición\" al nuevo Gobierno para negociar acuerdos sociales",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/laboral-00346/noticia-ugt-felicita-feijoo-ofrece-plena-disposicion-nuevo-gobierno-negociar-acuerdos-sociales-20261130083238.html",
-   "f": "2026-11-30T07:32:38Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Amortizar anticipadamente la hipoteca, comprar un coche eléctrico... Los 10 consejos de la OCU para ahorrar en la próxima declaración de la Renta",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/consejos-ocu-ahorrar-proxima-declaracion-renta_7064279_0.html",
-   "f": "2026-11-30T06:44:08Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Trump dice que Huang es \"el mejor de la historia\" y que Nvidia \"no sería la misma\" sin él",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/11/30/6b0d168fe4d4d818538b457a.html",
-   "f": "2026-11-30T06:24:20Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Telefónica subirá sus tarifas un 3,2% en enero, por debajo de la inflación y del incremento del año anterior",
+   "t": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
    "m": "El País",
-   "u": "https://elpais.com/economia/2026-11-30/telefonica-subira-sus-tarifas-un-32-en-enero-por-debajo-de-la-inflacion-y-de-los-incrementos-del-ano-anterior.html",
-   "f": "2026-11-30T05:00:00Z",
-   "c": "precios"
-  },
-  {
-   "t": "La innovación española se estanca a pesar de las ayudas Next Generation",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261130/11696329/innovacion-espanola-estanca-pesar-ayudas-next-generation.html",
-   "f": "2026-11-30T05:00:00Z",
+   "u": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
+   "f": "2026-11-30T10:04:30Z",
    "c": "general"
   },
   {
-   "t": "España tiene un déficit de 548.000 plazas de residencias de estudiantes",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261130/11696320/espana-deficit-548-000-plazas-residencias-estudiantes.html",
-   "f": "2026-11-30T05:00:00Z",
-   "c": "impuestos"
+   "t": "Precio del aceite de oliva virgen extra desde hoy, lunes, 30 de noviembre de 2026, en los supermercados: cuánto cuesta en Mercadona, Carrefour o Alcampo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d272fe4d4d81c448b4582.html",
+   "f": "2026-11-30T09:51:59Z",
+   "c": "precios"
+  },
+  {
+   "t": "Un avión que iba de Melbourne a Dallas regresa a Australia después de cuatro horas de vuelo tras encontrar restos de la aeronave en la pista",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d43f4fc6c8312428b4575.html",
+   "f": "2026-11-30T09:44:21Z",
+   "c": "transporte"
+  },
+  {
+   "t": "El Ibex recibe el resultado electoral con un alza moderada, similar a la del resto de Europa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-11-30T09:44:17Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Los españoles prevén gastar 667 euros en regalos esta Navidad, según un estudio de Shein",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-espanoles-preven-gastar-667-euros-regalos-navidad-estudio-shein-20261130104112.html",
+   "f": "2026-11-30T09:41:12Z",
+   "c": "general"
+  },
+  {
+   "t": "El superávit por cuenta corriente baja un 36% en septiembre a 2.900 millones pese a la mejora del turismo",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-superavit-cuenta-corriente-baja-36-septiembre-2900-millones-pese-mejora-turismo-20261130103839.html",
+   "f": "2026-11-30T09:38:39Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Álvarez (UGT) admite que le \"preocupa todo\" de un Gobierno PP-Vox y pide saber si mantendrán reformas",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/laboral-00346/noticia-alvarez-ugt-admite-le-preocupa-todo-gobierno-pp-vox-pide-saber-si-mantendran-reformas-20261130103828.html",
+   "f": "2026-11-30T09:38:28Z",
+   "c": "empleo"
+  },
+  {
+   "t": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
+   "f": "2026-11-30T09:21:49Z",
+   "c": "empresas"
   }
  ]
 }
