@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-11-30T17:14:29Z",
+ "actualizado": "2026-11-30T20:10:04Z",
  "items": [
   {
-   "t": "El Ibex 35 ignora la victoria de PP-Vox en el 29N y cierra plano al borde de los 19.400 puntos",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-ignora-victoria-pp-vox-29n-cierra-plano-borde-19400-puntos-20261130181031.html",
-   "f": "2026-11-30T17:10:31Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
-   "f": "2026-11-30T17:09:16Z",
-   "c": "comercio"
-  },
-  {
-   "t": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
-   "f": "2026-11-30T17:07:10Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "El Ibex recoge con frialdad el resultado electoral",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-11-30T16:56:08Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
-   "f": "2026-11-30T16:54:16Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "La UE celebra la victoria de Feijóo con recelo sobre la irrupción de Vox",
+   "t": "Bruselas da luz verde parcial al último pago a España de fondos europeos",
    "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/11/30/ue-celebra-victoria-feijoo-recelo-sobre-irrupcion-vox.html",
-   "f": "2026-11-30T16:51:29Z",
-   "c": "comercio"
+   "u": "https://www.expansion.com/economia/2026/11/30/bruselas-da-luz-verde-parcial-ultimo-pago-espana-fondos-europeos.html",
+   "f": "2026-11-30T19:40:35Z",
+   "c": "energia"
   },
   {
-   "t": "Indra sube un 2% tras la victoria del PP y la previsión de aumento del gasto en defensa",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-indra-sube-victoria-pp-prevision-aumento-gasto-defensa-20261130174705.html",
-   "f": "2026-11-30T16:47:05Z",
-   "c": "economia"
+   "t": "El sector turístico reclama ser una prioridad en la política de Estado",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261130/11697445/sector-turistico-reclama-prioridad-politica.html",
+   "f": "2026-11-30T19:20:31Z",
+   "c": "transporte"
   },
   {
-   "t": "El 'Black Friday' abarrota las tiendas con el gasto por compra a la baja en 30,25 euros",
+   "t": "Iberdrola invertirá 14.500 millones en redes de distribución eléctrica en Reino Unido entre 2028 y 2033",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/iberdrola-invertira-14-500-millones-redes-distribucion-electrica-reino-unido-entre-2028-2033_7067837_0.html",
+   "f": "2026-11-30T18:53:17Z",
+   "c": "energia"
+  },
+  {
+   "t": "El Gobierno salva su normativa para regular los 'vapers' y bolsas de nicotinas, que entra en vigor mañana: ¿qué normas cambia y cómo afecta a los…",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/11/30/6b0d8e86e9cf4ae2038b45ac.html",
-   "f": "2026-11-30T16:39:57Z",
+   "u": "https://www.elmundo.es/economia/empresas/2026/11/30/6b0dafb1fdddff596a8b45ac.html",
+   "f": "2026-11-30T18:32:48Z",
    "c": "general"
+  },
+  {
+   "t": "Cox apuesta por Perú y prevé cerrar nuevos contratos por 150 millones de dólares",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-11-30/cox-apuesta-por-peru-y-preve-cerrar-nuevos-contratos-por-150-millones-de-dolares.html",
+   "f": "2026-11-30T18:17:23Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Tabaqueras y el sector del vapeo salen en tromba contra el Gobierno por la limitación a los sabores en los vapeadores",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-11-30/tabaqueras-y-el-sector-del-vapeo-salen-en-tromba-contra-el-gobierno-por-la-limitacion-a-los-sabores-en-los-vapeadores.html",
+   "f": "2026-11-30T18:04:33Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Lagarde se despide de la Eurocámara pidiendo a la UE que actúe unida ante la creciente competencia geoeconómica",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-11-30/lagarde-se-despide-de-la-eurocamara-pidiendo-a-la-ue-que-actue-unida-ante-la-creciente-competencia-geoeconomica.html",
+   "f": "2026-11-30T17:33:41Z",
+   "c": "tipos"
+  },
+  {
+   "t": "La UE resta a España 627 millones de fondos europeos por los interinos y avala un desembolso final con 7 hitos en cuarentena",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-resta-espana-627-millones-fondos-europeos-por-los-interinos-aprueba-un-desembolso-final-con-siete-hitos-cuarentena_7067800_0.html",
+   "f": "2026-11-30T17:29:06Z",
+   "c": "comercio"
   }
  ]
 }
