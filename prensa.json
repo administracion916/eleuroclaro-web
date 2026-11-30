@@ -1,33 +1,54 @@
 {
- "actualizado": "2026-11-29T22:09:22Z",
+ "actualizado": "2026-11-30T03:35:59Z",
  "items": [
   {
-   "t": "El PP gana las elecciones y suma mayoría absoluta con Vox",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/nacional/elecciones-generales-2026-resultados-directo-escrutinio-voto-ganador-participacion-reacciones-ultima-hora-29n_7067135_6.html",
-   "f": "2026-11-29T19:58:31Z",
+   "t": "La natalidad en España, encallada ante una crianza hasta un 30% más cara: \"Por ayuda económica no te planteas ser madre, son prácticamente inexistentes\"",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/11/30/6b096462fdddff65498b45ba.html",
+   "f": "2026-11-30T01:21:03Z",
    "c": "general"
   },
   {
-   "t": "Pensiones 2027: quiénes recibirán una subida por encima del IPC en España",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/11/29/pensiones-2027-quienes-recibiran-subida-encima-ipc-espana.html",
-   "f": "2026-11-29T18:21:37Z",
-   "c": "pensiones"
+   "t": "De Fainé a Beatriz Corredor, los ganadores y perdedores en el Ibex tras la victoria de PP y Vox",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/11/30/6b0c9010e85eceb27d8b4593.html",
+   "f": "2026-11-30T01:20:57Z",
+   "c": "empresas"
   },
   {
-   "t": "Pensión de viudedad en 2027: cuánto subirá por el IPC a partir de enero en España",
+   "t": "España lidia con tres baterías de aranceles estadounidenses",
    "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/11/29/pension-viudedad-2027-cuanto-subira-ipc-partir-enero-espana.html",
-   "f": "2026-11-29T18:17:05Z",
-   "c": "pensiones"
+   "u": "https://www.expansion.com/economia/2026/11/30/espana-lidia-tres-baterias-aranceles-estadounidenses.html",
+   "f": "2026-11-30T00:11:44Z",
+   "c": "comercio"
   },
   {
-   "t": "Pensión máxima en 2026 y 2027: quién cobra 3.359,60 euros, cuánto subirá y cuánto hay que cotizar",
+   "t": "El 54,8% de la población ya usa la IA generativa, con un crecimiento de 17 puntos en 2026 y un uso orientado al empleo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/macroeconomia/2026/11/30/6b09aca2e9cf4a66718b457c.html",
+   "f": "2026-11-29T23:32:06Z",
+   "c": "empleo"
+  },
+  {
+   "t": "El PP gana en Madrid y avanza hasta los 17 escaños",
    "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/11/29/pension-maxima-2026-2027-cobra-3-359-60-euros-cuanto-subira-cuanto-hay-cotizar.html",
-   "f": "2026-11-29T18:16:22Z",
-   "c": "pensiones"
+   "u": "https://www.expansion.com/economia/2026/11/30/pp-gana-madrid-avanza-17-escanos.html",
+   "f": "2026-11-29T23:29:06Z",
+   "c": "general"
+  },
+  {
+   "t": "Vox avanza a los 52 escaños y será llave para La Moncloa",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/11/30/vox-avanza-52-escanos-sera-llave-moncloa.html",
+   "f": "2026-11-29T23:19:39Z",
+   "c": "general"
+  },
+  {
+   "t": "España vota cambio en unas elecciones generales con una participación histórica",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/nacional/espana-vota-cambio-unas-elecciones-generales-con-una-participacion-historica_7067349_0.html",
+   "f": "2026-11-29T22:07:56Z",
+   "c": "general"
   },
   {
    "t": "Alfonso Muñoz, funcionario de la Seguridad Social: \"Que las pensiones se revaloricen ya en enero dependerá de la rapidez a la que se forme gobierno\"",
@@ -35,27 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alfonso-munoz-funcionario-seguridad-social-que-las-pensiones-se-revaloricen-ya-enero-dependera-rapidez-que-se-forme-gobierno_7067277_0.html",
    "f": "2026-11-29T17:48:43Z",
    "c": "pensiones"
-  },
-  {
-   "t": "La OPEP+ mantendrá la oferta de petróleo en el arranque de 2027 por la elevada incertidumbre",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/opep-mantendra-oferta-petroleo-arranque-2027-por-elevada-incertidumbre_7067264_0.html",
-   "f": "2026-11-29T16:59:15Z",
-   "c": "energia"
-  },
-  {
-   "t": "La OPEP+ acuerda mantener la producción de petróleo a principios del 2027",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261129/11696306/opep-produccion-petroleo-2027.html",
-   "f": "2026-11-29T15:52:10Z",
-   "c": "energia"
-  },
-  {
-   "t": "Doce chefs europeos con estrella Michelin aspiran a conquistar el título de Chef Balfegó 2026",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-doce-chefs-europeos-estrella-michelin-aspiran-conquistar-titulo-chef-balfego-2026-20261129111049.html",
-   "f": "2026-11-29T10:10:49Z",
-   "c": "general"
   }
  ]
 }
