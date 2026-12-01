@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-01T20:09:22Z",
+ "actualizado": "2026-12-01T22:09:30Z",
  "items": [
+  {
+   "t": "Las Bolsas arrancan diciembre al alza gracias a la tecnología pese a la escalada del petróleo",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-01/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-01T21:30:33Z",
+   "c": "energia"
+  },
+  {
+   "t": "¿Por qué el oro se considera un activo refugio? Te lo contamos en un minuto",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-oro-se-considera-un-activo-refugio-te-contamos-un-minuto_7068323_0.html",
+   "f": "2026-12-01T20:47:53Z",
+   "c": "general"
+  },
+  {
+   "t": "El restaurante Voro del chef Álvaro Salazar se corona como nuevo tres estrellas Michelin",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-restaurante-voro-chef-alvaro-salazar-corona-nuevo-tres-estrellas-michelin-20261201213035.html",
+   "f": "2026-12-01T20:30:35Z",
+   "c": "general"
+  },
   {
    "t": "La inteligencia militar amplía el contrato con Palantir a pesar del veto del Gobierno",
    "m": "La Vanguardia",
@@ -23,13 +44,6 @@
    "c": "empresas"
   },
   {
-   "t": "Las Bolsas arrancan diciembre al alza gracias a la tecnología pese a la escalada del petróleo",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-01/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-01T17:53:51Z",
-   "c": "energia"
-  },
-  {
    "t": "Swisscanto cambia los chips por la adopción de la IA y busca valor en industriales y sanitarias",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-01/swisscanto-cambia-los-chips-por-la-adopcion-de-la-ia-y-busca-valor-en-industriales-y-sanitarias.html",
@@ -42,20 +56,6 @@
    "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-repunta-04-retoma-19400-puntos-petroleo-95-dolares-20261201181118.html",
    "f": "2026-12-01T17:11:18Z",
    "c": "energia"
-  },
-  {
-   "t": "Grifols pacta la salida de su CEO dos años después de llegar al cargo",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/01/6b0ef887fdddff2d188b4595.html",
-   "f": "2026-12-01T16:48:56Z",
-   "c": "general"
-  },
-  {
-   "t": "Las diez mejores hipotecas fijas de diciembre de 2026",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/01/6b0ef11be4d4d8e93d8b45a7.html",
-   "f": "2026-12-01T16:30:53Z",
-   "c": "tipos"
   }
  ]
 }
