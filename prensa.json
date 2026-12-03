@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-03T16:11:12Z",
+ "actualizado": "2026-12-03T18:08:59Z",
  "items": [
   {
-   "t": "El Supremo avala el plan nuclear del Gobierno y respalda el rechazo definitivo al cementerio en Villar de Cañas",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-03/el-supremo-avala-el-plan-nuclear-del-gobierno-y-respalda-el-rechazo-definitivo-al-cementerio-en-villar-de-canas.html",
-   "f": "2026-12-03T15:59:45Z",
-   "c": "energia"
-  },
-  {
-   "t": "Fundación Telefónica impulsa una nueva generación de voluntariado tecnológico",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/fundacion-telefonica-impulsa-una-nueva-generacion-voluntariado-tecnologico_7069397_0.html",
-   "f": "2026-12-03T15:54:04Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Aena aplaza la presentación de su plan estratégico de 13.000 millones tras el resultado electoral",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261203/11700138/aena-aplaza-presentacion-plan-estrategico-13-000-millones-resultado-electoral.html",
-   "f": "2026-12-03T15:39:36Z",
+   "t": "Aena aplaza la presentación de su plan estratégico en espera de la formación del nuevo Gobierno",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/aena-aplaza-la-presentacion-de-su-plan-estrategico-en-espera-de-la-formacion-del-nuevo-gobierno.html",
+   "f": "2026-12-03T18:03:05Z",
    "c": "transporte"
   },
   {
-   "t": "Anged vincula la mejora de sueldos en el convenio de El Corte Inglés o Ikea a revisar el complemento por incapacidad",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-03/anged-vincula-la-mejora-de-sueldos-en-el-convenio-de-el-corte-ingles-o-ikea-a-revisar-el-complemento-por-incapacidad.html",
-   "f": "2026-12-03T15:26:58Z",
-   "c": "empleo"
-  },
-  {
-   "t": "ING activa sus planes de suscripción en España y mantiene el pulso a los neobancos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-03/ing-activa-sus-planes-de-suscripcion-en-espana-y-mantiene-el-pulso-a-los-neobancos.html",
-   "f": "2026-12-03T15:22:56Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Anthropic se dispara un 62% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
+   "t": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
    "m": "El País",
    "u": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
-   "f": "2026-12-03T14:52:05Z",
+   "f": "2026-12-03T17:47:47Z",
    "c": "empresas"
   },
   {
-   "t": "La banca europea corrige en Bolsa por el temor a fallos de seguridad de los sistemas de cifrado",
+   "t": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
+   "f": "2026-12-03T17:25:33Z",
+   "c": "general"
+  },
+  {
+   "t": "Transportes anuncia el fin de las obras Madrid-Andalucía pero no da fecha de su reapertura",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/03/6b11a41be85ece1a288b456e.html",
+   "f": "2026-12-03T17:17:19Z",
+   "c": "general"
+  },
+  {
+   "t": "El Ibex 35 retrocede un 0,29% y roza los 19.600 puntos ante los riesgos de la IA y el cifrado",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retrocede-029-roza-19600-puntos-riesgos-ia-cifrado-20261203181428.html",
+   "f": "2026-12-03T17:14:28Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Los senadores acorralan a Jensen Huang por las exportaciones de chips a China y sus contradicciones",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/03/6b119fdde85ece6a568b4573.html",
+   "f": "2026-12-03T16:59:12Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El Ibex rompe con la racha alcista lastrado por el elevado peso de la banca",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/la-banca-europea-corrige-en-bolsa-por-el-temor-a-fallos-de-seguridad-de-los-sistemas-de-cifrado.html",
-   "f": "2026-12-03T13:59:45Z",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-03T16:59:10Z",
    "c": "bancos"
   },
   {
-   "t": "Los concesionarios piden al nuevo Gobierno ayudas más ágiles y un plan de renovación del parque que incluya a todas las tecnologías",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/concesionarios-gobierno-ayudas-agiles-renovacion-parque-todas-las-tecnologias_7069297_0.html",
-   "f": "2026-12-03T13:58:31Z",
-   "c": "tecnologia"
+   "t": "Los concesionarios piden 800 millones en ayudas a la compra: la mitad para eléctricos y la otra para coches de combustión nuevos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/los-concesionarios-piden-800-millones-en-ayudas-a-la-compra-la-mitad-para-electricos-y-la-otra-para-coches-de-combustion-nuevos.html",
+   "f": "2026-12-03T16:57:14Z",
+   "c": "transporte"
   }
  ]
 }
