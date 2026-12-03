@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-03T14:10:01Z",
+ "actualizado": "2026-12-03T16:11:12Z",
  "items": [
+  {
+   "t": "El Supremo avala el plan nuclear del Gobierno y respalda el rechazo definitivo al cementerio en Villar de Cañas",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-03/el-supremo-avala-el-plan-nuclear-del-gobierno-y-respalda-el-rechazo-definitivo-al-cementerio-en-villar-de-canas.html",
+   "f": "2026-12-03T15:59:45Z",
+   "c": "energia"
+  },
+  {
+   "t": "Fundación Telefónica impulsa una nueva generación de voluntariado tecnológico",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/fundacion-telefonica-impulsa-una-nueva-generacion-voluntariado-tecnologico_7069397_0.html",
+   "f": "2026-12-03T15:54:04Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Aena aplaza la presentación de su plan estratégico de 13.000 millones tras el resultado electoral",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261203/11700138/aena-aplaza-presentacion-plan-estrategico-13-000-millones-resultado-electoral.html",
+   "f": "2026-12-03T15:39:36Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Anged vincula la mejora de sueldos en el convenio de El Corte Inglés o Ikea a revisar el complemento por incapacidad",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/anged-vincula-la-mejora-de-sueldos-en-el-convenio-de-el-corte-ingles-o-ikea-a-revisar-el-complemento-por-incapacidad.html",
+   "f": "2026-12-03T15:26:58Z",
+   "c": "empleo"
+  },
+  {
+   "t": "ING activa sus planes de suscripción en España y mantiene el pulso a los neobancos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/ing-activa-sus-planes-de-suscripcion-en-espana-y-mantiene-el-pulso-a-los-neobancos.html",
+   "f": "2026-12-03T15:22:56Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Anthropic se dispara un 62% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
+   "f": "2026-12-03T14:52:05Z",
+   "c": "empresas"
+  },
   {
    "t": "La banca europea corrige en Bolsa por el temor a fallos de seguridad de los sistemas de cifrado",
    "m": "Cinco Días",
@@ -14,48 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/concesionarios-gobierno-ayudas-agiles-renovacion-parque-todas-las-tecnologias_7069297_0.html",
    "f": "2026-12-03T13:58:31Z",
    "c": "tecnologia"
-  },
-  {
-   "t": "BBVA dispara su previsión de inflación y la mantiene por encima de la eurozona",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bbva-dispara-su-prevision-inflacion-para-espana-mantiene-por-encima-eurozona_7069270_0.html",
-   "f": "2026-12-03T13:36:23Z",
-   "c": "precios"
-  },
-  {
-   "t": "La amenaza de la IA al cifrado golpea a la banca y arrastra al Ibex",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-03T13:35:36Z",
-   "c": "bancos"
-  },
-  {
-   "t": "El Banco de España pide al futuro gobierno rigor fiscal para evitar daños al sistema financiero",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-03/el-banco-de-espana-pide-al-futuro-gobierno-rigor-fiscal-para-evitar-danos-al-sistema-financiero.html",
-   "f": "2026-12-03T13:31:53Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Las marcas chinas ya se venden en uno de cada cinco concesionarios en España, 1.300 puntos",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261203/11700020/marcas-chinas-venden-cinco-concesionarios-espana-1-300-puntos.html",
-   "f": "2026-12-03T13:29:45Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Catalunya crecerá por encima del 2% hasta el 2028, según BBVA Research",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261203/11700016/catalunya-crecera-encima-2-2028-bbva-research.html",
-   "f": "2026-12-03T13:29:06Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Amazon calienta su carrera espacial con un acuerdo con Blue Origin para 120 nuevos lanzamientos y 5.000 satélites",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-03/amazon-calienta-su-carrera-espacial-con-un-acuerdo-con-blue-origin-para-120-nuevos-lanzamientos-y-5000-satelites.html",
-   "f": "2026-12-03T13:27:49Z",
-   "c": "general"
   }
  ]
 }
