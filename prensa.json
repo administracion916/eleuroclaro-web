@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-03T20:09:49Z",
+ "actualizado": "2026-12-03T22:09:27Z",
  "items": [
+  {
+   "t": "El Ibex rompe con la racha alcista lastrado por el elevado peso de la banca",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-03T21:20:06Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
+   "f": "2026-12-03T20:41:33Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Fainé recibe la Medalla d’Or destacando su “compromiso con La Caixa y el país”",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261203/11700334/faine-recibe-medalla-d-or-destacando-compromiso-caixa-pais.html",
+   "f": "2026-12-03T20:23:21Z",
+   "c": "general"
+  },
+  {
+   "t": "La XIX edición de los Premios CincoDías a las Innovación Empresarial, en imágenes",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/la-xix-edicion-de-los-premios-cincodias-a-las-innovacion-empresarial-en-imagenes.html",
+   "f": "2026-12-03T20:23:12Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Fainé recibe la Medalla de Oro de la Generalitat: “La solidaridad no es caridad, es compromiso con los demás”",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-03/faine-recibe-la-medalla-de-oro-de-la-generalitat-la-solidaridad-no-es-caridad-es-compromiso-con-los-demas.html",
+   "f": "2026-12-03T19:59:23Z",
+   "c": "general"
+  },
+  {
+   "t": "Tesla y SpaceX podrían anunciar su fusión antes de Navidad",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-tesla-spacex-podrian-anunciar-fusion-antes-navidad-20261203205834.html",
+   "f": "2026-12-03T19:58:34Z",
+   "c": "empresas"
+  },
   {
    "t": "Tesla y SpaceX, dos de las empresas de Elon Musk, quieren anunciar un acuerdo de fusión antes de Navidad",
    "m": "20minutos",
@@ -14,48 +56,6 @@
    "u": "https://cincodias.elpais.com/companias/2026-12-03/ribera-aboga-por-las-fusiones-transeuropeas-y-estrechar-el-control-sobre-los-gigantes-de-la-ia.html",
    "f": "2026-12-03T19:44:28Z",
    "c": "tecnologia"
-  },
-  {
-   "t": "Cabify anuncia un ERE a 130 empleados para adaptarse a un negocio más maduro y competitivo",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/cabify-ere-130-empleados-negocio-maduro-competitivo_7069516_0.html",
-   "f": "2026-12-03T19:27:19Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Los multimillonarios españoles incrementan un 34% su fortuna en un año",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261203/11700309/multimillonarios-espanoles-incrementan-34-fortuna-ano.html",
-   "f": "2026-12-03T19:05:11Z",
-   "c": "general"
-  },
-  {
-   "t": "Amper y el fondo de Pablo Casado compran ART por 32 millones y se refuerzan en defensa",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-03/amper-y-el-fondo-de-pablo-casado-compran-art-por-32-millones-y-se-refuerzan-en-defensa.html",
-   "f": "2026-12-03T19:02:39Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Air France-KLM cambia de nombre y se convierte en Aravel Group en plena expansión europea",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-03/air-france-klm-cambia-de-nombre-y-se-convierte-en-aravel-group-en-plena-expansion-europea.html",
-   "f": "2026-12-03T18:29:09Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
-   "f": "2026-12-03T17:47:47Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
-   "f": "2026-12-03T17:25:33Z",
-   "c": "general"
   }
  ]
 }
