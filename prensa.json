@@ -1,12 +1,47 @@
 {
- "actualizado": "2026-12-03T18:08:59Z",
+ "actualizado": "2026-12-03T20:09:49Z",
  "items": [
   {
-   "t": "Aena aplaza la presentación de su plan estratégico en espera de la formación del nuevo Gobierno",
+   "t": "Tesla y SpaceX, dos de las empresas de Elon Musk, quieren anunciar un acuerdo de fusión antes de Navidad",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/tesla-spacex-dos-las-empresas-elon-musk-quieren-anunciar-un-acuerdo-fusion-antes-navidad_7069525_0.html",
+   "f": "2026-12-03T19:51:20Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Ribera aboga por las fusiones transeuropeas y estrechar el control sobre los gigantes de la IA",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-03/aena-aplaza-la-presentacion-de-su-plan-estrategico-en-espera-de-la-formacion-del-nuevo-gobierno.html",
-   "f": "2026-12-03T18:03:05Z",
-   "c": "transporte"
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/ribera-aboga-por-las-fusiones-transeuropeas-y-estrechar-el-control-sobre-los-gigantes-de-la-ia.html",
+   "f": "2026-12-03T19:44:28Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Cabify anuncia un ERE a 130 empleados para adaptarse a un negocio más maduro y competitivo",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/cabify-ere-130-empleados-negocio-maduro-competitivo_7069516_0.html",
+   "f": "2026-12-03T19:27:19Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Los multimillonarios españoles incrementan un 34% su fortuna en un año",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261203/11700309/multimillonarios-espanoles-incrementan-34-fortuna-ano.html",
+   "f": "2026-12-03T19:05:11Z",
+   "c": "general"
+  },
+  {
+   "t": "Amper y el fondo de Pablo Casado compran ART por 32 millones y se refuerzan en defensa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/amper-y-el-fondo-de-pablo-casado-compran-art-por-32-millones-y-se-refuerzan-en-defensa.html",
+   "f": "2026-12-03T19:02:39Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Air France-KLM cambia de nombre y se convierte en Aravel Group en plena expansión europea",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-03/air-france-klm-cambia-de-nombre-y-se-convierte-en-aravel-group-en-plena-expansion-europea.html",
+   "f": "2026-12-03T18:29:09Z",
+   "c": "empresas"
   },
   {
    "t": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
@@ -21,41 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
    "f": "2026-12-03T17:25:33Z",
    "c": "general"
-  },
-  {
-   "t": "Transportes anuncia el fin de las obras Madrid-Andalucía pero no da fecha de su reapertura",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/03/6b11a41be85ece1a288b456e.html",
-   "f": "2026-12-03T17:17:19Z",
-   "c": "general"
-  },
-  {
-   "t": "El Ibex 35 retrocede un 0,29% y roza los 19.600 puntos ante los riesgos de la IA y el cifrado",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retrocede-029-roza-19600-puntos-riesgos-ia-cifrado-20261203181428.html",
-   "f": "2026-12-03T17:14:28Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Los senadores acorralan a Jensen Huang por las exportaciones de chips a China y sus contradicciones",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/03/6b119fdde85ece6a568b4573.html",
-   "f": "2026-12-03T16:59:12Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El Ibex rompe con la racha alcista lastrado por el elevado peso de la banca",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-03T16:59:10Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Los concesionarios piden 800 millones en ayudas a la compra: la mitad para eléctricos y la otra para coches de combustión nuevos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-03/los-concesionarios-piden-800-millones-en-ayudas-a-la-compra-la-mitad-para-electricos-y-la-otra-para-coches-de-combustion-nuevos.html",
-   "f": "2026-12-03T16:57:14Z",
-   "c": "transporte"
   }
  ]
 }
