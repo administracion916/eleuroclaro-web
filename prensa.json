@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-04T20:08:43Z",
+ "actualizado": "2026-12-04T23:24:01Z",
  "items": [
+  {
+   "t": "BYD toca a la puerta de Rolls-Royce",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/05/6b09cdb321efa0886c8b45af.html",
+   "f": "2026-12-04T23:01:32Z",
+   "c": "general"
+  },
+  {
+   "t": "Trump presiona para evitar que Huang pierda el mando en Nvidia",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261204/11701397/trump-presiona-evitar-huang-pierda-mando-nvidia.html",
+   "f": "2026-12-04T21:44:53Z",
+   "c": "tecnologia"
+  },
   {
    "t": "Mercosur amenaza con romperse con la pelea de Brasil y Argentina como fondo, aunque Milei asegura que cumplirá con la UE",
    "m": "El Mundo",
@@ -42,20 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261204/11701226/aeropuerto-alguaire-elige-cinco-startups-internacionales-hidrogeno-verde-combustibles-sostenible.html",
    "f": "2026-12-04T17:03:02Z",
    "c": "transporte"
-  },
-  {
-   "t": "Nvidia se desploma en Bolsa ante el posible retraso de su informe trimestral a la SEC",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
-   "f": "2026-12-04T16:31:53Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Amancio Ortega se convierte en la mayor fortuna de Europa",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-amancio-ortega-convierte-mayor-fortuna-europa-20261204172220.html",
-   "f": "2026-12-04T16:22:20Z",
-   "c": "general"
   }
  ]
 }
