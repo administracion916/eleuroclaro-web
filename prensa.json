@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-04T16:10:12Z",
+ "actualizado": "2026-12-04T18:08:44Z",
  "items": [
   {
-   "t": "El Santander ajusta su reporte financiero tras la compra de Webster y coloca en el área de ‘retail’ parte del negocio de Openbank",
+   "t": "La caída de las tecnológicas estropea la semana de Wall Street",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-04/el-santander-ajusta-su-reporte-financiero-tras-la-compra-de-webster-y-coloca-en-el-area-de-retail-parte-del-negocio-de-openbank.html",
-   "f": "2026-12-04T15:54:05Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Nvidia se desploma hasta un 8% ante las dudas sobre el posible retraso de un informe trimestral",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-nvidia-desploma-dudas-posible-retraso-informe-trimestral-20261204162404.html",
-   "f": "2026-12-04T15:24:04Z",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
+   "f": "2026-12-04T17:44:07Z",
    "c": "tecnologia"
   },
   {
-   "t": "La economía de EE.UU. sorprende al destruir 6.000 puestos de trabajo en noviembre",
+   "t": "El CNI aconseja a administraciones y empresas \"avanzar sin dilación\" para migrar los sistemas de encriptado ante el riesgo de la IA",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b12e4eae4d4d8f1038b45d9.html",
+   "f": "2026-12-04T17:16:21Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
+   "f": "2026-12-04T17:15:21Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El Ibex 35 digiere sin sobresaltos (+0,4%) la resaca electoral del 29N y se resiste a los 19.500 puntos",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-digiere-sobresaltos-04-resaca-electoral-29n-resiste-19500-puntos-20261204181109.html",
+   "f": "2026-12-04T17:11:09Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El aeropuerto de Alguaire elige cinco startups internacionales de hidrógeno verde y combustibles sostenible",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261204/11701080/economia-ee-uu-sorprende-destruir-6-000-puestos-trabajo-noviembre.html",
-   "f": "2026-12-04T14:13:00Z",
-   "c": "comercio"
+   "u": "https://www.lavanguardia.com/economia/20261204/11701226/aeropuerto-alguaire-elige-cinco-startups-internacionales-hidrogeno-verde-combustibles-sostenible.html",
+   "f": "2026-12-04T17:03:02Z",
+   "c": "transporte"
   },
   {
-   "t": "Plus Ultra aplaza su entrada en concurso mientras los sindicatos le exigen que reinicie el ajuste de empleo",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
-   "f": "2026-12-04T14:10:04Z",
-   "c": "empleo"
+   "t": "Nvidia se desploma en Bolsa ante el posible retraso de su informe trimestral a la SEC",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
+   "f": "2026-12-04T16:31:53Z",
+   "c": "tecnologia"
   },
   {
-   "t": "Wall Street cae con fuerza por las tecnológicas tras publicar un dato de empleo peor de lo esperado",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
-   "f": "2026-12-04T14:07:42Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El mercado laboral de EEUU sorprende a la baja con la pérdida de 6.000 empleos",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/04/mercado-laboral-eeuu-sorprende-baja-perdida-6-000-empleos.html",
-   "f": "2026-12-04T13:49:45Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El mercado laboral de EEUU se estanca inesperadamente en noviembre y pierde 6.000 puestos de trabajo",
+   "t": "Amancio Ortega se convierte en la mayor fortuna de Europa",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-mercado-laboral-eeuu-estanca-inesperadamente-noviembre-pierde-6000-puestos-trabajo-20261204144204.html",
-   "f": "2026-12-04T13:42:04Z",
-   "c": "comercio"
+   "u": "https://www.europapress.es/economia/noticia-amancio-ortega-convierte-mayor-fortuna-europa-20261204172220.html",
+   "f": "2026-12-04T16:22:20Z",
+   "c": "general"
   },
   {
-   "t": "Plus Ultra aplaza la solicitud del concurso de acreedores y los sindicatos deciden personarse en el proceso",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-plus-ultra-no-solicitara-concurso-acreedores-viernes-comunicarlo-sindicatos-20261204143744.html",
-   "f": "2026-12-04T13:37:44Z",
-   "c": "empleo"
+   "t": "El BEI, el ICO y otras entidades públicas europeas invertirán 500 millones en dos fondos de seguridad y defensa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-04/el-bei-el-ico-y-otras-entidades-publicas-europeas-invertiran-500-millones-en-dos-fondos-de-seguridad-y-defensa.html",
+   "f": "2026-12-04T16:09:22Z",
+   "c": "empresas"
   }
  ]
 }
