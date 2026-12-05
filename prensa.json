@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-05T16:09:10Z",
+ "actualizado": "2026-12-05T18:09:39Z",
  "items": [
+  {
+   "t": "España importó en octubre casi el doble de petróleo de Venezuela que de Oriente Medio",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261205/11701781/espana-importo-octubre-doble-petroleo-venezuela-oriente-medio.html",
+   "f": "2026-12-05T17:06:40Z",
+   "c": "energia"
+  },
+  {
+   "t": "¿Volar volverá a ser solo para ricos? Las aerolíneas suben los precios de los billetes (y no solo por el encarecimiento del combustible)",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html",
+   "f": "2026-12-05T16:45:00Z",
+   "c": "transporte"
+  },
   {
    "t": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
    "m": "El País",
@@ -42,20 +56,6 @@
    "u": "https://www.expansion.com/economia/2026/12/05/seguridad-social-paga-60-base-reguladora-dia-15-baja-75-dia-21-cuanto-cobra-trabajador-tramo.html",
    "f": "2026-12-05T07:15:19Z",
    "c": "empleo"
-  },
-  {
-   "t": "Mercadona confirma el origen y la variedad del café que vende en sus supermercados",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/mercadona-origen-variedad-cafe-vende-supermercados_7070056_0.html",
-   "f": "2026-12-05T07:08:52Z",
-   "c": "precios"
-  },
-  {
-   "t": "Alfonso Muñoz, funcionario de la Seguridad Social: \"El dato exacto de la subida de las pensiones para 2027 no se sabrá hasta el 15 de diciembre\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alfonso-munoz-funcionario-seguridad-social-dato-exacto-subida-las-pensiones-para-2027-no-se-sabra-hasta-15-diciembre_7070066_0.html",
-   "f": "2026-12-05T06:51:25Z",
-   "c": "pensiones"
   }
  ]
 }
