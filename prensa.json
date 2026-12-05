@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-05T08:08:47Z",
+ "actualizado": "2026-12-05T12:09:01Z",
  "items": [
+  {
+   "t": "El BOE publica circulares de CNMV para simplificar trámites a gestoras de fondos y sobre informes financieros",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-boe-publica-circulares-cnmv-simplificar-tramites-gestoras-fondos-informes-financieros-20261205123110.html",
+   "f": "2026-12-05T11:31:10Z",
+   "c": "general"
+  },
+  {
+   "t": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+   "f": "2026-12-05T11:00:18Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Daniel Lacalle, economista, cuestiona el papel de la inmigración en el crecimiento de la economía española: \"Un país con 3,8 millones de parados reales\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/daniel-lacalle-economista-cuestiona-papel-inmigracion-crecimiento-economia-espanola-un-pais-con-3-8-millones-parados-reales_7069979_0.html",
+   "f": "2026-12-05T10:58:26Z",
+   "c": "empleo"
+  },
   {
    "t": "La Seguridad Social paga el 60% de la base reguladora desde el día 15 de baja y el 75% desde el día 21: cuánto cobra un trabajador en cada tramo",
    "m": "Expansión",
@@ -23,20 +44,6 @@
    "c": "pensiones"
   },
   {
-   "t": "Qué pasaría con las zonas tensionadas si se deroga el decreto de vivienda: así afectaría a inquilinos y propietarios",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/que-pasaria-con-las-zonas-tensionadas-si-se-deroga-decreto-vivienda-asi-afectaria-inquilinos-propietarios_7069273_0.html",
-   "f": "2026-12-05T06:00:00Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "Nvidia retrasa la presentación de su informe trimestral al regulador por las relaciones de su CEO y amplía el escándalo",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-   "f": "2026-12-05T05:32:36Z",
-   "c": "tecnologia"
-  },
-  {
    "t": "Lecciones del maestro Warren Buffett",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261205/11701299/lecciones-maestro-warren-buffett.html",
@@ -49,13 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
    "f": "2026-12-05T04:45:01Z",
    "c": "general"
-  },
-  {
-   "t": "Álvaro Sánchez, consejero delegado de Integrasys: “Es importante que España llegue al 5% del PIB en defensa para posicionarse bien”",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-05/alvaro-sanchez-consejero-delegado-de-integrasys-es-importante-que-espana-llegue-al-5-del-pib-en-defensa-para-posicionarse-bien.html",
-   "f": "2026-12-05T04:45:01Z",
-   "c": "economia"
   }
  ]
 }
