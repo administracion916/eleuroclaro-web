@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-06T16:08:59Z",
+ "actualizado": "2026-12-06T18:08:45Z",
  "items": [
+  {
+   "t": "Trump presiona a la Fed antes de su reunión y exige una rebaja \"enorme\" de los tipos de interés",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/06/trump-presiona-fed-reunion-exige-rebaja-enorme-tipos-interes.html",
+   "f": "2026-12-06T17:26:49Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Trump presiona a la Reserva Federal y exige una bajada \"enorme\" de los tipos de interés",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-presiona-reserva-federal-exige-una-bajada-enorme-los-tipos-interes_7070383_0.html",
+   "f": "2026-12-06T17:17:54Z",
+   "c": "tipos"
+  },
   {
    "t": "Desde Estados Unidos, que podría perder población... y crecer menos por esa causa hasta el fiasco del gasóleo ruso: mucho Trump, mucho Putin... y cero litros",
    "m": "El Mundo",
@@ -42,20 +56,6 @@
    "u": "https://www.expansion.com/economia/2026/12/06/seguridad-social-le-retira-incapacidad-permanente-trabajador-justicia-devuelve-claves-sentencia.html",
    "f": "2026-12-06T08:08:19Z",
    "c": "empleo"
-  },
-  {
-   "t": "Cesta de Navidad más cara: qué alimentos se disparan y los dos únicos que bajan",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-cesta-navidad-mas-cara-alimentos-disparan-dos-unicos-bajan-20261206085953.html",
-   "f": "2026-12-06T07:59:53Z",
-   "c": "precios"
-  },
-  {
-   "t": "El largo camino para construir el millón de viviendas que promete Feijóo",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261206/11701807/camino-construir-millon-viviendas-promete-feijoo.html",
-   "f": "2026-12-06T05:00:00Z",
-   "c": "vivienda"
   }
  ]
 }
