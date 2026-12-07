@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-07T16:09:21Z",
+ "actualizado": "2026-12-07T17:22:03Z",
  "items": [
+  {
+   "t": "El Ibex escapa a las pérdidas con el impulso de las energéticas",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-07T17:02:33Z",
+   "c": "energia"
+  },
+  {
+   "t": "Accenture despide al CEO de su división americana por mantener una relación secreta con una empleada",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-07/accenture-despide-al-ceo-de-su-division-americana-por-mantener-una-relacion-secreta-con-una-empleada.html",
+   "f": "2026-12-07T17:00:26Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Telefónica Alemania encarga a Ericsson la modernización de su red troncal 5G",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-07/telefonica-alemania-encarga-a-ericsson-la-modernizacion-de-su-red-troncal-5g.html",
+   "f": "2026-12-07T16:34:19Z",
+   "c": "empresas"
+  },
   {
    "t": "Blue Origin capta más de 10.000 millones de dólares en la primera ronda de financiación de su historia",
    "m": "El País",
@@ -9,7 +30,7 @@
    "c": "general"
   },
   {
-   "t": "Así será la gestión de Hernández de Cos al frente del BCE: \"Actuar con contundencia\" ante la inflación y ve \"crítico\" que los países rebajan su deuda pública",
+   "t": "Así será la gestión de Hernández de Cos al frente del BCE: actuará \"con contundencia\" ante la inflación y ve \"crítico\" que los países rebajen su deuda pública",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
    "f": "2026-12-07T15:45:51Z",
@@ -23,20 +44,6 @@
    "c": "comercio"
   },
   {
-   "t": "El BIS ve saludable un pinchazo de la IA en Bolsa, pero alerta de una escalada de la deuda tecnológica",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-bis-ve-saludable-un-pinchazo-de-la-ia-en-bolsa-pero-alerta-de-una-escalada-de-la-deuda-tecnologica.html",
-   "f": "2026-12-07T15:17:25Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El Ibex se decanta por las subidas con el impulso de las energéticas",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-07T15:10:25Z",
-   "c": "energia"
-  },
-  {
    "t": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
    "m": "El País",
    "u": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
@@ -48,13 +55,6 @@
    "m": "Europa Press",
    "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cos-compromete-actuar-contundencia-garantizar-estabilidad-precios-frente-bce-20261207152859.html",
    "f": "2026-12-07T14:28:59Z",
-   "c": "tipos"
-  },
-  {
-   "t": "De Cos exhibe transversalidad para presidir el BCE: prioriza la \"soberanía monetaria\" y la \"anticipación\" frente a las crisis",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cos-exhibe-ante-eurocamara-transversalidad-para-presidir-bce-prioriza-soberania-monetaria-estabilidad-anticipacion-frente-crisis_7070466_0.html",
-   "f": "2026-12-07T14:21:31Z",
    "c": "tipos"
   }
  ]
