@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-07T06:09:41Z",
+ "actualizado": "2026-12-07T08:10:05Z",
  "items": [
+  {
+   "t": "Las Bolsas lidian con las preocupaciones en torno a la IA",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-07T08:04:12Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Carlos Cuerpo planea retirarse a su casa tras dejar el Gobierno y \"por ahora\" no se afiliará al PSOE",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/07/carlos-cuerpo-planea-retirarse-casa-dejar-gobierno-afiliara-psoe.html",
+   "f": "2026-12-07T07:40:05Z",
+   "c": "general"
+  },
+  {
+   "t": "El Gobierno autoriza al gasoducto argelino de Medgaz su máxima capacidad de transporte",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html",
+   "f": "2026-12-07T07:00:00Z",
+   "c": "empresas"
+  },
   {
    "t": "El Gobierno confía en convalidar in extremis el impuesto a la banca",
    "m": "La Vanguardia",
@@ -35,27 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
    "f": "2026-12-07T04:45:01Z",
    "c": "comercio"
-  },
-  {
-   "t": "Economía del genocidio en Gaza",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html",
-   "f": "2026-12-07T04:45:01Z",
-   "c": "general"
-  },
-  {
-   "t": "El petróleo apunta hacia los 80 dólares en 2027, entre el exceso de producción, la reposición de reservas y el riesgo bélico",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-petroleo-apunta-hacia-los-80-dolares-en-2027-entre-el-exceso-de-produccion-la-reposicion-de-reservas-y-el-riesgo-belico.html",
-   "f": "2026-12-07T04:30:00Z",
-   "c": "energia"
-  },
-  {
-   "t": "Los ‘neoclouds’ se convierten en el epítome del riesgo extremo de la inversión en IA",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/los-neoclouds-se-convierten-en-el-epitome-del-riesgo-extremo-de-la-inversion-en-ia.html",
-   "f": "2026-12-07T04:30:00Z",
-   "c": "tecnologia"
   }
  ]
 }
