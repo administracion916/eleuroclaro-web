@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-08T16:08:48Z",
+ "actualizado": "2026-12-08T18:08:42Z",
  "items": [
+  {
+   "t": "Muere el consejero del grupo IAG Bruno Matheu",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-08/muere-el-consejero-del-grupo-iag-bruno-matheu.html",
+   "f": "2026-12-08T17:38:57Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Renfe, Ouigo e Iryo retrasan la venta de billetes entre Andalucía y Madrid",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-08/renfe-ouigo-e-iryo-retrasan-la-venta-de-billetes-entre-andalucia-y-madrid.html",
+   "f": "2026-12-08T17:34:40Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Crece el escándalo Nvidia: un ejecutivo de Megaspeed, acusado en EEUU de conspirar con otros empresarios para desviar tecnología a China",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/08/6b183dbcfdddff481c8b4579.html",
+   "f": "2026-12-08T17:27:05Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El Manchester United se dispara un 16% en Bolsa ante el interés de inversores saudíes por comprar el club",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/el-manchester-united-se-dispara-un-16-en-bolsa-ante-el-interes-de-inversores-saudies-por-comprar-el-club.html",
+   "f": "2026-12-08T17:12:13Z",
+   "c": "empresas"
+  },
+  {
+   "t": "La indecisión se instala en las Bolsas antes de la reunión de la Reserva Federal",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-08T17:04:44Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/08/6b182d71fdddff1e488b459f.html",
+   "f": "2026-12-08T16:25:11Z",
+   "c": "energia"
+  },
   {
    "t": "Las nubes de Amazon y Microsoft se someterán a las reglas antimonopolio más estrictas de la UE",
    "m": "La Vanguardia",
@@ -14,48 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html",
    "f": "2026-12-08T14:54:36Z",
    "c": "energia"
-  },
-  {
-   "t": "Porsche llama a revisión a hasta 51.000 vehículos de dos de sus modelos por la posible activación involuntaria de airbags",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/porsche-revision-51-000-vehiculos-activacion-airbags_7070818_0.html",
-   "f": "2026-12-08T14:53:32Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Las Bolsas europeas flojean atentas a las tecnológicas y a la Fed",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-08T14:37:20Z",
-   "c": "tipos"
-  },
-  {
-   "t": "110 millones de euros y con una plusvalía de casi 50: así ha sido la compra de Juan Carlos Escotet del Deportivo de La Coruña",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/110-millones-euros-con-una-plusvalia-casi-50-asi-ha-sido-compra-juan-carlos-escotet-deportivo-coruna_7070799_0.html",
-   "f": "2026-12-08T14:27:37Z",
-   "c": "general"
-  },
-  {
-   "t": "La inversión extranjera mundial se hunde un 79% desde 2015",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/08/inversion-extranjera-mundial-hunde-79-2015.html",
-   "f": "2026-12-08T13:50:06Z",
-   "c": "general"
-  },
-  {
-   "t": "Gonzalo Bernardos recuerda los sacrificios de su generación para comprar una casa: \"Hemos trabajado, ni de coña 40 horas, bastante más\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gonzalo-bernardos-recuerda-los-sacrificios-su-generacion-para-comprar-una-casa-hemos-trabajado-ni-cona-40-horas-bastante-mas_7070773_0.html",
-   "f": "2026-12-08T12:34:54Z",
-   "c": "general"
-  },
-  {
-   "t": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
-   "f": "2026-12-08T12:19:20Z",
-   "c": "comercio"
   }
  ]
 }
