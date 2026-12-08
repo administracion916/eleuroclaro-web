@@ -1,8 +1,29 @@
 {
- "actualizado": "2026-12-08T08:08:35Z",
+ "actualizado": "2026-12-08T10:08:39Z",
  "items": [
   {
-   "t": "Las Bolsas recuperan el aliento mientras el comercio de la IA se estabiliza",
+   "t": "Las aerolíneas ganarán un 35% menos en 2027 por el encarecimiento del combustible",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-08/las-aerolineas-ganaran-un-35-menos-en-2027-por-el-encarecimiento-del-combustible.html",
+   "f": "2026-12-08T09:18:20Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Los sueldos más altos tendrán que asumir en 2027 una mayor cuota de solidaridad",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sueldos-altos-2027-cuota-solidaridad-mas-alta_7070715_0.html",
+   "f": "2026-12-08T09:12:41Z",
+   "c": "empleo"
+  },
+  {
+   "t": "El Supremo decidirá si quienes pagaron la tasa de basuras en Madrid y no recurrieron, pueden pedir la devolución",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/08/supremo-decidira-quienes-pagaron-tasa-basuras-madrid-recurrieron-pedir-devolucion.html",
+   "f": "2026-12-08T08:09:22Z",
+   "c": "general"
+  },
+  {
+   "t": "Las Bolsas recuperan el aliento mientras mejora el sentimiento sobre la IA",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
    "f": "2026-12-08T08:06:48Z",
@@ -34,27 +55,6 @@
    "m": "El País",
    "u": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
    "f": "2026-12-08T04:45:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-   "f": "2026-12-08T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
-   "f": "2026-12-08T04:30:01Z",
-   "c": "tipos"
-  },
-  {
-   "t": "La vieja economía de Wall Street recupera el brillo gracias a las dudas tecnológicas",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/los-inversores-amplian-sus-apuestas-mas-alla-de-las-grandes-tecnologicas.html",
-   "f": "2026-12-08T04:25:00Z",
    "c": "tecnologia"
   }
  ]
