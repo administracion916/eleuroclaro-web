@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-08T12:08:36Z",
+ "actualizado": "2026-12-08T14:08:58Z",
  "items": [
+  {
+   "t": "La inversión extranjera mundial se hunde un 79% desde 2015",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/08/inversion-extranjera-mundial-hunde-79-2015.html",
+   "f": "2026-12-08T13:50:06Z",
+   "c": "general"
+  },
+  {
+   "t": "Las Bolsas europeas flojean atentas a las tecnológicas y a la Fed",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-08T12:52:23Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Gonzalo Bernardos recuerda los sacrificios de su generación para comprar una casa: \"Hemos trabajado, ni de coña 40 horas, bastante más\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gonzalo-bernardos-recuerda-los-sacrificios-su-generacion-para-comprar-una-casa-hemos-trabajado-ni-cona-40-horas-bastante-mas_7070773_0.html",
+   "f": "2026-12-08T12:34:54Z",
+   "c": "general"
+  },
+  {
+   "t": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+   "f": "2026-12-08T12:19:20Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Las aerolíneas prevén una subida del precio de los billetes de avión por el coste de la energía",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261208/11703212/aerolineas-preven-subida-precio-billetes-avion-coste-energia.html",
+   "f": "2026-12-08T11:49:26Z",
+   "c": "transporte"
+  },
   {
    "t": "El beneficio de las aerolíneas se reducirá en 2027 tras el repunte del precio del combustible",
    "m": "20minutos",
@@ -20,41 +55,6 @@
    "m": "20minutos",
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trade-republic-cuenta-conjunta-2-53-tae-sin-limite-saldo_7070737_0.html",
    "f": "2026-12-08T10:21:07Z",
-   "c": "general"
-  },
-  {
-   "t": "Las aerolíneas ganarán un 35% menos en 2027 por el encarecimiento del combustible",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-08/las-aerolineas-ganaran-un-35-menos-en-2027-por-el-encarecimiento-del-combustible.html",
-   "f": "2026-12-08T09:18:20Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Los sueldos más altos tendrán que asumir en 2027 una mayor cuota de solidaridad",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sueldos-altos-2027-cuota-solidaridad-mas-alta_7070715_0.html",
-   "f": "2026-12-08T09:12:41Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El Supremo decidirá si quienes pagaron la tasa de basuras en Madrid y no recurrieron, pueden pedir la devolución",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/08/supremo-decidira-quienes-pagaron-tasa-basuras-madrid-recurrieron-pedir-devolucion.html",
-   "f": "2026-12-08T08:09:22Z",
-   "c": "general"
-  },
-  {
-   "t": "Las Bolsas recuperan el aliento mientras mejora el sentimiento sobre la IA",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-08T08:06:48Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El laboratorio de Veolia en Asia para el reciclaje industrial",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261208/11702933/laboratorio-asia-reciclaje-industrial.html",
-   "f": "2026-12-08T05:00:00Z",
    "c": "general"
   }
  ]
