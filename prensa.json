@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T18:08:42Z",
+ "actualizado": "2026-12-08T18:52:49Z",
  "items": [
   {
    "t": "Muere el consejero del grupo IAG Bruno Matheu",
@@ -23,11 +23,25 @@
    "c": "tecnologia"
   },
   {
+   "t": "El Ibex 35 retrocede un 0,51% al cierre de este martes, hasta los 19.399 puntos",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retrocede-051-cierre-martes-19399-puntos-20261208182030.html",
+   "f": "2026-12-08T17:20:30Z",
+   "c": "empresas"
+  },
+  {
    "t": "El Manchester United se dispara un 16% en Bolsa ante el interés de inversores saudíes por comprar el club",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/el-manchester-united-se-dispara-un-16-en-bolsa-ante-el-interes-de-inversores-saudies-por-comprar-el-club.html",
    "f": "2026-12-08T17:12:13Z",
    "c": "empresas"
+  },
+  {
+   "t": "IAG comunica el fallecimiento de su consejero externo dominical, Bruno Matheu",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-iag-comunica-fallecimiento-consejero-externo-dominical-bruno-matheu-20261208180753.html",
+   "f": "2026-12-08T17:07:53Z",
+   "c": "general"
   },
   {
    "t": "La indecisión se instala en las Bolsas antes de la reunión de la Reserva Federal",
@@ -37,25 +51,11 @@
    "c": "tipos"
   },
   {
-   "t": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/08/6b182d71fdddff1e488b459f.html",
-   "f": "2026-12-08T16:25:11Z",
-   "c": "energia"
-  },
-  {
-   "t": "Las nubes de Amazon y Microsoft se someterán a las reglas antimonopolio más estrictas de la UE",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261208/11703277/nubes-amazon-microsoft-someteran-reglas-antimonopolio-mas-estrictas-ue.html",
-   "f": "2026-12-08T14:56:59Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Macron confirma la construcción de ocho reactores nucleares para garantizar la soberanía energética de Francia",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html",
-   "f": "2026-12-08T14:54:36Z",
-   "c": "energia"
+   "t": "Airbus supera el 50% de su primer tramo del programa de recompra de más de 5.000 millones",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-airbus-supera-50-primer-tramo-programa-recompra-mas-5000-millones-20261208174548.html",
+   "f": "2026-12-08T16:45:48Z",
+   "c": "general"
   }
  ]
 }
