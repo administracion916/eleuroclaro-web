@@ -1,12 +1,40 @@
 {
- "actualizado": "2026-12-08T18:52:49Z",
+ "actualizado": "2026-12-08T22:08:49Z",
  "items": [
   {
-   "t": "Muere el consejero del grupo IAG Bruno Matheu",
+   "t": "El Manchester United se dispara un 14% en Bolsa ante el interés de inversores saudíes por comprar el club",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-08/muere-el-consejero-del-grupo-iag-bruno-matheu.html",
-   "f": "2026-12-08T17:38:57Z",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/el-manchester-united-se-dispara-un-16-en-bolsa-ante-el-interes-de-inversores-saudies-por-comprar-el-club.html",
+   "f": "2026-12-08T21:30:07Z",
    "c": "empresas"
+  },
+  {
+   "t": "La indecisión se instala en las Bolsas antes de la reunión de la Reserva Federal",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-08T21:08:44Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Paraguay avanza en la resolución de Ueno Bank, la entidad que dejó a la mitad del país sin acceso a sus ahorros",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-08/paraguay-avanza-en-la-resolucion-de-ueno-bank-la-entidad-que-dejo-a-la-mitad-del-pais-sin-acceso-a-sus-ahorros.html",
+   "f": "2026-12-08T21:01:49Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Feijóo priorizará perfiles técnicos para las áreas económicas del futuro Gobierno",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/08/feijoo-priorizara-perfiles-tecnicos-areas-economicas-futuro-gobierno.html",
+   "f": "2026-12-08T20:24:15Z",
+   "c": "general"
+  },
+  {
+   "t": "Financial Times: El próximo presidente del Gobierno de España heredará una economía en desaceleración y una montaña de deuda",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/financial-times/2026/12/08/financial-times-proximo-presidente-gobierno-espana-heredara-economia-desaceleracion-montana-deuda.html",
+   "f": "2026-12-08T18:57:01Z",
+   "c": "economia"
   },
   {
    "t": "Renfe, Ouigo e Iryo retrasan la venta de billetes entre Andalucía y Madrid",
@@ -28,34 +56,6 @@
    "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retrocede-051-cierre-martes-19399-puntos-20261208182030.html",
    "f": "2026-12-08T17:20:30Z",
    "c": "empresas"
-  },
-  {
-   "t": "El Manchester United se dispara un 16% en Bolsa ante el interés de inversores saudíes por comprar el club",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/el-manchester-united-se-dispara-un-16-en-bolsa-ante-el-interes-de-inversores-saudies-por-comprar-el-club.html",
-   "f": "2026-12-08T17:12:13Z",
-   "c": "empresas"
-  },
-  {
-   "t": "IAG comunica el fallecimiento de su consejero externo dominical, Bruno Matheu",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-iag-comunica-fallecimiento-consejero-externo-dominical-bruno-matheu-20261208180753.html",
-   "f": "2026-12-08T17:07:53Z",
-   "c": "general"
-  },
-  {
-   "t": "La indecisión se instala en las Bolsas antes de la reunión de la Reserva Federal",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-08T17:04:44Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Airbus supera el 50% de su primer tramo del programa de recompra de más de 5.000 millones",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-airbus-supera-50-primer-tramo-programa-recompra-mas-5000-millones-20261208174548.html",
-   "f": "2026-12-08T16:45:48Z",
-   "c": "general"
   }
  ]
 }
