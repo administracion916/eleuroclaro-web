@@ -1,19 +1,47 @@
 {
- "actualizado": "2026-12-08T14:08:58Z",
+ "actualizado": "2026-12-08T16:08:48Z",
  "items": [
+  {
+   "t": "Las nubes de Amazon y Microsoft se someterán a las reglas antimonopolio más estrictas de la UE",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261208/11703277/nubes-amazon-microsoft-someteran-reglas-antimonopolio-mas-estrictas-ue.html",
+   "f": "2026-12-08T14:56:59Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Macron confirma la construcción de ocho reactores nucleares para garantizar la soberanía energética de Francia",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html",
+   "f": "2026-12-08T14:54:36Z",
+   "c": "energia"
+  },
+  {
+   "t": "Porsche llama a revisión a hasta 51.000 vehículos de dos de sus modelos por la posible activación involuntaria de airbags",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/porsche-revision-51-000-vehiculos-activacion-airbags_7070818_0.html",
+   "f": "2026-12-08T14:53:32Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Las Bolsas europeas flojean atentas a las tecnológicas y a la Fed",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-08T14:37:20Z",
+   "c": "tipos"
+  },
+  {
+   "t": "110 millones de euros y con una plusvalía de casi 50: así ha sido la compra de Juan Carlos Escotet del Deportivo de La Coruña",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/110-millones-euros-con-una-plusvalia-casi-50-asi-ha-sido-compra-juan-carlos-escotet-deportivo-coruna_7070799_0.html",
+   "f": "2026-12-08T14:27:37Z",
+   "c": "general"
+  },
   {
    "t": "La inversión extranjera mundial se hunde un 79% desde 2015",
    "m": "Expansión",
    "u": "https://www.expansion.com/economia/2026/12/08/inversion-extranjera-mundial-hunde-79-2015.html",
    "f": "2026-12-08T13:50:06Z",
    "c": "general"
-  },
-  {
-   "t": "Las Bolsas europeas flojean atentas a las tecnológicas y a la Fed",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-08T12:52:23Z",
-   "c": "tipos"
   },
   {
    "t": "Gonzalo Bernardos recuerda los sacrificios de su generación para comprar una casa: \"Hemos trabajado, ni de coña 40 horas, bastante más\"",
@@ -28,34 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
    "f": "2026-12-08T12:19:20Z",
    "c": "comercio"
-  },
-  {
-   "t": "Las aerolíneas prevén una subida del precio de los billetes de avión por el coste de la energía",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261208/11703212/aerolineas-preven-subida-precio-billetes-avion-coste-energia.html",
-   "f": "2026-12-08T11:49:26Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El beneficio de las aerolíneas se reducirá en 2027 tras el repunte del precio del combustible",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/beneficio-aerolineas-reducira-2027-repunte-precio-combustible_7070759_0.html",
-   "f": "2026-12-08T11:29:23Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Airbus entrega 88 aviones en noviembre y afronta un cierre de año récord",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-08/airbus-entrega-88-aviones-en-noviembre-y-afronta-un-cierre-de-ano-record.html",
-   "f": "2026-12-08T10:34:31Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Trade Republic lanza una cuenta conjunta a un 2,53% TAE sin límite de saldo",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trade-republic-cuenta-conjunta-2-53-tae-sin-limite-saldo_7070737_0.html",
-   "f": "2026-12-08T10:21:07Z",
-   "c": "general"
   }
  ]
 }
