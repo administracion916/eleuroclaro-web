@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-08T10:08:39Z",
+ "actualizado": "2026-12-08T12:08:36Z",
  "items": [
+  {
+   "t": "El beneficio de las aerolíneas se reducirá en 2027 tras el repunte del precio del combustible",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/beneficio-aerolineas-reducira-2027-repunte-precio-combustible_7070759_0.html",
+   "f": "2026-12-08T11:29:23Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Airbus entrega 88 aviones en noviembre y afronta un cierre de año récord",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-08/airbus-entrega-88-aviones-en-noviembre-y-afronta-un-cierre-de-ano-record.html",
+   "f": "2026-12-08T10:34:31Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Trade Republic lanza una cuenta conjunta a un 2,53% TAE sin límite de saldo",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trade-republic-cuenta-conjunta-2-53-tae-sin-limite-saldo_7070737_0.html",
+   "f": "2026-12-08T10:21:07Z",
+   "c": "general"
+  },
   {
    "t": "Las aerolíneas ganarán un 35% menos en 2027 por el encarecimiento del combustible",
    "m": "Cinco Días",
@@ -30,32 +51,11 @@
    "c": "tecnologia"
   },
   {
-   "t": "Trade Republic lanza una cuenta conjunta que paga el 2,53% TAE sin límite de saldo",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/trade-republic-lanza-una-cuenta-conjunta-que-paga-el-253-tae-sin-limite-de-saldo.html",
-   "f": "2026-12-08T06:00:00Z",
-   "c": "general"
-  },
-  {
    "t": "El laboratorio de Veolia en Asia para el reciclaje industrial",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261208/11702933/laboratorio-asia-reciclaje-industrial.html",
    "f": "2026-12-08T05:00:00Z",
    "c": "general"
-  },
-  {
-   "t": "¿Por qué los vuelos para viajar en Navidad están más caros que nunca?",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261208/11702781/viajar-vuelos-navidad-pablo-foncillas-pf-video-seo-lv.html",
-   "f": "2026-12-08T05:00:00Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
-   "f": "2026-12-08T04:45:00Z",
-   "c": "tecnologia"
   }
  ]
 }
