@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-09T04:11:48Z",
+ "actualizado": "2026-12-09T06:09:02Z",
  "items": [
   {
-   "t": "El ajuste de 28.000 millones que la OCDE recomienda a España resta margen al nuevo gobierno para bajar impuestos y subir el gasto",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ajuste-28-000-millones-que-ocde-recomienda-espana-resta-margen-nuevo-gobierno-para-bajar-impuestos-subir-gasto_7070020_0.html",
-   "f": "2026-12-09T04:00:00Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "España, potencia europea del lujo hotelero: Madrid, Barcelona y Mallorca atraen 2.800 millones de inversión",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/espana-potencia-europea-lujo-hotelero-madrid-barcelona-mallorca-atraen-2-800-millones-inversion_7069807_0.html",
-   "f": "2026-12-09T04:00:00Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Los fabricantes buscan minimizar los daños por el cupo a la importación de coches híbridos: \"Afectará al volumen potencial\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fabricantes-minimizar-danos-cupo-importacion-coches-hibridos_7069825_0.html",
-   "f": "2026-12-09T04:00:00Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html",
-   "f": "2026-12-08T23:53:24Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html",
-   "f": "2026-12-08T23:53:22Z",
+   "t": "La cautela domina las Bolsas ante la Fed y el examen de Nvidia",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-09T05:31:48Z",
    "c": "tipos"
   },
   {
-   "t": "Riesgo de 'shutdown': La Administración de EEUU, de nuevo al filo de la parálisis",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/09/riesgo-shutdown-administracion-eeuu-nuevo-filo-paralisis.html",
-   "f": "2026-12-08T23:35:50Z",
-   "c": "comercio"
+   "t": "La nueva amenaza cuántica de la IA pone en alerta al sector bancario",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261209/11703346/nueva-amenaza-cuantica-ia-pone-alerta-sector-bancario.html",
+   "f": "2026-12-09T05:00:00Z",
+   "c": "bancos"
   },
   {
-   "t": "Los diez obstáculos internos de Burnham para acercar Reino Unido a la UE",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/09/diez-obstaculos-internos-burnham-acercar-reino-unido-ue.html",
-   "f": "2026-12-08T23:35:07Z",
-   "c": "comercio"
-  },
-  {
-   "t": "El Gobierno francés se expone a una moción de censura al aprobar sin voto parte del presupuesto",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/09/gobierno-frances-expone-mocion-censura-aprobar-voto-parte-presupuesto.html",
-   "f": "2026-12-08T23:34:48Z",
+   "t": "Eurobarómetro: el coste de la vida es la mayor preocupación en España",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261209/11703343/eurobarometro-coste-vida-mayor-preocupacion-espana.html",
+   "f": "2026-12-09T05:00:00Z",
    "c": "general"
+  },
+  {
+   "t": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+   "f": "2026-12-09T04:45:01Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+   "f": "2026-12-09T04:45:01Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Un comodín de 600.000 millones: el arma en manos del BCE para aliviar la presión sobre la prima francesa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/un-comodin-de-600000-millones-el-arma-en-manos-del-bce-para-aliviar-la-presion-sobre-la-prima-francesa.html",
+   "f": "2026-12-09T04:30:01Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Decathlon saca ventaja de su marca blanca en la carrera de los precios bajos",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-09/decathlon-saca-ventaja-de-su-marca-blanca-en-la-carrera-de-los-precios-bajos.html",
+   "f": "2026-12-09T04:30:00Z",
+   "c": "precios"
+  },
+  {
+   "t": "Los precios de la luz no dan tregua y suben un 186% interanual en noviembre",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
+   "f": "2026-12-09T04:15:00Z",
+   "c": "energia"
   }
  ]
 }
