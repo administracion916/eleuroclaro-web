@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-09T19:13:34Z",
+ "actualizado": "2026-12-09T22:12:14Z",
  "items": [
   {
-   "t": "La Reserva Federal sube los tipos un cuarto de punto pese a las presiones de Trump para rebajarlos",
+   "t": "El gobernador del Banco de España avisa sobre el envejecimiento: “Vamos a seguir necesitando trabajadores”",
    "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
-   "f": "2026-12-09T19:00:19Z",
+   "u": "https://elpais.com/economia/2026-12-09/el-gobernador-del-banco-de-espana-avisa-sobre-el-envejecimiento-vamos-a-seguir-necesitando-trabajadores.html",
+   "f": "2026-12-09T20:49:09Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Las expectativas de tipos más altos enfrían a las Bolsas",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-09T20:25:23Z",
+   "c": "general"
+  },
+  {
+   "t": "Escrivá pide un acuerdo global sobre la IA aunque recuerda que es solo software",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261209/11704438/escriva-pide-acuerdo-global-sobre-ia-recuerda-software.html",
+   "f": "2026-12-09T19:58:32Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La Cámara de Representantes evita el cierre del Gobierno de EEUU con un proyecto de financiación temporal",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/09/camara-representantes-evita-cierre-gobierno-eeuu-proyecto-financiacion-temporal.html",
+   "f": "2026-12-09T19:45:03Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Escrivá (Banco de España) pide reforzar la actual senda de deuda y déficit público de España",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-escriva-banco-espana-pide-reforzar-actual-senda-deuda-deficit-publico-espana-20261209201845.html",
+   "f": "2026-12-09T19:18:45Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "La Fed eleva los tipos de interés en 25 puntos y anticipa nuevas subidas en 2027",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fed-sube-los-tipos-interes-25-puntos-anticipa-nuevas-subidas-2027_7071427_0.html",
+   "f": "2026-12-09T19:08:59Z",
    "c": "tipos"
   },
   {
-   "t": "Adif permite circular a las operadoras con viajes sin pasajeros en la vía del accidente de Urda para que comprueben su estado",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/09/6b199ddde85ece6e1c8b459c.html",
-   "f": "2026-12-09T18:41:10Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Renfe, Iryo y Ouigo reciben permiso para circular en pruebas en el corredor Madrid-Andalucía",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
-   "f": "2026-12-09T18:38:12Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Granier da el salto a la India para abrir 75 tiendas",
+   "t": "La Reserva Federal desoye las presiones de Trump y sube los tipos de interés",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261209/11704388/granier-da-salto-india-abrir-75-tiendas.html",
-   "f": "2026-12-09T18:22:36Z",
-   "c": "general"
+   "u": "https://www.lavanguardia.com/economia/20261209/11704415/reserva-federal-desoye-presiones-trump-sube-tipos-interes.html",
+   "f": "2026-12-09T19:07:12Z",
+   "c": "tipos"
   },
   {
-   "t": "El BOE publica la prórroga de la regulación de los alquileres en Catalunya que el PP quiere derogar",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261209/11704377/boe-publica-prorroga-regulacion-alquileres-catalunya-pp-quiere-derogar.html",
-   "f": "2026-12-09T18:15:37Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "Mario Conde recibe el alta tras pasar tres días hospitalizado",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261209/11704367/mario-conde-recibe-alta-pasar-tres-dias-hospitalizado.html",
-   "f": "2026-12-09T17:57:20Z",
-   "c": "general"
-  },
-  {
-   "t": "Airbus alerta sobre fallos en interruptores contra incendios de 13.600 aviones: \"Pueden apagar los motores en pleno vuelo, hay que inspeccionarlos y…",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/09/6b19924be9cf4a5b1d8b459e.html",
-   "f": "2026-12-09T17:39:29Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El Banco Europeo de Inversión y el BME unen fuerzas para impulsar las salidas a Bolsa",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/el-banco-europeo-de-inversion-y-el-bme-unen-fuerzas-para-impulsar-las-salidas-a-bolsa.html",
-   "f": "2026-12-09T17:30:04Z",
-   "c": "bancos"
+   "t": "La Fed opta por subir los tipos en 25 puntos básicos en su segundo incremento del año",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-opta-subir-tipos-25-puntos-segundo-incremento-ano-20261209200317.html",
+   "f": "2026-12-09T19:03:17Z",
+   "c": "tipos"
   }
  ]
 }
