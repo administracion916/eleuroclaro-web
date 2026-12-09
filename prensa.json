@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-09T14:08:49Z",
+ "actualizado": "2026-12-09T16:08:52Z",
  "items": [
+  {
+   "t": "Facua denuncia a Ryanair por publicitar como marroquí una ciudad del Sáhara Occidental",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/09/6b197c3de9cf4a0d068b45ad.html",
+   "f": "2026-12-09T16:05:25Z",
+   "c": "general"
+  },
+  {
+   "t": "Los residentes extranjeros ya aportan el 14,2% del gasto total en consumo",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261209/11704167/residentes-extranjeros-aportan-14-2-gasto-total-consumo.html",
+   "f": "2026-12-09T15:18:26Z",
+   "c": "general"
+  },
+  {
+   "t": "Ford anuncia un nuevo ERTE para Almussafes que afectará a 4.200 trabajadores",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/ford-anuncia-un-nuevo-erte-para-almussafes-que-afectara-4-200-trabajadores_7071265_0.html",
+   "f": "2026-12-09T14:44:57Z",
+   "c": "empleo"
+  },
+  {
+   "t": "El shock chino 2.0 está sacudiendo el comercio mundial",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/financial-times/2026/12/09/shock-chino-2-0-sacudiendo-comercio-mundial.html",
+   "f": "2026-12-09T14:38:09Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Unicaja crea una plataforma de 60 millones para crear alianzas con firmas tecnológicas, ‘start-ups’ y universidades",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-09/unicaja-crea-una-plataforma-de-60-millones-para-crear-alianzas-con-firmas-tecnologicas-start-ups-y-universidades.html",
+   "f": "2026-12-09T14:30:03Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Stellantis Vigo inicia la negociación de un ERTE de 85 días por trabajador que afectará a 4.800 empleados indefinidos el próximo año",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/stellantis-vigo-inicia-negociacion-un-erte-85-dias-por-trabajador-que-afectara-4-800-empleados-indefinidos-proximo-ano_7071240_0.html",
+   "f": "2026-12-09T14:16:51Z",
+   "c": "empleo"
+  },
+  {
+   "t": "¿Resolverá Elon Musk el puzzle definitivo de la robótica universal? Él cree que sí",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/09/6b1961acfdddff38178b45aa.html",
+   "f": "2026-12-09T14:15:56Z",
+   "c": "general"
+  },
   {
    "t": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
    "m": "El País",
    "u": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
    "f": "2026-12-09T13:59:48Z",
    "c": "comercio"
-  },
-  {
-   "t": "Bruselas presiona a la empresa europea con aranceles e incentivos para que diversifique proveedores",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/09/bruselas-presiona-empresa-europea-aranceles-e-incentivos-diversifique-proveedores.html",
-   "f": "2026-12-09T13:51:21Z",
-   "c": "comercio"
-  },
-  {
-   "t": "La Bolsa española alcanza un acuerdo con el BEI para impulsar más estrenos bursátiles",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/bolsa-espanola-acuerdo-bme-impulsar-estrenos-bursatiles_7071213_0.html",
-   "f": "2026-12-09T13:48:42Z",
-   "c": "empresas"
-  },
-  {
-   "t": "La UE quiere que los coches cuenten con un \"modo avión\" para que China no pueda recopilar datos sensibles: \"El 'kill switch' debe estar en buenas manos\"",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/09/6b191767e4d4d8d67d8b4580.html",
-   "f": "2026-12-09T13:37:48Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Bruselas diseña un “interruptor de emergencia” para responder a la coerción de otras potencias",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261209/11703747/bruselas-disena-interruptor-emergencia-responder-coercion-potencias.html",
-   "f": "2026-12-09T13:34:59Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Tres inversores israelíes recurren a la Justicia de Estados Unidos para cobrar 49 millones de euros a España",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-09/tres-inversores-israelies-recurren-a-la-justicia-de-estados-unidos-para-cobrar-49-millones-de-euros-a-espana.html",
-   "f": "2026-12-09T13:34:52Z",
-   "c": "comercio"
-  },
-  {
-   "t": "El Corte Inglés lanza una nueva campaña: descuentos del 30% en más de 200 marcas",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/corte-ingles-lanza-una-nueva-campana-descuentos-30-mas-200-marcas_7071218_0.html",
-   "f": "2026-12-09T13:24:37Z",
-   "c": "general"
-  },
-  {
-   "t": "Las letras del Tesoro a nueve meses rozan el 3% y pagan el interés más alto en más de dos años",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/las-letras-del-tesoro-a-nueve-meses-rozan-el-3-y-pagan-el-interes-mas-alto-en-mas-de-dos-anos.html",
-   "f": "2026-12-09T13:13:01Z",
-   "c": "general"
   }
  ]
 }
