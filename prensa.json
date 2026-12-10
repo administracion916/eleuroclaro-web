@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-10T08:12:10Z",
+ "actualizado": "2026-12-10T08:26:25Z",
  "items": [
+  {
+   "t": "El Ibex 35 cae levemente en la apertura, con el crudo a 90 dólares, tras la subida de tipos de la Fed",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-levemente-apertura-crudo-90-dolares-subida-tipos-fed-20261210092246.html",
+   "f": "2026-12-10T08:22:46Z",
+   "c": "tipos"
+  },
   {
    "t": "Las Bolsas europeas abren a la baja en plena resaca de la Fed",
    "m": "Cinco Días",
@@ -30,6 +37,13 @@
    "c": "economia"
   },
   {
+   "t": "El Tesoro espera adjudicar este jueves hasta 4.250 millones de euros en bonos y obligaciones",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tesoro-espera-adjudicar-jueves-4250-millones-euros-bonos-obligaciones-20261210081031.html",
+   "f": "2026-12-10T07:10:31Z",
+   "c": "general"
+  },
+  {
    "t": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/empresas/2026/12/10/6b1a49cbe4d4d8ec188b4598.html",
@@ -42,20 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/tiendas-con-productos-baratos-para-regalar-estas-navidades_7067578_1.html",
    "f": "2026-12-10T06:26:43Z",
    "c": "general"
-  },
-  {
-   "t": "La generación Z prioriza el salario al elegir su empleo",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261210/11704378/generacion-z-prioriza-salario-elegir-empleo.html",
-   "f": "2026-12-10T05:00:00Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Siete IA’s distintas te dan el mismo consejo",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261210/11703750/consejos-empresas-ia-pablo-foncillas-pf-video-seo-lv.html",
-   "f": "2026-12-10T05:00:00Z",
-   "c": "tecnologia"
   }
  ]
 }
