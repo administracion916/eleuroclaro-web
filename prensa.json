@@ -1,12 +1,47 @@
 {
- "actualizado": "2026-12-10T06:12:27Z",
+ "actualizado": "2026-12-10T08:12:10Z",
  "items": [
   {
-   "t": "Las Bolsas europeas apuntan a caídas en plena resaca por la subida de tipos en EE UU",
+   "t": "Las Bolsas europeas abren a la baja en plena resaca de la Fed",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-10T05:35:30Z",
+   "f": "2026-12-10T08:01:39Z",
    "c": "tipos"
+  },
+  {
+   "t": "El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-10/el-gasoleo-encadena-su-decima-semana-de-bajada-de-precio-pero-sigue-por-encima-de-la-gasolina.html",
+   "f": "2026-12-10T07:58:51Z",
+   "c": "energia"
+  },
+  {
+   "t": "¿Me pueden subir el precio del seguro por sorpresa? No, primero deben avisarte, aclara un tribunal",
+   "m": "El País",
+   "u": "https://elpais.com/economia/mis-derechos/2026-12-10/me-pueden-subir-el-precio-del-seguro-por-sorpresa-no-primero-deben-avisarte-aclara-un-tribunal.html",
+   "f": "2026-12-10T07:30:00Z",
+   "c": "precios"
+  },
+  {
+   "t": "La Eurozona despeja los obstáculos legales para tener su divisa digital esta década",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
+   "f": "2026-12-10T07:17:47Z",
+   "c": "economia"
+  },
+  {
+   "t": "Nvidia reduce el salario de Jensen Huang a 1 dólar hasta enero de 2028",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/10/6b1a49cbe4d4d8ec188b4598.html",
+   "f": "2026-12-10T06:42:21Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Tiendas con productos baratos para regalar estas navidades",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/tiendas-con-productos-baratos-para-regalar-estas-navidades_7067578_1.html",
+   "f": "2026-12-10T06:26:43Z",
+   "c": "general"
   },
   {
    "t": "La generación Z prioriza el salario al elegir su empleo",
@@ -21,41 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261210/11703750/consejos-empresas-ia-pablo-foncillas-pf-video-seo-lv.html",
    "f": "2026-12-10T05:00:00Z",
    "c": "tecnologia"
-  },
-  {
-   "t": "Banca March impulsa su expansión internacional desde Luxemburgo y abre su primera oficina en Portugal",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261210/11700129/banca-celebra-centenario-expansion-internacional-portugal-luxemburgo-brl.html",
-   "f": "2026-12-10T04:55:00Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
-   "f": "2026-12-10T04:45:00Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
-   "f": "2026-12-10T04:45:00Z",
-   "c": "general"
-  },
-  {
-   "t": "Los españoles recuperan el apetito por las letras y piden 30.000 millones en 2026",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/los-espanoles-recuperan-el-apetito-por-las-letras-y-piden-30000-millones-en-2026.html",
-   "f": "2026-12-10T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "Mi hija ha vuelto de EE UU y necesito el piso que tengo arrendado para ella. ¿Puedo recuperarlo?",
-   "m": "El País",
-   "u": "https://elpais.com/economia/vivienda/consultorio/2026-12-10/mi-hija-ha-vuelto-de-ee-uu-y-necesito-el-piso-que-tengo-arrendado-para-ella-puedo-recuperarlo.html",
-   "f": "2026-12-10T04:30:00Z",
-   "c": "vivienda"
   }
  ]
 }
