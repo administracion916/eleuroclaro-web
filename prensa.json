@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-09T22:12:14Z",
+ "actualizado": "2026-12-10T06:12:27Z",
  "items": [
   {
-   "t": "El gobernador del Banco de España avisa sobre el envejecimiento: “Vamos a seguir necesitando trabajadores”",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-09/el-gobernador-del-banco-de-espana-avisa-sobre-el-envejecimiento-vamos-a-seguir-necesitando-trabajadores.html",
-   "f": "2026-12-09T20:49:09Z",
+   "t": "Las Bolsas europeas apuntan a caídas en plena resaca por la subida de tipos en EE UU",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-10T05:35:30Z",
+   "c": "tipos"
+  },
+  {
+   "t": "La generación Z prioriza el salario al elegir su empleo",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261210/11704378/generacion-z-prioriza-salario-elegir-empleo.html",
+   "f": "2026-12-10T05:00:00Z",
    "c": "empleo"
   },
   {
-   "t": "Las expectativas de tipos más altos enfrían a las Bolsas",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-09T20:25:23Z",
-   "c": "general"
-  },
-  {
-   "t": "Escrivá pide un acuerdo global sobre la IA aunque recuerda que es solo software",
+   "t": "Siete IA’s distintas te dan el mismo consejo",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261209/11704438/escriva-pide-acuerdo-global-sobre-ia-recuerda-software.html",
-   "f": "2026-12-09T19:58:32Z",
+   "u": "https://www.lavanguardia.com/economia/20261210/11703750/consejos-empresas-ia-pablo-foncillas-pf-video-seo-lv.html",
+   "f": "2026-12-10T05:00:00Z",
    "c": "tecnologia"
   },
   {
-   "t": "La Cámara de Representantes evita el cierre del Gobierno de EEUU con un proyecto de financiación temporal",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/09/camara-representantes-evita-cierre-gobierno-eeuu-proyecto-financiacion-temporal.html",
-   "f": "2026-12-09T19:45:03Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Escrivá (Banco de España) pide reforzar la actual senda de deuda y déficit público de España",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-escriva-banco-espana-pide-reforzar-actual-senda-deuda-deficit-publico-espana-20261209201845.html",
-   "f": "2026-12-09T19:18:45Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "La Fed eleva los tipos de interés en 25 puntos y anticipa nuevas subidas en 2027",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fed-sube-los-tipos-interes-25-puntos-anticipa-nuevas-subidas-2027_7071427_0.html",
-   "f": "2026-12-09T19:08:59Z",
-   "c": "tipos"
-  },
-  {
-   "t": "La Reserva Federal desoye las presiones de Trump y sube los tipos de interés",
+   "t": "Banca March impulsa su expansión internacional desde Luxemburgo y abre su primera oficina en Portugal",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261209/11704415/reserva-federal-desoye-presiones-trump-sube-tipos-interes.html",
-   "f": "2026-12-09T19:07:12Z",
-   "c": "tipos"
+   "u": "https://www.lavanguardia.com/economia/20261210/11700129/banca-celebra-centenario-expansion-internacional-portugal-luxemburgo-brl.html",
+   "f": "2026-12-10T04:55:00Z",
+   "c": "bancos"
   },
   {
-   "t": "La Fed opta por subir los tipos en 25 puntos básicos en su segundo incremento del año",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-opta-subir-tipos-25-puntos-segundo-incremento-ano-20261209200317.html",
-   "f": "2026-12-09T19:03:17Z",
-   "c": "tipos"
+   "t": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
+   "f": "2026-12-10T04:45:00Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
+   "f": "2026-12-10T04:45:00Z",
+   "c": "general"
+  },
+  {
+   "t": "Los españoles recuperan el apetito por las letras y piden 30.000 millones en 2026",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/los-espanoles-recuperan-el-apetito-por-las-letras-y-piden-30000-millones-en-2026.html",
+   "f": "2026-12-10T04:30:01Z",
+   "c": "general"
+  },
+  {
+   "t": "Mi hija ha vuelto de EE UU y necesito el piso que tengo arrendado para ella. ¿Puedo recuperarlo?",
+   "m": "El País",
+   "u": "https://elpais.com/economia/vivienda/consultorio/2026-12-10/mi-hija-ha-vuelto-de-ee-uu-y-necesito-el-piso-que-tengo-arrendado-para-ella-puedo-recuperarlo.html",
+   "f": "2026-12-10T04:30:00Z",
+   "c": "vivienda"
   }
  ]
 }
