@@ -1,12 +1,40 @@
 {
- "actualizado": "2026-12-10T18:12:22Z",
+ "actualizado": "2026-12-10T20:12:02Z",
  "items": [
   {
-   "t": "Wall Street agrava las caídas ante las dudas sobre la IA y en plena resaca de la Fed",
+   "t": "Técnicas Reunidas volverá a formar parte del Ibex 35 en el primer cambio del índice en más de dos años",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-10T18:06:20Z",
-   "c": "tipos"
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/tecnicas-reunidas-volvera-a-formar-parte-del-ibex-35-en-el-primer-cambio-del-indice-en-mas-de-dos-anos.html",
+   "f": "2026-12-10T19:56:19Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Ceuta, el nuevo campo de enfrentamiento entre REE y Endesa",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261210/11705317/ceuta-nuevo-campo-enfrentamiento-ree-endesa.html",
+   "f": "2026-12-10T19:19:55Z",
+   "c": "general"
+  },
+  {
+   "t": "Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 47% desde máximos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/las-acciones-de-nvidia-reaccionan-tras-un-informe-de-resultados-que-deja-a-los-inversores-entre-el-temor-y-el-alivio.html",
+   "f": "2026-12-10T19:13:59Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Ganvam prevé rozar las ventas de turismos prepandemia en 2027, pero exige un plan de renovación del parque",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-10/ganvam-preve-rozar-las-ventas-de-turismos-prepandemia-en-2027-pero-exige-un-plan-de-renovacion-del-parque.html",
+   "f": "2026-12-10T18:31:46Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Los malos tiempos para el sector porcino se alargan a 2027",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261210/11705281/malos-tiempos-sector-porcino-alargan-2027.html",
+   "f": "2026-12-10T18:17:08Z",
+   "c": "general"
   },
   {
    "t": "Tendam compra el 65% de Silbon, la firma cordobesa de moda masculina",
@@ -14,20 +42,6 @@
    "u": "https://www.elmundo.es/economia/empresas/2026/12/10/6b1ae03dfdddff15668b458c.html",
    "f": "2026-12-10T17:28:02Z",
    "c": "general"
-  },
-  {
-   "t": "Técnicas Reunidas sube a su cartera los primeros 1.000 millones de las centrales a gas encargadas por RWE en Alemania",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-10/tecnicas-reunidas-sube-a-su-cartera-los-primeros-1000-millones-de-las-centrales-a-gas-encargadas-por-rwe-en-alemania.html",
-   "f": "2026-12-10T17:22:15Z",
-   "c": "energia"
-  },
-  {
-   "t": "KPMG mantiene su crecimiento global y alcanza unos ingresos de 38.000 millones en 2026",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-10/kpmg-mantiene-su-crecimiento-global-y-alcanza-unos-ingresos-de-38000-millones-en-2026.html",
-   "f": "2026-12-10T17:10:47Z",
-   "c": "economia"
   },
   {
    "t": "El Ibex 35 ahonda su caída al cierre (-1,15%), hasta los 19.240 puntos, tras la inflación de EEUU",
@@ -42,20 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fedea-sostiene-que-reforma-las-pensiones-esta-incompleta-ve-margen-para-que-los-trabajadores-alarguen-mas-su-vida-laboral_7071799_0.html",
    "f": "2026-12-10T17:04:18Z",
    "c": "pensiones"
-  },
-  {
-   "t": "El consejo de sabios del Ibex 35 incorpora a Técnicas Reunidas al índice en sustitución de Acciona Energía",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/tecnicas-reunidas-entra-ibex-acciona-energia-sale_7071913_0.html",
-   "f": "2026-12-10T16:59:45Z",
-   "c": "energia"
-  },
-  {
-   "t": "El Comité del Ibex 35 incorpora a Técnicas Reunidas al índice en sustitución de Acciona Energía",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-comite-ibex-35-incorpora-tecnicas-reunidas-indice-sustitucion-acciona-energia-20261210175512.html",
-   "f": "2026-12-10T16:55:12Z",
-   "c": "energia"
   }
  ]
 }
