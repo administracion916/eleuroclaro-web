@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-11T02:47:09Z",
+ "actualizado": "2026-12-11T06:12:00Z",
  "items": [
   {
-   "t": "La cuesta de enero en cifras: los recibos y precios que más subirán en 2027",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/11/cuesta-enero-cifras-recibos-precios-subiran-2027.html",
-   "f": "2026-12-11T00:46:18Z",
-   "c": "precios"
+   "t": "Las Bolsas sufren fuertes caídas por las dudas sobre la financiación de la IA",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-11T05:34:49Z",
+   "c": "tecnologia"
   },
   {
-   "t": "Trump endurece las reglas salariales para las empresas que contraten trabajadores con visas H-1B",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/11/trump-endurece-reglas-salariales-empresas-contraten-trabajadores-visas-h-1b.html",
-   "f": "2026-12-11T00:33:51Z",
-   "c": "empleo"
-  },
-  {
-   "t": "¿Por qué sube el precio de la vivienda? Falta oferta, hay especulación y los propietarios no quieren rivales para que sus casas no pierdan valor",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/vivienda/2026/12/11/6b1a914de9cf4a98778b456f.html",
-   "f": "2026-12-10T23:59:43Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "España, fuera de Madrid, Barcelona, Málaga y Alicante, \"no es competitiva\" para Ryanair",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/11/6b1a805d21efa026418b457d.html",
-   "f": "2026-12-10T23:59:42Z",
-   "c": "general"
-  },
-  {
-   "t": "La 'era Sánchez' deja en herencia una presión fiscal récord del 37,6%",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/11/sanchez-deja-herencia-presion-fiscal-record-37-6.html",
-   "f": "2026-12-10T23:24:46Z",
+   "t": "La banca prepara otra batalla legal contra la prórroga del impuesto",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261211/11705303/banca-prepara-batalla-legal-prorroga-impuesto.html",
+   "f": "2026-12-11T05:00:00Z",
    "c": "impuestos"
   },
   {
-   "t": "Cócteles con historia setentera",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/11/6b12f4a421efa039338b4585.html",
-   "f": "2026-12-10T23:03:26Z",
-   "c": "general"
+   "t": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
+   "f": "2026-12-11T04:45:01Z",
+   "c": "empleo"
   },
   {
-   "t": "Wall Street sufre una fuerte caída ante las dudas sobre la IA y en plena resaca de la Fed",
+   "t": "Del ahorro a la inversión: cómo construir patrimonio a largo plazo, a debate",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-10T21:14:24Z",
+   "u": "https://cincodias.elpais.com/companias/2026-12-11/del-ahorro-a-la-inversion-como-construir-patrimonio-a-largo-plazo-a-debate.html",
+   "f": "2026-12-11T04:30:01Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El arte de venderse a uno mismo: aciertos y errores del próximo presidente del BCE",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-11/el-arte-de-venderse-a-uno-mismo-aciertos-y-errores-del-proximo-presidente-del-bce.html",
+   "f": "2026-12-11T04:30:00Z",
    "c": "tipos"
   },
   {
-   "t": "Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 48% desde máximos",
+   "t": "¿Podemos los vecinos cobrar el ascensor a los nuevos propietarios del bajo y el primero si los anteriores quedaron exentos?",
+   "m": "El País",
+   "u": "https://elpais.com/economia/vivienda/consultorio/2026-12-11/podemos-los-vecinos-cobrar-el-ascensor-a-los-nuevos-propietarios-del-bajo-y-el-primero-si-los-anteriores-quedaron-exentos.html",
+   "f": "2026-12-11T04:30:00Z",
+   "c": "general"
+  },
+  {
+   "t": "Para hacer la compra o pagar sin conexión a la red: así funcionará el euro digital",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/las-acciones-de-nvidia-reaccionan-tras-un-informe-de-resultados-que-deja-a-los-inversores-entre-el-temor-y-el-alivio.html",
-   "f": "2026-12-10T21:08:52Z",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/para-hacer-la-compra-o-pagar-sin-conexion-a-la-red-asi-funcionara-el-euro-digital.html",
+   "f": "2026-12-11T04:25:00Z",
    "c": "tecnologia"
+  },
+  {
+   "t": "La inflación se vuelve a comer los salarios dos años después: la guerra en Irán desbarata la recuperación del 'shock' de Ucrania",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-se-vuelve-comer-los-salarios-dos-anos-despues-guerra-iran-desbarata-recuperacion-shock-ucrania_7071939_0.html",
+   "f": "2026-12-11T04:00:00Z",
+   "c": "precios"
   }
  ]
 }
