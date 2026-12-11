@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-11T08:12:26Z",
+ "actualizado": "2026-12-11T10:11:57Z",
  "items": [
   {
-   "t": "Las Bolsas sufren fuertes caídas por las dudas sobre la financiación de la IA",
+   "t": "Bankinter Investment se hace con el 45,4% de la socimi hotelera Atom",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-11T08:06:08Z",
-   "c": "tecnologia"
+   "u": "https://cincodias.elpais.com/companias/2026-12-11/bankinter-investment-se-hace-con-el-454-de-la-socimi-hotelera-atom.html",
+   "f": "2026-12-11T09:57:03Z",
+   "c": "transporte"
   },
   {
-   "t": "La disculpa del director de Nvidia, Jensen Huang, no logra apaciguar la ira en el Capitolio",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/11/6b1b9d86e9cf4ac74b8b4588.html",
-   "f": "2026-12-11T06:52:02Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Huang anuncia nuevos controles para que los chips de Nvidia eviten el contrabando a China y admite que su relación extramatrimonial fue un \"grave error…",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/11/6b1b9c9621efa04d148b4593.html",
-   "f": "2026-12-11T06:47:59Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "La banca prepara otra batalla legal contra la prórroga del impuesto",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261211/11705303/banca-prepara-batalla-legal-prorroga-impuesto.html",
-   "f": "2026-12-11T05:00:00Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
+   "t": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas",
    "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
-   "f": "2026-12-11T04:45:01Z",
+   "u": "https://elpais.com/economia/2026-12-11/nvidia-sorprende-con-un-giro-de-su-modelo-de-negocio-hacia-el-alquiler-de-chips-que-impacta-en-sus-cuentas.html",
+   "f": "2026-12-11T09:53:56Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "CCOO convoca la primera huelga nacional de 'riders' en Navidad y Año Nuevo para reclamar mejoras laborales",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/laboral-00346/noticia-ccoo-convoca-primera-huelga-nacional-riders-navidad-ano-nuevo-reclamar-mejoras-laborales-20261211105321.html",
+   "f": "2026-12-11T09:53:21Z",
    "c": "empleo"
   },
   {
-   "t": "Del ahorro a la inversión: cómo construir patrimonio a largo plazo, a debate",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-11/del-ahorro-a-la-inversion-como-construir-patrimonio-a-largo-plazo-a-debate.html",
-   "f": "2026-12-11T04:30:01Z",
-   "c": "empresas"
+   "t": "Iberdrola lanza Energy AI Marketplace, una plataforma de IA para el sector eléctrico",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-iberdrola-lanza-energy-ai-marketplace-plataforma-ia-sector-electrico-20261211105215.html",
+   "f": "2026-12-11T09:52:15Z",
+   "c": "energia"
   },
   {
-   "t": "El arte de venderse a uno mismo: aciertos y errores del próximo presidente del BCE",
-   "m": "El País",
-   "u": "https://elpais.com/economia/negocios/2026-12-11/el-arte-de-venderse-a-uno-mismo-aciertos-y-errores-del-proximo-presidente-del-bce.html",
-   "f": "2026-12-11T04:30:00Z",
-   "c": "tipos"
-  },
-  {
-   "t": "¿Podemos los vecinos cobrar el ascensor a los nuevos propietarios del bajo y el primero si los anteriores quedaron exentos?",
-   "m": "El País",
-   "u": "https://elpais.com/economia/vivienda/consultorio/2026-12-11/podemos-los-vecinos-cobrar-el-ascensor-a-los-nuevos-propietarios-del-bajo-y-el-primero-si-los-anteriores-quedaron-exentos.html",
-   "f": "2026-12-11T04:30:00Z",
+   "t": "Telefónica Tech saca a la venta su filial alemana de nube BE-terna",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-telefonica-tech-saca-venta-filial-alemana-nube-be-terna-20261211104709.html",
+   "f": "2026-12-11T09:47:09Z",
    "c": "general"
+  },
+  {
+   "t": "Las tarifas de Aena subirán un 0,45% en 2027 y la CNMC ajusta al alza el tráfico previsto",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-tarifas-aena-subiran-un-0-45-2027-cnmc-ajusta-alza-trafico-previsto_7072134_0.html",
+   "f": "2026-12-11T09:39:20Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Los billetes de avión podrían ser más caros en 2027: las tarifas aeroportuarias de Aena se incrementarán hasta los 11,05 euros por pasajero",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-billetes-avion-podrian-ser-mas-caros-2027-las-tarifas-aeroportuarias-aena-se-incrementaran-hasta-los-11-05-euros-por-pasajero_7072144_0.html",
+   "f": "2026-12-11T09:36:23Z",
+   "c": "transporte"
+  },
+  {
+   "t": "El SEPE confirma: quien cobra el subsidio para mayores de 52 años sigue cotizando para su jubilación, y por encima de la base mínima",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/11/sepe-confirma-cobra-subsidio-mayores-52-anos-sigue-cotizando-jubilacion-encima-base-minima.html",
+   "f": "2026-12-11T09:36:14Z",
+   "c": "pensiones"
   }
  ]
 }
