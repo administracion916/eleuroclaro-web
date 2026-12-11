@@ -1,11 +1,25 @@
 {
- "actualizado": "2026-12-11T06:12:00Z",
+ "actualizado": "2026-12-11T08:12:26Z",
  "items": [
   {
    "t": "Las Bolsas sufren fuertes caídas por las dudas sobre la financiación de la IA",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-11T05:34:49Z",
+   "f": "2026-12-11T08:06:08Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La disculpa del director de Nvidia, Jensen Huang, no logra apaciguar la ira en el Capitolio",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/11/6b1b9d86e9cf4ac74b8b4588.html",
+   "f": "2026-12-11T06:52:02Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Huang anuncia nuevos controles para que los chips de Nvidia eviten el contrabando a China y admite que su relación extramatrimonial fue un \"grave error…",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/11/6b1b9c9621efa04d148b4593.html",
+   "f": "2026-12-11T06:47:59Z",
    "c": "tecnologia"
   },
   {
@@ -42,20 +56,6 @@
    "u": "https://elpais.com/economia/vivienda/consultorio/2026-12-11/podemos-los-vecinos-cobrar-el-ascensor-a-los-nuevos-propietarios-del-bajo-y-el-primero-si-los-anteriores-quedaron-exentos.html",
    "f": "2026-12-11T04:30:00Z",
    "c": "general"
-  },
-  {
-   "t": "Para hacer la compra o pagar sin conexión a la red: así funcionará el euro digital",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/para-hacer-la-compra-o-pagar-sin-conexion-a-la-red-asi-funcionara-el-euro-digital.html",
-   "f": "2026-12-11T04:25:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "La inflación se vuelve a comer los salarios dos años después: la guerra en Irán desbarata la recuperación del 'shock' de Ucrania",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-se-vuelve-comer-los-salarios-dos-anos-despues-guerra-iran-desbarata-recuperacion-shock-ucrania_7071939_0.html",
-   "f": "2026-12-11T04:00:00Z",
-   "c": "precios"
   }
  ]
 }
