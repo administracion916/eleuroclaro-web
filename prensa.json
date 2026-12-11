@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-11T18:12:02Z",
+ "actualizado": "2026-12-11T20:12:04Z",
  "items": [
+  {
+   "t": "Nvidia borra el 'rally' por el retorno de Jensen Huang y llega a tocar mínimos de más de año y medio",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nvidia-borra-rally-por-retorno-jensen-huang-llega-tocar-minimos-mas-ano-medio_7072483_0.html",
+   "f": "2026-12-11T18:44:33Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Pere Navarro se despide tras ocho años al frente del Consorcio de la Zona Franca de Barcelona",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-11/pere-navarro-se-despide-tras-ocho-anos-al-frente-del-consorcio-de-la-zona-franca-de-barcelona.html",
+   "f": "2026-12-11T18:40:44Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Cómo los demócratas aún podrían tirar por la borda sus opciones en 2028",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/financial-times/2026/12/11/democratas-aun-podrian-tirar-borda-opciones-2028.html",
+   "f": "2026-12-11T18:39:48Z",
+   "c": "general"
+  },
+  {
+   "t": "El petróleo cae ante la menor demanda y los cambios políticos en Oriente Medio",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261211/11706392/petroleo-cae-menor-demanda-cambios-politicos-oriente-medio.html",
+   "f": "2026-12-11T18:22:02Z",
+   "c": "energia"
+  },
+  {
+   "t": "El Ibex 35 cierra la semana con una caída del 2,18%, pero logra salvar los 19.000 puntos",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ibex-35-cierra-semana-con-una-caida-2-18-pero-logra-salvar-los-19-000-puntos_7072479_0.html",
+   "f": "2026-12-11T18:15:33Z",
+   "c": "empresas"
+  },
   {
    "t": "La UE sube los impuestos mínimos al tabaco y obliga a gravar los derivados de la nicotina",
    "m": "El País",
@@ -21,41 +56,6 @@
    "u": "https://cincodias.elpais.com/companias/2026-12-11/los-sindicatos-piden-al-santander-reducir-la-cifra-de-afectados-por-el-ere-en-sus-filiales-digitales.html",
    "f": "2026-12-11T17:30:06Z",
    "c": "empleo"
-  },
-  {
-   "t": "España abona el penúltimo pago del rescate de 41.000 millones a la banca de 2012",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-abona-penultimo-pago-rescate-41-000-millones-banca-2012_7072451_0.html",
-   "f": "2026-12-11T17:20:09Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Pere Navarro deja el Consorci de la Zona Franca tras una etapa de ocho años",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261211/11706364/pere-navarro-deja-consorci-zona-franca-etapa-ocho-anos.html",
-   "f": "2026-12-11T17:16:19Z",
-   "c": "general"
-  },
-  {
-   "t": "El Ibex 35 cierra la semana con una caída del 2,18%, pero logra salvar los 19.000 puntos",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-semana-caida-218-logra-salvar-19000-puntos-20261211175930.html",
-   "f": "2026-12-11T16:59:30Z",
-   "c": "empresas"
-  },
-  {
-   "t": "La Generalitat actualiza los peajes con un alza máxima del 4,81%",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261211/11706345/generalitat-actualiza-peajes-alza-maxima-4-81.html",
-   "f": "2026-12-11T16:52:58Z",
-   "c": "general"
-  },
-  {
-   "t": "El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-11T16:47:52Z",
-   "c": "tipos"
   }
  ]
 }
