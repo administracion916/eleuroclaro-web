@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-12T18:11:57Z",
+ "actualizado": "2026-12-12T20:12:09Z",
  "items": [
+  {
+   "t": "Un trabajador de un estanco revela cuál es el sueldo neto que gana al año en España",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/un-trabajador-un-estanco-revela-cual-es-sueldo-neto-que-gana-ano-espana_7072683_0.html",
+   "f": "2026-12-12T19:36:56Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Las pequeñas capitales lideran ya el crecimiento del precio del alquiler",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html",
+   "f": "2026-12-12T18:15:27Z",
+   "c": "vivienda"
+  },
   {
    "t": "Wizz Air y Jet2 se suman a Ryanair y alertan de una filtración de datos de pasajeros",
    "m": "Cinco Días",
@@ -42,20 +56,6 @@
    "u": "https://www.europapress.es/economia/noticia-menu-navidad-mercadona-corte-ingles-2026-platos-preparados-precios-fechas-hacer-encargos-20261212105952.html",
    "f": "2026-12-12T09:59:52Z",
    "c": "precios"
-  },
-  {
-   "t": "Cuerpo viaja este domingo a Miami para representar al presidente del Gobierno en la Cumbre de Líderes del G20",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuerpo-viaja-domingo-miami-representar-presidente-gobierno-cumbre-lideres-g20-20261212105350.html",
-   "f": "2026-12-12T09:53:50Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Euro digital y dinero en el banco: en qué se diferencian, dónde se almacena y qué cambiará para los usuarios",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euro-digital-dinero-banco-que-se-diferencian-donde-se-almacena-que-cambiara-para-los-usuarios_7072204_0.html",
-   "f": "2026-12-12T06:00:00Z",
-   "c": "bancos"
   }
  ]
 }
