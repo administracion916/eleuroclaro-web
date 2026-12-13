@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-13T10:12:20Z",
+ "actualizado": "2026-12-13T12:12:20Z",
  "items": [
+  {
+   "t": "Casi 5.000 empleos suprimidos con el nuevo ajuste en los presupuestos franceses",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/13/5-000-empleos-suprimidos-nuevo-ajuste-presupuestos-franceses.html",
+   "f": "2026-12-13T12:04:35Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Banco de España propone cuatro indicadores para medir mejor la liquidez bancaria",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-propone-cuatro-indicadores-medir-mejor-liquidez-bancaria-20261213125955.html",
+   "f": "2026-12-13T11:59:55Z",
+   "c": "economia"
+  },
+  {
+   "t": "El 67% de los empresarios apuesta por incentivar que se trabaje más allá de la edad legal de jubilación",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/laboral-00346/noticia-67-empresarios-apuesta-incentivar-trabaje-mas-alla-edad-legal-jubilacion-20261213123451.html",
+   "f": "2026-12-13T11:34:51Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "Los convenios firmados este año contemplan una subida salarial media del 3,60%, por debajo del IPC",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-convenios-firmados-este-ano-contemplan-una-subida-salarial-media-3-60-por-debajo-ipc_7072779_0.html",
+   "f": "2026-12-13T11:32:09Z",
+   "c": "precios"
+  },
+  {
+   "t": "Banco de España alerta del riesgo de concentración en titulizaciones al caer a 29 los bancos emisores en 2025",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-alerta-riesgo-concentracion-titulizaciones-caer-29-bancos-emisores-2025-20261213121148.html",
+   "f": "2026-12-13T11:11:48Z",
+   "c": "economia"
+  },
+  {
+   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-subira-los-tipos-interes-hasta-2-75-su-reunion-este-jueves-segun-los-analistas_7072762_0.html",
+   "f": "2026-12-13T10:43:31Z",
+   "c": "tipos"
+  },
   {
    "t": "HM Hospitales alerta de la filtración de datos personales y de salud de sus pacientes",
    "m": "La Vanguardia",
@@ -14,48 +56,6 @@
    "u": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html",
    "f": "2026-12-13T08:04:35Z",
    "c": "pensiones"
-  },
-  {
-   "t": "El auge tecnológico obligará a España a redefinir su mercado laboral en cinco años",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261213/11706923/ia-2031.html",
-   "f": "2026-12-13T05:00:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El PP evita el choque con Vox por la economía",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261213/11706922/pp-evita-choque-vox-economia.html",
-   "f": "2026-12-13T05:00:00Z",
-   "c": "general"
-  },
-  {
-   "t": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-   "f": "2026-12-13T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
-   "f": "2026-12-13T04:30:01Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html",
-   "f": "2026-12-13T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "¿Un 'Milei francés' para sacar a la segunda economía de Europa de su crisis de deuda?",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/un-milei-frances-para-sacar-segunda-economia-europa-su-crisis-deuda_7072311_0.html",
-   "f": "2026-12-13T04:00:00Z",
-   "c": "general"
   }
  ]
 }
