@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-13T20:08:50Z",
+ "actualizado": "2026-12-14T06:12:22Z",
  "items": [
   {
-   "t": "Mercadona confirma los únicos cuatro días que venderá sus platos de Navidad de su sección 'Listo para comer'",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/mercadona-confirma-los-unicos-cuatro-dias-que-vendera-sus-platos-navidad-su-seccion-listo-para-comer_7072903_0.html",
-   "f": "2026-12-13T19:58:54Z",
+   "t": "Indecisión en las Bolsas europeas ante el aluvión de reuniones de bancos centrales",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-14T06:04:31Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Apenas el 27% de las empresas españolas innova, frente al 50% en la UE",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261214/11707473/apenas-27-empresas-espanolas-innova-frente-50-ue.html",
+   "f": "2026-12-14T05:00:00Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Openchip necesita 25 millones más del Govern para seguir // Ofensiva fiscal y política del PP en Foment",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261214/11707470/openchip-necesita-25-millones-mas-govern-seguir-ofensiva-fiscal-politica-pp-foment.html",
+   "f": "2026-12-14T05:00:00Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Able Human Motion despega en robótica rehabilitadora",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261214/11707448/able-human-motion-despega-robotica-rehabilitadora.html",
+   "f": "2026-12-14T05:00:00Z",
    "c": "general"
   },
   {
-   "t": "Ignacio de la Calzada, abogado laboralista: \"No pierdes tus vacaciones aunque acabe el año y te queden todavía días por disfrutar\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ignacio-calzada-abogado-laboralista-no-pierdes-vacaciones-aunque-acabe-ano-queden-todavia-dias-disfrutar_7072834_0.html",
-   "f": "2026-12-13T17:20:54Z",
-   "c": "general"
-  },
-  {
-   "t": "Jeff Bezos, fundador de Amazon, sobre el impacto de la inteligencia artificial en el mercado laboral: \"Va a generar escasez de mano de obra\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/jeff-bezos-fundador-amazon-sobre-impacto-inteligencia-artificial-mercado-laboral-va-generar-escasez-mano-obra_7072437_0.html",
-   "f": "2026-12-13T14:41:48Z",
+   "t": "La explosión de la burbuja de los chips destruye más de siete billones de valor de mercado",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-14/la-explosion-de-la-burbuja-de-los-chips-destruye-mas-de-siete-billones-de-valor-de-mercado.html",
+   "f": "2026-12-14T04:45:00Z",
    "c": "tecnologia"
   },
   {
-   "t": "Casi 5.000 empleos suprimidos con el nuevo ajuste en los presupuestos franceses",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/13/5-000-empleos-suprimidos-nuevo-ajuste-presupuestos-franceses.html",
-   "f": "2026-12-13T12:04:35Z",
-   "c": "empleo"
+   "t": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
+   "f": "2026-12-14T04:30:01Z",
+   "c": "precios"
   },
   {
-   "t": "Banco de España propone cuatro indicadores para medir mejor la liquidez bancaria",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-propone-cuatro-indicadores-medir-mejor-liquidez-bancaria-20261213125955.html",
-   "f": "2026-12-13T11:59:55Z",
-   "c": "economia"
-  },
-  {
-   "t": "El 67% de los empresarios apuesta por incentivar que se trabaje más allá de la edad legal de jubilación",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/laboral-00346/noticia-67-empresarios-apuesta-incentivar-trabaje-mas-alla-edad-legal-jubilacion-20261213123451.html",
-   "f": "2026-12-13T11:34:51Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "Banco de España alerta del riesgo de concentración en titulizaciones al caer a 29 los bancos emisores en 2025",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-alerta-riesgo-concentracion-titulizaciones-caer-29-bancos-emisores-2025-20261213121148.html",
-   "f": "2026-12-13T11:11:48Z",
-   "c": "economia"
-  },
-  {
-   "t": "HM Hospitales alerta de la filtración de datos personales y de salud de sus pacientes",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261213/11707295/hm-hospitales-alerta-filtracion-datos-personales-salud-pacientes.html",
-   "f": "2026-12-13T09:59:57Z",
+   "t": "Alemania se prepara para sentenciar el ‘caso Wirecard’, el mayor juicio financiero de su historia",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-14/alemania-se-prepara-para-sentenciar-el-caso-wirecard-el-mayor-juicio-financiero-de-su-historia.html",
+   "f": "2026-12-14T04:30:01Z",
    "c": "general"
+  },
+  {
+   "t": "Lantania refuerza su perfil crediticio tras la alianza con NMDC",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-14/lantania-refuerza-su-perfil-crediticio-tras-la-alianza-con-nmdc.html",
+   "f": "2026-12-14T04:30:00Z",
+   "c": "empresas"
   }
  ]
 }
