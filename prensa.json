@@ -1,12 +1,33 @@
 {
- "actualizado": "2026-12-14T06:12:22Z",
+ "actualizado": "2026-12-14T08:12:20Z",
  "items": [
+  {
+   "t": "Precio de los huevos desde hoy, lunes 14 de diciembre, en los supermercados: cuánto cuestan en Mercadona, Carrefour o Alcampo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/14/6b1fa1b0e4d4d84d518b4596.html",
+   "f": "2026-12-14T08:04:11Z",
+   "c": "precios"
+  },
   {
    "t": "Indecisión en las Bolsas europeas ante el aluvión de reuniones de bancos centrales",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-14T06:04:31Z",
+   "f": "2026-12-14T08:02:04Z",
    "c": "bancos"
+  },
+  {
+   "t": "Whatsapp, Instagram y Facebook (Meta) sufren caídas durante horas que afectan a miles de usuarios",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-whatsapp-instagram-facebook-meta-sufren-caidas-horas-afectan-miles-usuarios-20261214083315.html",
+   "f": "2026-12-14T07:33:15Z",
+   "c": "general"
+  },
+  {
+   "t": "La cesta de la compra de Navidad, en máximos: qué alimentos han subido más este año y cuáles dan un respiro",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/14/cesta-compra-navidad-maximos-alimentos-han-subido-ano-dan-respiro.html",
+   "f": "2026-12-14T07:10:35Z",
+   "c": "precios"
   },
   {
    "t": "Apenas el 27% de las empresas españolas innova, frente al 50% en la UE",
@@ -35,27 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-14/la-explosion-de-la-burbuja-de-los-chips-destruye-mas-de-siete-billones-de-valor-de-mercado.html",
    "f": "2026-12-14T04:45:00Z",
    "c": "tecnologia"
-  },
-  {
-   "t": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
-   "f": "2026-12-14T04:30:01Z",
-   "c": "precios"
-  },
-  {
-   "t": "Alemania se prepara para sentenciar el ‘caso Wirecard’, el mayor juicio financiero de su historia",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-14/alemania-se-prepara-para-sentenciar-el-caso-wirecard-el-mayor-juicio-financiero-de-su-historia.html",
-   "f": "2026-12-14T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "Lantania refuerza su perfil crediticio tras la alianza con NMDC",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-14/lantania-refuerza-su-perfil-crediticio-tras-la-alianza-con-nmdc.html",
-   "f": "2026-12-14T04:30:00Z",
-   "c": "empresas"
   }
  ]
 }
