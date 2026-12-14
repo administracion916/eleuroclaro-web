@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-14T14:12:06Z",
+ "actualizado": "2026-12-14T16:12:00Z",
  "items": [
+  {
+   "t": "El accidente de Urda eleva en 300.000 los pasajeros de avión en apenas un mes",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261214/11708274/accidente-urda-eleva-300-000-pasajeros-avion-apenas-mes.html",
+   "f": "2026-12-14T15:44:38Z",
+   "c": "transporte"
+  },
+  {
+   "t": "La UE empieza la agónica negociación de las cuotas de pesca en el Atlántico y el Mediterráneo para 2027",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-14/la-ue-empieza-la-agonica-negociacion-de-las-cuotas-de-pesca-en-el-atlantico-y-el-mediterraneo-para-2027.html",
+   "f": "2026-12-14T15:09:10Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
+   "f": "2026-12-14T14:59:53Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Las gestoras Bridgepoint y Partners venden al grupo británico JT Crop el negocio de herbicidas de Rovensa por 300 millones",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-14/las-gestoras-bridgepoint-y-partners-venden-al-grupo-britanico-jt-crop-el-negocio-de-herbicidas-de-rovensa-por-300-millones.html",
+   "f": "2026-12-14T14:47:34Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El IEE calcula que España podría ahorrar 75.000 millones al año si elimina gasto público superfluo",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/iee-calcula-que-espana-podria-ahorrar-75-000-millones-si-elimina-gasto-publico-superfluo_7073227_0.html",
+   "f": "2026-12-14T14:27:15Z",
+   "c": "general"
+  },
+  {
+   "t": "Reolum invierte 185 millones en la tecnología de Electric Hydrogen para impulsar La Robla Green, su complejo de combustibles renovables en León",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/14/6b1ff632e4d4d827388b45b1.html",
+   "f": "2026-12-14T14:25:06Z",
+   "c": "energia"
+  },
   {
    "t": "David Lisnard, el defensor radical del libre mercado que se enfrenta a marine Le Pen en Francia",
    "m": "Expansión",
@@ -14,48 +56,6 @@
    "u": "https://www.elmundo.es/economia/2026/12/14/6b1fe5aee85ece2c448b45aa.html",
    "f": "2026-12-14T13:37:59Z",
    "c": "general"
-  },
-  {
-   "t": "Aena capta viajeros del tren tras el siniestro de Urda en un arranque frío de la temporada de invierno",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-14/aena-capta-viajeros-del-tren-tras-el-siniestro-de-urda-en-un-arranque-frio-de-la-temporada-de-invierno.html",
-   "f": "2026-12-14T13:25:33Z",
-   "c": "transporte"
-  },
-  {
-   "t": "La Seguridad Social lo confirma: si tienes meses sin cotizar, los rellena con la base mínima al calcular tu pensión de jubilación",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/14/seguridad-social-confirma-tienes-meses-cotizar-rellena-base-minima-calcular-pension-jubilacion.html",
-   "f": "2026-12-14T13:07:34Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "CCOO pide al nuevo Gobierno mantener los compromisos con Airbus y reclama más actividad de la firma en España",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-ccoo-pide-nuevo-gobierno-mantener-compromisos-airbus-reclama-mas-actividad-firma-espana-20261214134429.html",
-   "f": "2026-12-14T12:44:29Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El Consejo de Estabilidad Financiera plantea estrechar la vigilancia sobre las operaciones en deuda de los ‘hedge funds’",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-14/el-consejo-de-estabilidad-financiera-plantea-estrechar-la-vigilancia-sobre-las-operaciones-en-deuda-de-los-hedge-funds.html",
-   "f": "2026-12-14T12:31:35Z",
-   "c": "general"
-  },
-  {
-   "t": "La 'Información Económica' y 'Business Insider España' entregan los II Premios Henneo Economía y Empresa",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/informacion-economica-business-insider-espana-entregan-los-ii-premios-henneo-economia-empresa_7073131_0.html",
-   "f": "2026-12-14T12:31:05Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Niño Becerra, economista, alerta sobre la economía de las familias en 2027: \"Gastaron lo que guardaban convencidos de que la subida de precios sería pasajera\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nino-becerra-economista-alerta-sobre-economia-familias-gastaron-guardaban-convencidos-subida-precios-seria-pasajera_7073148_0.html",
-   "f": "2026-12-14T12:21:53Z",
-   "c": "precios"
   }
  ]
 }
