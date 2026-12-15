@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-15T16:11:59Z",
+ "actualizado": "2026-12-15T18:12:23Z",
  "items": [
   {
-   "t": "Garamendi se pregunta si Vox también va a querer echar a los futbolistas extranjeros",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/15/6b21608cfdddff00528b45cf.html",
-   "f": "2026-12-15T15:45:21Z",
-   "c": "general"
-  },
-  {
-   "t": "El Santander reduce el ERE en sus filiales tecnológicas a 1.952 empleados, un 15% menos",
+   "t": "El operador de vehículos eléctricos Powerdot levanta 458 millones para acelerar su expansión",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-reduce-el-ere-en-sus-filiales-tecnologicas-a-1952-empleados-un-15-menos.html",
-   "f": "2026-12-15T15:39:17Z",
-   "c": "empleo"
+   "u": "https://cincodias.elpais.com/companias/2026-12-15/el-operador-de-vehiculos-electricos-powerdot-levanta-458-millones-para-acelerar-su-expansion.html",
+   "f": "2026-12-15T18:04:56Z",
+   "c": "transporte"
   },
   {
-   "t": "Claves para afectados por el caso Redsys: qué hacer si el banco bloquea tu tarjeta",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-15/claves-para-afectados-por-el-caso-redsys-que-hacer-si-el-banco-bloquea-tu-tarjeta.html",
-   "f": "2026-12-15T15:28:12Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Bruselas actúa contra los despidos por algoritmo",
+   "t": "Los particulares concentran el 72% de la vivienda de alquiler en Catalunya",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261215/11709167/bruselas-actua-despidos-algoritmo.html",
-   "f": "2026-12-15T15:23:31Z",
+   "u": "https://www.lavanguardia.com/economia/20261215/11709400/particulares-concentran-72-vivienda-alquiler-catalunya.html",
+   "f": "2026-12-15T17:59:18Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Banco Santander reduce el ERE de su filial tecnológica un 15%, hasta los 1.952 empleados",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/banco-santander-reduce-despidos_7073893_0.html",
+   "f": "2026-12-15T17:58:18Z",
    "c": "empleo"
   },
   {
-   "t": "Euríbor hoy, martes 15 de diciembre: subida de la tasa diaria para superar la barrera del 3,3%",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/15/6b2124c3e9cf4a10678b4585.html",
-   "f": "2026-12-15T15:11:56Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Cómo puede Eisenkot pasar página a la era Netanyahu en Israel",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/financial-times/2026/12/15/eisenkot-pasar-pagina-netanyahu-israel.html",
-   "f": "2026-12-15T15:10:40Z",
+   "t": "El Gobierno se escuda en el traspaso de poderes para evitar las últimas represalias comerciales de Trump",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-escuda-traspaso-poderes-evitar-ultimas-represalias-comerciales-trump_7073904_0.html",
+   "f": "2026-12-15T17:55:51Z",
    "c": "comercio"
   },
   {
-   "t": "La banca bloquea tarjetas tras el incidente de Redsys y asegura que están \"hipervigiladas\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-bloquea-pago-tarjetas_7073792_0.html",
-   "f": "2026-12-15T14:36:59Z",
-   "c": "bancos"
+   "t": "Pedro Ferrer suma a sus hermanas y a su primo José Luis Bonet al holding bodeguero Ferrer Wines",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261215/11709376/pedro-ferrer-suma-hermanas-primo-jose-luis-bonet-holding-bodeguero-ferrer-wines.html",
+   "f": "2026-12-15T17:48:37Z",
+   "c": "general"
   },
   {
-   "t": "Botín afirma que la oferta por Santander Brasil es una \"muestra clara\" de su confianza en el país",
+   "t": "El 'Made in Europe' de la industria del motor generará 3.600 empleos en Catalunya",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261215/11709391/made-in-europe-industria-motor-generara-3-600-empleos-catalunya.html",
+   "f": "2026-12-15T17:38:32Z",
+   "c": "empleo"
+  },
+  {
+   "t": "China sigue defraudando incluso a los pesimistas",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/financial-times/2026/12/15/china-sigue-defraudando-pesimistas.html",
+   "f": "2026-12-15T17:09:33Z",
+   "c": "comercio"
+  },
+  {
+   "t": "El Ibex 35 cae un 0,74% y pierde los 19.000 puntos, lastrado por la banca, con el crudo en 82 dólares",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-botin-afirma-oferta-santander-brasil-muestra-clara-confianza-pais-20261215153005.html",
-   "f": "2026-12-15T14:30:05Z",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-074-pierde-19000-puntos-lastrado-banca-crudo-82-dolares-20261215180933.html",
+   "f": "2026-12-15T17:09:33Z",
    "c": "bancos"
   }
  ]
