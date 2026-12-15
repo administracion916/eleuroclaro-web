@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-15T18:12:23Z",
+ "actualizado": "2026-12-15T20:12:25Z",
  "items": [
+  {
+   "t": "Iberdrola desbanca a NextEra y se convierte en la eléctrica más valiosa del mundo en Bolsa",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/iberdrola-desbanca-nextera-se-convierte-electrica-mas-valiosa-mundo-bolsa_7073963_0.html",
+   "f": "2026-12-15T19:42:19Z",
+   "c": "energia"
+  },
+  {
+   "t": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html",
+   "f": "2026-12-15T19:24:57Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Iberdrola arrebata a NextEra el trono mundial de las eléctricas en Bolsa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/iberdrola-arrebata-a-nextera-el-trono-mundial-de-las-electricas-en-bolsa.html",
+   "f": "2026-12-15T18:56:42Z",
+   "c": "energia"
+  },
+  {
+   "t": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html",
+   "f": "2026-12-15T18:53:34Z",
+   "c": "transporte"
+  },
+  {
+   "t": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
+   "f": "2026-12-15T18:14:36Z",
+   "c": "empleo"
+  },
   {
    "t": "El operador de vehículos eléctricos Powerdot levanta 458 millones para acelerar su expansión",
    "m": "Cinco Días",
@@ -21,41 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/empresas/banco-santander-reduce-despidos_7073893_0.html",
    "f": "2026-12-15T17:58:18Z",
    "c": "empleo"
-  },
-  {
-   "t": "El Gobierno se escuda en el traspaso de poderes para evitar las últimas represalias comerciales de Trump",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-escuda-traspaso-poderes-evitar-ultimas-represalias-comerciales-trump_7073904_0.html",
-   "f": "2026-12-15T17:55:51Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Pedro Ferrer suma a sus hermanas y a su primo José Luis Bonet al holding bodeguero Ferrer Wines",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261215/11709376/pedro-ferrer-suma-hermanas-primo-jose-luis-bonet-holding-bodeguero-ferrer-wines.html",
-   "f": "2026-12-15T17:48:37Z",
-   "c": "general"
-  },
-  {
-   "t": "El 'Made in Europe' de la industria del motor generará 3.600 empleos en Catalunya",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261215/11709391/made-in-europe-industria-motor-generara-3-600-empleos-catalunya.html",
-   "f": "2026-12-15T17:38:32Z",
-   "c": "empleo"
-  },
-  {
-   "t": "China sigue defraudando incluso a los pesimistas",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/financial-times/2026/12/15/china-sigue-defraudando-pesimistas.html",
-   "f": "2026-12-15T17:09:33Z",
-   "c": "comercio"
-  },
-  {
-   "t": "El Ibex 35 cae un 0,74% y pierde los 19.000 puntos, lastrado por la banca, con el crudo en 82 dólares",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-074-pierde-19000-puntos-lastrado-banca-crudo-82-dolares-20261215180933.html",
-   "f": "2026-12-15T17:09:33Z",
-   "c": "bancos"
   }
  ]
 }
