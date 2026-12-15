@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-15T14:12:08Z",
+ "actualizado": "2026-12-15T16:11:59Z",
  "items": [
   {
-   "t": "La Eurocámara confirma su apoyo al español Hernández de Cos como nuevo presidente del BCE",
+   "t": "Garamendi se pregunta si Vox también va a querer echar a los futbolistas extranjeros",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/15/6b213e8d21efa0800b8b4582.html",
-   "f": "2026-12-15T13:30:02Z",
-   "c": "tipos"
+   "u": "https://www.elmundo.es/economia/2026/12/15/6b21608cfdddff00528b45cf.html",
+   "f": "2026-12-15T15:45:21Z",
+   "c": "general"
   },
   {
-   "t": "Los gestores afrontan 2027 con más exposición a la Bolsa y menos liquidez pese a los riesgos",
+   "t": "El Santander reduce el ERE en sus filiales tecnológicas a 1.952 empleados, un 15% menos",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/los-gestores-afrontan-2027-con-mas-exposicion-a-la-bolsa-y-menos-liquidez-pese-a-los-riesgos.html",
-   "f": "2026-12-15T13:26:49Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
-   "f": "2026-12-15T13:26:44Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "La deuda pública baja al 100,3% del PIB en el tercer trimestre, casi tres puntos menos que hace un año",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-15/la-deuda-publica-baja-al-1003-del-pib-en-el-tercer-trimestre-casi-tres-puntos-menos-que-hace-un-ano.html",
-   "f": "2026-12-15T13:26:33Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-   "f": "2026-12-15T13:15:02Z",
+   "u": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-reduce-el-ere-en-sus-filiales-tecnologicas-a-1952-empleados-un-15-menos.html",
+   "f": "2026-12-15T15:39:17Z",
    "c": "empleo"
   },
   {
-   "t": "Eiffage activará un área concesional y hará compras en agua y ferrocarril para crecer en España",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-15/eiffage-activara-un-area-concesional-y-hara-compras-en-agua-y-ferrocarril-para-crecer-en-espana.html",
-   "f": "2026-12-15T13:13:11Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Adicae y Asufin exigen a la banca que informe a los afectados por el hackeo a Redsys y que les cambien sus tarjetas y credenciales",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/adicae-asufin-exigen-banca-que-informe-los-afectados-por-hackeo-redsys-que-les-cambien-sus-tarjetas-credenciales_7073741_0.html",
-   "f": "2026-12-15T13:11:08Z",
+   "t": "Claves para afectados por el caso Redsys: qué hacer si el banco bloquea tu tarjeta",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-15/claves-para-afectados-por-el-caso-redsys-que-hacer-si-el-banco-bloquea-tu-tarjeta.html",
+   "f": "2026-12-15T15:28:12Z",
    "c": "bancos"
   },
   {
-   "t": "La Eurocámara confirma su respaldo a Hernández de Cos como nuevo presidente del Banco Central Europeo",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/eurocamara-confirma-su-respaldo-hernandez-cos-como-nuevo-presidente-banco-central-europeo_7073729_0.html",
-   "f": "2026-12-15T12:54:46Z",
+   "t": "Bruselas actúa contra los despidos por algoritmo",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261215/11709167/bruselas-actua-despidos-algoritmo.html",
+   "f": "2026-12-15T15:23:31Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Euríbor hoy, martes 15 de diciembre: subida de la tasa diaria para superar la barrera del 3,3%",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/15/6b2124c3e9cf4a10678b4585.html",
+   "f": "2026-12-15T15:11:56Z",
    "c": "tipos"
+  },
+  {
+   "t": "Cómo puede Eisenkot pasar página a la era Netanyahu en Israel",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/financial-times/2026/12/15/eisenkot-pasar-pagina-netanyahu-israel.html",
+   "f": "2026-12-15T15:10:40Z",
+   "c": "comercio"
+  },
+  {
+   "t": "La banca bloquea tarjetas tras el incidente de Redsys y asegura que están \"hipervigiladas\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-bloquea-pago-tarjetas_7073792_0.html",
+   "f": "2026-12-15T14:36:59Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Botín afirma que la oferta por Santander Brasil es una \"muestra clara\" de su confianza en el país",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-botin-afirma-oferta-santander-brasil-muestra-clara-confianza-pais-20261215153005.html",
+   "f": "2026-12-15T14:30:05Z",
+   "c": "bancos"
   }
  ]
 }
