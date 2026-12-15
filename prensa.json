@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-15T20:12:25Z",
+ "actualizado": "2026-12-15T22:13:07Z",
  "items": [
+  {
+   "t": "Iberdrola arrebata a NextEra el trono mundial de las eléctricas en Bolsa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/iberdrola-arrebata-a-nextera-el-trono-mundial-de-las-electricas-en-bolsa.html",
+   "f": "2026-12-15T21:22:00Z",
+   "c": "energia"
+  },
+  {
+   "t": "Redsys pide disculpas por el ciberataque que afectó a 500.000 tarjetas y asegura que se pueden seguir utilizando con normalidad",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/redsys-pide-disculpas-por-ciberataque-que-afecto-500-000-tarjetas-asegura-que-se-pueden-seguir-utilizando-con-normalidad_7073977_0.html",
+   "f": "2026-12-15T20:42:19Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El G20 pacta responder a los riesgos laborales y de ciberseguridad de la IA",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/15/g20-pacta-responder-riesgos-laborales-ciberseguridad-ia.html",
+   "f": "2026-12-15T20:30:17Z",
+   "c": "tecnologia"
+  },
   {
    "t": "Iberdrola desbanca a NextEra y se convierte en la eléctrica más valiosa del mundo en Bolsa",
    "m": "20minutos",
@@ -14,13 +35,6 @@
    "u": "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html",
    "f": "2026-12-15T19:24:57Z",
    "c": "vivienda"
-  },
-  {
-   "t": "Iberdrola arrebata a NextEra el trono mundial de las eléctricas en Bolsa",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/iberdrola-arrebata-a-nextera-el-trono-mundial-de-las-electricas-en-bolsa.html",
-   "f": "2026-12-15T18:56:42Z",
-   "c": "energia"
   },
   {
    "t": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035",
@@ -42,20 +56,6 @@
    "u": "https://cincodias.elpais.com/companias/2026-12-15/el-operador-de-vehiculos-electricos-powerdot-levanta-458-millones-para-acelerar-su-expansion.html",
    "f": "2026-12-15T18:04:56Z",
    "c": "transporte"
-  },
-  {
-   "t": "Los particulares concentran el 72% de la vivienda de alquiler en Catalunya",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261215/11709400/particulares-concentran-72-vivienda-alquiler-catalunya.html",
-   "f": "2026-12-15T17:59:18Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "Banco Santander reduce el ERE de su filial tecnológica un 15%, hasta los 1.952 empleados",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/banco-santander-reduce-despidos_7073893_0.html",
-   "f": "2026-12-15T17:58:18Z",
-   "c": "empleo"
   }
  ]
 }
