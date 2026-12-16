@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-11-27",
- "periodo": "octubre de 2026",
+ "actualizado": "2026-12-16",
+ "periodo": "noviembre de 2026",
  "anyo": 2026,
- "mes": 10,
- "general": 4.9,
+ "mes": 11,
+ "general": 4.0,
  "grupos": [
   {
    "codigo": "01",
    "nombre": "Alimentos y bebidas no alcohólicas",
-   "tasa": 2.4
+   "tasa": 2.1
   },
   {
    "codigo": "02",
    "nombre": "Bebidas alcohólicas y tabaco",
-   "tasa": 2.8
+   "tasa": 3.3
   },
   {
    "codigo": "03",
    "nombre": "Vestido y calzado",
-   "tasa": 1.8
+   "tasa": -1.5
   },
   {
    "codigo": "04",
    "nombre": "Vivienda, agua, electricidad, gas y otros combustibles",
-   "tasa": 7.6
+   "tasa": 8.2
   },
   {
    "codigo": "05",
@@ -33,42 +33,42 @@
   {
    "codigo": "06",
    "nombre": "Sanidad",
-   "tasa": 2.0
+   "tasa": 1.9
   },
   {
    "codigo": "07",
    "nombre": "Transporte",
-   "tasa": 10.3
+   "tasa": 6.5
   },
   {
    "codigo": "08",
    "nombre": "Información y comunicaciones",
-   "tasa": 4.2
+   "tasa": 4.3
   },
   {
    "codigo": "09",
    "nombre": "Actividades recreativas, deporte y cultura",
-   "tasa": 4.1
+   "tasa": 3.3
   },
   {
    "codigo": "10",
    "nombre": "Enseñanza",
-   "tasa": 2.3
+   "tasa": 2.2
   },
   {
    "codigo": "11",
    "nombre": "Restaurantes y servicios de alojamiento",
-   "tasa": 4.8
+   "tasa": 4.4
   },
   {
    "codigo": "12",
    "nombre": "Seguros y servicios financieros",
-   "tasa": 3.5
+   "tasa": 3.6
   },
   {
    "codigo": "13",
    "nombre": "Cuidado personal, protección social, y bienes y servicios diversos",
-   "tasa": 3.1
+   "tasa": 2.8
   }
  ],
  "general_historia": [
@@ -310,7 +310,7 @@
   {
    "anyo": 2026,
    "mes": 11,
-   "tasa": 4.1
+   "tasa": 4.0
   }
  ],
  "fuente": "INE, Índice de Precios de Consumo, variación anual por grupos (tabla 79181)",
