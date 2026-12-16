@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-16T10:12:01Z",
+ "actualizado": "2026-12-16T12:12:13Z",
  "items": [
   {
-   "t": "Redsys pide disculpas tras el ciberataque y lanza un mensaje de tranquilidad: \"Seguiremos trabajando con las entidades para protegeros\"",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b225c71e4d4d83c5d8b457a.html",
-   "f": "2026-12-16T09:43:33Z",
-   "c": "tecnologia"
+   "t": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+   "f": "2026-12-16T12:03:11Z",
+   "c": "empleo"
   },
   {
-   "t": "El BEI sube su apuesta en seguridad y defensa: se alía con BBVA para movilizar 300 millones",
+   "t": "OHLA obtiene el visto bueno para la obra de 760 millones de ampliación del puerto de Miami",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-16/el-bei-sube-su-apuesta-en-seguridad-y-defensa-se-alia-con-bbva-para-movilizar-300-millones.html",
-   "f": "2026-12-16T09:38:23Z",
-   "c": "bancos"
+   "u": "https://cincodias.elpais.com/companias/2026-12-16/ohla-obtiene-el-visto-bueno-para-la-obra-de-760-millones-de-ampliacion-del-puerto-de-miami.html",
+   "f": "2026-12-16T12:02:34Z",
+   "c": "comercio"
   },
   {
-   "t": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/inditex-destrona-a-lvmh-y-recupera-el-liderazgo-de-la-moda-europea-en-bolsa.html",
-   "f": "2026-12-16T09:25:58Z",
+   "t": "Inditex supera a la matriz de Louis Vuitton en Bolsa y se erige como líder mundial de la moda",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-inditex-supera-matriz-louis-vuitton-bolsa-erige-lider-mundial-moda-20261216125904.html",
+   "f": "2026-12-16T11:59:04Z",
    "c": "empresas"
   },
   {
-   "t": "La Eurocámara presiona para fabricar motores de combustión después del 2035",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261216/11709638/eurocamara-presiona-fabricar-motores-combustion-2025.html",
-   "f": "2026-12-16T09:12:21Z",
-   "c": "general"
-  },
-  {
-   "t": "Cobrar una pensión de jubilación y seguir trabajando: los casos en los que es posible",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/16/6b224f7fe4d4d8cc068b459a.html",
-   "f": "2026-12-16T09:05:44Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "CBNK Banco acelera la digitalización de su modelo de asesoramiento en inversión con la suma de OpenSolution",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-cbnk-banco-acelera-digitalizacion-modelo-asesoramiento-inversion-suma-opensolution-20261216095953.html",
-   "f": "2026-12-16T08:59:53Z",
-   "c": "bancos"
-  },
-  {
-   "t": "¿Tu tarjeta está afectada por el ciberataque sufrido por Redsys?",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261216/11709750/tarjeta-afectada-ciberataque-redsys.html",
-   "f": "2026-12-16T08:47:15Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Iberdrola y Conservas Calvo se alían para reducir más de 2.000 toneladas de CO2 al año",
+   "t": "La tasa de empleo sube más de un punto entre las personas con discapacidad, pero solo 3 de cada 10 trabajan",
    "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/iberdrola-conservas-calvo-se-alian-para-reducir-mas-2-000-toneladas-co2-ano_7074069_0.html",
-   "f": "2026-12-16T08:43:21Z",
-   "c": "general"
+   "u": "https://www.20minutos.es/capaces/tasa-empleo-sube-mas-un-punto-entre-las-personas-con-discapacidad-pero-solo-3-cada-10-trabajan_7074213_0.html",
+   "f": "2026-12-16T11:55:03Z",
+   "c": "empleo"
+  },
+  {
+   "t": "BlackRock destaca España como destino inversor en Europa pero potencia EEUU por las mejores perspectivas",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/blackrock-espana-destino-inversor-pero-potencia-eeuu_7074151_0.html",
+   "f": "2026-12-16T11:51:09Z",
+   "c": "comercio"
+  },
+  {
+   "t": "OHLA recibe el visto bueno para modernizar el muelle norte del Puerto de Miami (EEUU) por hasta 760 millones",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-ohla-recibe-visto-bueno-modernizar-muelle-norte-puerto-miami-eeuu-760-millones-20261216124526.html",
+   "f": "2026-12-16T11:45:26Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Euríbor hoy, miércoles 16 de diciembre: se recupera con fuerza pero todavía no afecta a las hipotecas",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/16/6b2273c321efa0ea5e8b4580.html",
+   "f": "2026-12-16T11:41:29Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
+   "f": "2026-12-16T11:35:32Z",
+   "c": "pensiones"
   }
  ]
 }
