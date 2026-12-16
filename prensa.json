@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-16T18:12:10Z",
+ "actualizado": "2026-12-16T20:12:09Z",
  "items": [
   {
-   "t": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez",
+   "t": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html",
-   "f": "2026-12-16T18:05:00Z",
-   "c": "general"
+   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
+   "f": "2026-12-16T19:53:37Z",
+   "c": "economia"
   },
   {
-   "t": "Los sindicatos presentan una contrapropuesta al Santander para reducir el impacto del ERE en las filiales tecnológicas",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-16/los-sindicatos-presentan-una-contrapropuesta-al-santander-para-reducir-el-impacto-del-ere-en-las-filiales-tecnologicas.html",
-   "f": "2026-12-16T17:50:04Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Soraya Sáenz de Santamaría, nueva consejera de la farmacéutica Rovi para sustituir a Fátima Báñez",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-para-sustituir-fatima-banez_7074462_0.html",
-   "f": "2026-12-16T17:40:46Z",
-   "c": "general"
-  },
-  {
-   "t": "Stellantis estrenará en 2027 una nueva plataforma para abaratar un 20% sus costes de fabricación",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-16/stellantis-estrenara-en-2027-una-nueva-plataforma-para-abaratar-un-20-sus-costes-de-fabricacion.html",
-   "f": "2026-12-16T17:19:54Z",
-   "c": "precios"
+   "t": "Repsol y dos energéticas indias firman un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/energia-00341/noticia-repsol-dos-energeticas-indias-firman-contrato-venezuela-explotar-yacimiento-petrocarabobo-20261216204110.html",
+   "f": "2026-12-16T19:41:10Z",
+   "c": "energia"
   },
   {
    "t": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-   "f": "2026-12-16T17:15:58Z",
+   "f": "2026-12-16T19:40:39Z",
    "c": "empresas"
   },
   {
-   "t": "La UE e India ratifican “la madre de todos los acuerdos” comerciales",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261216/11710328/ue-e-india-ratifican-madre-todos-acuerdos-comerciales.html",
-   "f": "2026-12-16T17:12:57Z",
-   "c": "comercio"
+   "t": "Argentina cae en recesión técnica con una caída del PIB del 1,6 % en el tercer trimestre",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/16/6b22e5d2fc6c83dd7a8b45a4.html",
+   "f": "2026-12-16T19:26:20Z",
+   "c": "economia"
   },
   {
-   "t": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
-   "f": "2026-12-16T17:09:26Z",
-   "c": "general"
+   "t": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+   "f": "2026-12-16T19:24:29Z",
+   "c": "transporte"
   },
   {
-   "t": "El Ibex 35 pierde un 1,24% y se aleja de los 19.000 puntos en su quinto desplome consecutivo",
+   "t": "El Banco de España reclama a las entidades que informen y protejan a los clientes afectados por el ciberataque a Redsys",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-reclama-las-entidades-que-informen-protejan-los-clientes-afectados-por-ciberataque-redsys_7074500_0.html",
+   "f": "2026-12-16T19:18:10Z",
+   "c": "economia"
+  },
+  {
+   "t": "Aena advierte de que un hackeo a sus datos el pasado 14 de diciembre robó información personal de sus clientes",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
+   "f": "2026-12-16T18:56:41Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Aena sufre un acceso no autorizado externo y la filtración de datos",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-pierde-124-aleja-19000-puntos-quinto-desplome-consecutivo-20261216180644.html",
-   "f": "2026-12-16T17:06:44Z",
-   "c": "empresas"
+   "u": "https://www.europapress.es/economia/noticia-aena-sufre-acceso-no-autorizado-externo-filtracion-datos-20261216195521.html",
+   "f": "2026-12-16T18:55:21Z",
+   "c": "transporte"
   }
  ]
 }
