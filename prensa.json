@@ -1,6 +1,34 @@
 {
- "actualizado": "2026-12-16T22:11:57Z",
+ "actualizado": "2026-12-16T23:09:47Z",
  "items": [
+  {
+   "t": "Telefónica cierra la venta de sus empresas en México por 420 millones de euros",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
+   "f": "2026-12-16T23:05:00Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El valor de la bolsa española iguala por primera vez desde 2014 a toda la economía nacional",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/17/6b22a68ee85ece4b718b45bd.html",
+   "f": "2026-12-16T23:01:13Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Telefónica cierra la venta de su filial en México por 422 millones de euros",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html",
+   "f": "2026-12-16T22:04:45Z",
+   "c": "general"
+  },
+  {
+   "t": "Pablo Hernández de Cos es ya oficialmente el próximo presidente del BCE: \"El euro está en buenas manos\"",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/16/6b230735fc6c8312718b457c.html",
+   "f": "2026-12-16T21:58:10Z",
+   "c": "tipos"
+  },
   {
    "t": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
    "m": "Cinco Días",
@@ -16,13 +44,6 @@
    "c": "tipos"
   },
   {
-   "t": "Telefónica cierra la venta de su filial en México por 422 millones de euros",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-telefonica-cierra-venta-filial-mexico-422-millones-euros-20261216224615.html",
-   "f": "2026-12-16T21:46:15Z",
-   "c": "general"
-  },
-  {
    "t": "El G20 no logra desbloquear el relevo al frente de la ONU",
    "m": "Expansión",
    "u": "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
@@ -35,27 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/repsol-dos-energeticas-indias-firman-un-contrato-venezuela-para-explotar-yacimiento-petrocarabobo_7074522_0.html",
    "f": "2026-12-16T20:17:40Z",
    "c": "energia"
-  },
-  {
-   "t": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
-   "f": "2026-12-16T19:53:37Z",
-   "c": "economia"
-  },
-  {
-   "t": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-   "f": "2026-12-16T19:40:39Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Argentina cae en recesión técnica con una caída del PIB del 1,6 % en el tercer trimestre",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/16/6b22e5d2fc6c83dd7a8b45a4.html",
-   "f": "2026-12-16T19:26:20Z",
-   "c": "economia"
   }
  ]
 }
