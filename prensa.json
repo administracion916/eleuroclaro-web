@@ -1,19 +1,47 @@
 {
- "actualizado": "2026-12-16T20:12:09Z",
+ "actualizado": "2026-12-16T22:11:57Z",
  "items": [
+  {
+   "t": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
+   "f": "2026-12-16T21:54:17Z",
+   "c": "empresas"
+  },
+  {
+   "t": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+   "f": "2026-12-16T21:47:27Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Telefónica cierra la venta de su filial en México por 422 millones de euros",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-telefonica-cierra-venta-filial-mexico-422-millones-euros-20261216224615.html",
+   "f": "2026-12-16T21:46:15Z",
+   "c": "general"
+  },
+  {
+   "t": "El G20 no logra desbloquear el relevo al frente de la ONU",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
+   "f": "2026-12-16T20:21:19Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Repsol y dos energéticas indias firman un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/repsol-dos-energeticas-indias-firman-un-contrato-venezuela-para-explotar-yacimiento-petrocarabobo_7074522_0.html",
+   "f": "2026-12-16T20:17:40Z",
+   "c": "energia"
+  },
   {
    "t": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
    "f": "2026-12-16T19:53:37Z",
    "c": "economia"
-  },
-  {
-   "t": "Repsol y dos energéticas indias firman un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/energia-00341/noticia-repsol-dos-energeticas-indias-firman-contrato-venezuela-explotar-yacimiento-petrocarabobo-20261216204110.html",
-   "f": "2026-12-16T19:41:10Z",
-   "c": "energia"
   },
   {
    "t": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
@@ -28,34 +56,6 @@
    "u": "https://www.elmundo.es/economia/2026/12/16/6b22e5d2fc6c83dd7a8b45a4.html",
    "f": "2026-12-16T19:26:20Z",
    "c": "economia"
-  },
-  {
-   "t": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
-   "f": "2026-12-16T19:24:29Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El Banco de España reclama a las entidades que informen y protejan a los clientes afectados por el ciberataque a Redsys",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-reclama-las-entidades-que-informen-protejan-los-clientes-afectados-por-ciberataque-redsys_7074500_0.html",
-   "f": "2026-12-16T19:18:10Z",
-   "c": "economia"
-  },
-  {
-   "t": "Aena advierte de que un hackeo a sus datos el pasado 14 de diciembre robó información personal de sus clientes",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
-   "f": "2026-12-16T18:56:41Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Aena sufre un acceso no autorizado externo y la filtración de datos",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-aena-sufre-acceso-no-autorizado-externo-filtracion-datos-20261216195521.html",
-   "f": "2026-12-16T18:55:21Z",
-   "c": "transporte"
   }
  ]
 }
