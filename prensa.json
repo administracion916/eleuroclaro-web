@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-16T06:12:16Z",
+ "actualizado": "2026-12-16T08:12:06Z",
  "items": [
+  {
+   "t": "Las Bolsas no levantan cabeza: los 18.800 puntos del Ibex peligran",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-16T08:04:14Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Jubilarse a los 63 años: esta es la cantidad de dinero que puedes perder de tu pensión si decides dejar de trabajar antes",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/15/6b20fd54e85ece39218b45aa.html",
+   "f": "2026-12-16T07:41:48Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
+   "f": "2026-12-16T07:38:50Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "Jensen Huang reconoce aún más relaciones con mujeres extranjeras",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261216/11709705/jensen-huang-relaciones-reconoce-nvidia.html",
+   "f": "2026-12-16T07:01:49Z",
+   "c": "general"
+  },
+  {
+   "t": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+   "f": "2026-12-16T06:50:20Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "La UE acuerda las cuotas de pesca para 2027 \"con sabor agridulce\" para España",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/16/6b222d46e4d4d84f788b45a2.html",
+   "f": "2026-12-16T06:33:49Z",
+   "c": "comercio"
+  },
+  {
+   "t": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres días menos",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html",
+   "f": "2026-12-16T06:17:09Z",
+   "c": "comercio"
+  },
   {
    "t": "La CNMC prevé impedir que Telefónica suba el alquiler de canalizaciones a las ‘telecos’",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261216/11709455/cnmc-preve-impedir-telefonica-suba-alquiler-canalizaciones-telecos.html",
    "f": "2026-12-16T05:00:00Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "El Govern compra el Parc Tecnològic del Vallès al Consorci de la Zona Franca",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261216/11709447/govern-compra-parc-tecnologic-valles-consorci-zona-franca.html",
-   "f": "2026-12-16T05:00:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Santander, Banco del Año 2026 en el mundo según The Banker: las claves del premio",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261216/11692321/santander-banco-ano-2026-mundo-the-banker-claves-premio-brl-gbc.html",
-   "f": "2026-12-16T04:55:00Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Las ofertas del Black Friday alivian la inflación al acentuar las rebajas en los precios de la ropa",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-16/las-ofertas-del-black-friday-alivian-la-inflacion-al-acentuar-las-rebajas-en-los-precios-de-la-ropa.html",
-   "f": "2026-12-16T04:45:01Z",
-   "c": "precios"
-  },
-  {
-   "t": "Repsol recibe petróleo de Venezuela al mayor ritmo en casi 25 años en pleno choque entre Feijóo y Delcy Rodríguez",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-16/repsol-recibe-petroleo-de-venezuela-al-mayor-ritmo-en-25-anos-en-plena-ofensiva-de-feijoo-contra-delcy-rodriguez.html",
-   "f": "2026-12-16T04:45:00Z",
-   "c": "energia"
-  },
-  {
-   "t": "La banca de inversión certifica el cierre del grifo de Nvidia para la IA",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-16/la-banca-de-inversion-certifica-el-cierre-del-grifo-de-nvidia-para-la-ia.html",
-   "f": "2026-12-16T04:45:00Z",
-   "c": "bancos"
-  },
-  {
-   "t": "La justicia tumba el concurso de viajes de los ministerios al exigir que el 40% del personal sean mujeres",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-16/la-justicia-tumba-el-concurso-de-viajes-de-los-ministerios-al-exigir-que-el-40-del-personal-sean-mujeres.html",
-   "f": "2026-12-16T04:30:01Z",
-   "c": "transporte"
-  },
-  {
-   "t": "De fábrica a viviendas en Chamartín: el laboratorio Alter pone a la venta su histórica sede madrileña",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-16/de-fabrica-a-viviendas-en-chamartin-el-laboratorio-alter-pone-a-la-venta-su-historica-sede-madrilena.html",
-   "f": "2026-12-16T04:15:00Z",
    "c": "vivienda"
   }
  ]
