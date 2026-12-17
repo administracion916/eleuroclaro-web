@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-17T08:12:29Z",
+ "actualizado": "2026-12-17T10:12:08Z",
  "items": [
   {
-   "t": "El Ibex recupera posiciones tras cinco jornadas de recortes",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-17T08:02:00Z",
+   "t": "Los costes laborales y los salarios marcan cifras récord en 26 años para un tercer trimestre",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/17/costes-laborales-salarios-marcan-cifras-record-26-anos-tercer-trimestre.html",
+   "f": "2026-12-17T09:56:29Z",
    "c": "empleo"
   },
   {
-   "t": "Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur",
+   "t": "Armani acepta vender participaciones a L’Oreal y EssilorLuxottica para cumplir los deseos de su fundador",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-17/armani-acepta-vender-participaciones-a-loreal-y-essilorluxottica-para-cumplir-los-deseos-de-su-fundador.html",
+   "f": "2026-12-17T09:48:38Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El Senado de EE.UU. aprueba una ley para prohibir la venta de vehículos chinos hasta el 2042",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261217/11710776/senado-ee-uu-aprueba-ley-prohibir-venta-vehiculos-chinos-2042.html",
+   "f": "2026-12-17T09:45:08Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
+   "f": "2026-12-17T09:12:31Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Si debes dinero a Hacienda, puede llevarse todo el saldo de tu cuenta: depende de dónde venga",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/17/6b239eea21efa02c298b457f.html",
+   "f": "2026-12-17T09:10:11Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "FCC sube casi un 6% tras salir de su filial Aqualia con la venta de su 51% a IFM por 2.900 millones",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-deoleo-preve-disolucion-liquidacion-vender-negocio-dcoop-acesur-20261217085245.html",
-   "f": "2026-12-17T07:52:45Z",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-fcc-sube-casi-salir-filial-aqualia-venta-51-ifm-2900-millones-20261217095938.html",
+   "f": "2026-12-17T08:59:38Z",
    "c": "general"
   },
   {
-   "t": "Korean Air absorbe a Asiana: 230 aviones y 15.921 millones de euros en ingresos anuales",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/17/6b238d4ce85ece687f8b4570.html",
-   "f": "2026-12-17T07:20:50Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+   "t": "El secretario de Comercio de EEUU comparece este jueves ante el Senado por el caso de Nvidia y China",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
-   "f": "2026-12-17T07:11:16Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Las compras públicas de IA casi se triplican y alcanzan las 699 hasta noviembre de 2026",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-compras-publicas-ia-casi-triplican-alcanzan-699-noviembre-2026-20261217080053.html",
-   "f": "2026-12-17T07:00:53Z",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-secretario-comercio-eeuu-comparece-jueves-senado-caso-nvidia-china-20261217095638.html",
+   "f": "2026-12-17T08:56:38Z",
    "c": "tecnologia"
   },
   {
-   "t": "FCC hace caja con el negocio del agua: vende el 51% de Aqualia a su socio IFM por 2.900 millones",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-17/fcc-vende-el-51-de-aqualia-a-su-socio-ifm-por-2900-millones.html",
-   "f": "2026-12-17T06:50:50Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Sale el primer tren AVE desde Madrid a Andalucía tras el accidente de Urda (Toledo)",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
-   "f": "2026-12-17T06:23:13Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
-   "f": "2026-12-17T06:02:39Z",
-   "c": "empresas"
+   "t": "Los costes laborales marcan cifras récord tras crecer un 3,5% en el tercer trimestre",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261217/11710753/costes-laborales-marcan-cifras-record-crecer-3-5-tercer-trimestre.html",
+   "f": "2026-12-17T08:49:37Z",
+   "c": "general"
   }
  ]
 }
