@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-16T23:09:47Z",
+ "actualizado": "2026-12-17T06:12:10Z",
  "items": [
   {
-   "t": "Telefónica cierra la venta de sus empresas en México por 420 millones de euros",
+   "t": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
+   "f": "2026-12-17T06:02:39Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Se reanuda la alta velocidad entre Sevilla y Madrid, con la tranquilidad entre los viajeros: “El alarmismo lo han puesto los políticos”",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html",
+   "f": "2026-12-17T05:49:57Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Un inversor mexicano se queda con Màgic Badalona",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
-   "f": "2026-12-16T23:05:00Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El valor de la bolsa española iguala por primera vez desde 2014 a toda la economía nacional",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/17/6b22a68ee85ece4b718b45bd.html",
-   "f": "2026-12-16T23:01:13Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Telefónica cierra la venta de su filial en México por 422 millones de euros",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html",
-   "f": "2026-12-16T22:04:45Z",
+   "u": "https://www.lavanguardia.com/economia/20261217/11710414/inversor-mexicano-queda-magic-badalona.html",
+   "f": "2026-12-17T05:00:00Z",
    "c": "general"
   },
   {
-   "t": "Pablo Hernández de Cos es ya oficialmente el próximo presidente del BCE: \"El euro está en buenas manos\"",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/16/6b230735fc6c8312718b457c.html",
-   "f": "2026-12-16T21:58:10Z",
-   "c": "tipos"
+   "t": "El mercado de la vivienda pierde fuelle lastrado por la escasez y los precios",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261217/11710376/mercado-vivienda-pierde-fuelle-lastrado-escasez-precios.html",
+   "f": "2026-12-17T05:00:00Z",
+   "c": "vivienda"
   },
   {
-   "t": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
-   "f": "2026-12-16T21:54:17Z",
-   "c": "empresas"
+   "t": "La IA deja sin trabajo a los padres: los agentes empiezan a comprar regalos navideños",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261217/11710296/ia-navidad-pablo-foncillas-pf-video-seo-lv.html",
+   "f": "2026-12-17T05:00:00Z",
+   "c": "tecnologia"
   },
   {
-   "t": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
+   "t": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
    "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
-   "f": "2026-12-16T21:47:27Z",
-   "c": "tipos"
-  },
-  {
-   "t": "El G20 no logra desbloquear el relevo al frente de la ONU",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
-   "f": "2026-12-16T20:21:19Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Repsol y dos energéticas indias firman un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/repsol-dos-energeticas-indias-firman-un-contrato-venezuela-para-explotar-yacimiento-petrocarabobo_7074522_0.html",
-   "f": "2026-12-16T20:17:40Z",
+   "u": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+   "f": "2026-12-17T04:45:01Z",
    "c": "energia"
+  },
+  {
+   "t": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
+   "f": "2026-12-17T04:45:00Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Estas son las nuevas cuantías de las pensiones mínimas en 2027, según el BOE: consulta la tabla completa",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/estas-son-las-nuevas-cuantias-las-pensiones-minimas-2027-segun-boe-consulta-tabla-completa_7074226_0.html",
+   "f": "2026-12-17T04:30:00Z",
+   "c": "pensiones"
   }
  ]
 }
