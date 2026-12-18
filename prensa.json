@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-18T10:12:24Z",
+ "actualizado": "2026-12-18T11:30:11Z",
  "items": [
   {
-   "t": "Las hipotecas se hunden un 19,6% en octubre, su mayor caída desde 2023",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261218/11711873/hipotecas-hunden-19-6-octubre-mayor-caida-2023.html",
-   "f": "2026-12-18T10:05:11Z",
-   "c": "tipos"
-  },
-  {
-   "t": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
-   "f": "2026-12-18T09:43:57Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "Sacyr cierra una refinanciación de 1.079 millones para el ferrocarril central de Uruguay",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-18/sacyr-cierra-una-refinanciacion-de-1079-millones-para-el-ferrocarril-central-de-uruguy.html",
-   "f": "2026-12-18T09:36:04Z",
-   "c": "transporte"
-  },
-  {
-   "t": "La Junta de Andalucía paga 398,66 euros al mes a los abuelos que acogen a un nieto: esta es la única condición",
+   "t": "Estas 10 fórmulas construyen ecosistema tecnológico y España las maneja todas, aunque no con la misma intensidad",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/18/6b24f1f321efa0e0648b45ba.html",
-   "f": "2026-12-18T09:34:09Z",
-   "c": "general"
+   "u": "https://www.elmundo.es/economia/2026/12/18/6b25150de4d4d83b5e8b457b.html",
+   "f": "2026-12-18T11:25:49Z",
+   "c": "tecnologia"
   },
   {
-   "t": "Subida de sueldo en Mercadona en 2027: un 6,5% adicional al IPC y una paga extra",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-mercadona-destinara-1300-millones-elevar-poder-adquisitivo-plantilla-2027-20261218103143.html",
-   "f": "2026-12-18T09:31:43Z",
-   "c": "precios"
-  },
-  {
-   "t": "Mercadona subirá un 6,5% el sueldo de sus trabajadores, además del IPC",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/18/6b24fcaefdddff74038b45b0.html",
-   "f": "2026-12-18T09:31:42Z",
-   "c": "precios"
-  },
-  {
-   "t": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
-   "f": "2026-12-18T09:22:40Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+   "t": "II Premios Henneo Economía y Empresa",
    "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html",
-   "f": "2026-12-18T09:01:08Z",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ii-premios-henneo-economia-empresa-1797527215_7074968_4.html",
+   "f": "2026-12-18T11:07:41Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El salario que permite unas condiciones de vida dignas en Barcelona y el área metropolitana sube un 3,85%",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261218/11711944/salario-permite-condiciones-vida-dignas-area-metropolitana-sube-3-85.html",
+   "f": "2026-12-18T11:01:20Z",
+   "c": "empleo"
+  },
+  {
+   "t": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+   "f": "2026-12-18T11:00:52Z",
+   "c": "precios"
+  },
+  {
+   "t": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
+   "f": "2026-12-18T11:00:51Z",
+   "c": "precios"
+  },
+  {
+   "t": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
+   "f": "2026-12-18T11:00:29Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+   "f": "2026-12-18T11:00:22Z",
+   "c": "precios"
+  },
+  {
+   "t": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento en el 2,2%",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html",
+   "f": "2026-12-18T11:00:17Z",
    "c": "precios"
   }
  ]
