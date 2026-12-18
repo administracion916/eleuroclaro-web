@@ -1,15 +1,50 @@
 {
- "actualizado": "2026-12-18T06:12:17Z",
+ "actualizado": "2026-12-18T08:12:06Z",
  "items": [
   {
    "t": "Pesimismo en los parqués pese a la subida del Nasdaq",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-18T05:45:35Z",
+   "f": "2026-12-18T08:06:21Z",
    "c": "general"
   },
   {
-   "t": "La ola de cibertaques golpea a la Agencia Tributaria, Booking y Milanuncios: a quién afecta y qué buscan los hackers",
+   "t": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-hipotecas-viviendas-desploman-196-octubre-rompen-dos-meses-ascensos-20261218090034.html",
+   "f": "2026-12-18T08:00:34Z",
+   "c": "tipos"
+  },
+  {
+   "t": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-18/el-nuevo-ceo-no-logra-salvar-a-nike-y-decepciona-con-sus-beneficios-por-la-caida-record-de-ventas-en-china.html",
+   "f": "2026-12-18T07:55:16Z",
+   "c": "comercio"
+  },
+  {
+   "t": "El secretario de Comercio de Trump cree que Alice Huang será imputada \"muy pronto\"",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/17/6b2400bbe9cf4ad70b8b4582.html",
+   "f": "2026-12-18T07:34:59Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Milei dice que Argentina “sigue creciendo” pese a que la recesión ya es oficial",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261218/11711674/javier-milei-argentina-economia-recesion-pib.html",
+   "f": "2026-12-18T07:28:06Z",
+   "c": "economia"
+  },
+  {
+   "t": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
+   "f": "2026-12-18T06:24:21Z",
+   "c": "tipos"
+  },
+  {
+   "t": "La ola de ciberataques golpea a la Agencia Tributaria, Booking y Milanuncios: a quién afecta y qué buscan los hackers",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
    "f": "2026-12-18T05:00:00Z",
@@ -21,41 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261218/11708919/vivienda-inmobiliaria-promocion-inversion-mercado-construccion-suelo-crecimiento-calidad-diversificacion-brl.html",
    "f": "2026-12-18T04:55:00Z",
    "c": "vivienda"
-  },
-  {
-   "t": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
-   "f": "2026-12-18T04:30:01Z",
-   "c": "bancos"
-  },
-  {
-   "t": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-   "f": "2026-12-18T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "El traspaso de poderes de Lagarde a Cos: energía cara, efectos de segunda ronda y nubarrones de incertidumbre",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/el-traspaso-de-poderes-de-lagarde-a-cos-energia-cara-efectos-de-segunda-ronda-y-nubarrones-de-incertidumbre.html",
-   "f": "2026-12-18T04:30:01Z",
-   "c": "tipos"
-  },
-  {
-   "t": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
-   "f": "2026-12-18T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "La guerra de Irán frustra los planes del Tesoro de reducir sus emisiones de deuda",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-guerra-de-iran-frustra-los-planes-del-tesoro-de-reducir-sus-emisiones-de-deuda.html",
-   "f": "2026-12-18T04:25:00Z",
-   "c": "comercio"
   }
  ]
 }
