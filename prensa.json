@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-18T08:12:06Z",
+ "actualizado": "2026-12-18T10:12:24Z",
  "items": [
   {
-   "t": "Pesimismo en los parqués pese a la subida del Nasdaq",
+   "t": "Las hipotecas se hunden un 19,6% en octubre, su mayor caída desde 2023",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261218/11711873/hipotecas-hunden-19-6-octubre-mayor-caida-2023.html",
+   "f": "2026-12-18T10:05:11Z",
+   "c": "tipos"
+  },
+  {
+   "t": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
+   "f": "2026-12-18T09:43:57Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "Sacyr cierra una refinanciación de 1.079 millones para el ferrocarril central de Uruguay",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-18T08:06:21Z",
+   "u": "https://cincodias.elpais.com/companias/2026-12-18/sacyr-cierra-una-refinanciacion-de-1079-millones-para-el-ferrocarril-central-de-uruguy.html",
+   "f": "2026-12-18T09:36:04Z",
+   "c": "transporte"
+  },
+  {
+   "t": "La Junta de Andalucía paga 398,66 euros al mes a los abuelos que acogen a un nieto: esta es la única condición",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/18/6b24f1f321efa0e0648b45ba.html",
+   "f": "2026-12-18T09:34:09Z",
    "c": "general"
   },
   {
-   "t": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
+   "t": "Subida de sueldo en Mercadona en 2027: un 6,5% adicional al IPC y una paga extra",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-hipotecas-viviendas-desploman-196-octubre-rompen-dos-meses-ascensos-20261218090034.html",
-   "f": "2026-12-18T08:00:34Z",
-   "c": "tipos"
+   "u": "https://www.europapress.es/economia/noticia-mercadona-destinara-1300-millones-elevar-poder-adquisitivo-plantilla-2027-20261218103143.html",
+   "f": "2026-12-18T09:31:43Z",
+   "c": "precios"
   },
   {
-   "t": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-18/el-nuevo-ceo-no-logra-salvar-a-nike-y-decepciona-con-sus-beneficios-por-la-caida-record-de-ventas-en-china.html",
-   "f": "2026-12-18T07:55:16Z",
-   "c": "comercio"
-  },
-  {
-   "t": "El secretario de Comercio de Trump cree que Alice Huang será imputada \"muy pronto\"",
+   "t": "Mercadona subirá un 6,5% el sueldo de sus trabajadores, además del IPC",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/17/6b2400bbe9cf4ad70b8b4582.html",
-   "f": "2026-12-18T07:34:59Z",
-   "c": "comercio"
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/18/6b24fcaefdddff74038b45b0.html",
+   "f": "2026-12-18T09:31:42Z",
+   "c": "precios"
   },
   {
-   "t": "Milei dice que Argentina “sigue creciendo” pese a que la recesión ya es oficial",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261218/11711674/javier-milei-argentina-economia-recesion-pib.html",
-   "f": "2026-12-18T07:28:06Z",
-   "c": "economia"
+   "t": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
+   "f": "2026-12-18T09:22:40Z",
+   "c": "pensiones"
   },
   {
-   "t": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
-   "f": "2026-12-18T06:24:21Z",
-   "c": "tipos"
-  },
-  {
-   "t": "La ola de ciberataques golpea a la Agencia Tributaria, Booking y Milanuncios: a quién afecta y qué buscan los hackers",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
-   "f": "2026-12-18T05:00:00Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Los retos de la vivienda en España, según Francisco Bartolomé Flores Torres y Manuel Diez del Corral",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261218/11708919/vivienda-inmobiliaria-promocion-inversion-mercado-construccion-suelo-crecimiento-calidad-diversificacion-brl.html",
-   "f": "2026-12-18T04:55:00Z",
-   "c": "vivienda"
+   "t": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html",
+   "f": "2026-12-18T09:01:08Z",
+   "c": "precios"
   }
  ]
 }
