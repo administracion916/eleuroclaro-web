@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-18T14:12:16Z",
+ "actualizado": "2026-12-18T16:12:03Z",
  "items": [
+  {
+   "t": "Micron se desploma en Bolsa tras decepcionar con sus previsiones y reabre dudas con la IA",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-18/micron-se-desploma-en-bolsa-tras-decepcionar-con-sus-previsiones-y-reabre-dudas-con-la-ia.html",
+   "f": "2026-12-18T15:57:20Z",
+   "c": "economia"
+  },
+  {
+   "t": "Stellantis Vigo y los trabajadores acuerdan un ERTE con el 80% del sueldo y 85 días de suspensión",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/stellantis-vigo-erte-sueldo-dias-suspension_7075449_0.html",
+   "f": "2026-12-18T15:44:57Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "Santiago Niño Becerra, economista, alerta sobre el futuro de las empresas que desarrollan la IA: \"El ganador se lo lleva todo\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-alerta-sobre-futuro-las-empresas-que-desarrollan-ia-ganador-se-lleva-todo_7074675_0.html",
+   "f": "2026-12-18T15:42:05Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La UCO detiene a diez personas por un presunto fraude de 21 millones de IVA",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261218/11712235/uco-detiene-diez-personas-presunto-fraude-21-millones-iva.html",
+   "f": "2026-12-18T15:29:09Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Barcelona suspende la concesión de licencias para centros de datos durante un año para evitar la \"barra libre\" a estos proyectos",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/18/6b253997fdddff2a668b4575.html",
+   "f": "2026-12-18T14:58:47Z",
+   "c": "general"
+  },
+  {
+   "t": "El debate sobre los tipos de interés se calienta: la mitad de los banqueros centrales de la zona euro se pronuncia",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/el-debate-sobre-los-tipos-de-interes-se-calienta-la-mitad-de-los-banqueros-centrales-de-la-zona-euro-se-pronuncia.html",
+   "f": "2026-12-18T14:46:56Z",
+   "c": "tipos"
+  },
   {
    "t": "Volvo acelera la reestructuración: vende a Geely su fábrica en Bélgica y una planta en China",
    "m": "Cinco Días",
@@ -14,48 +56,6 @@
    "u": "https://www.elmundo.es/economia/empresas/2026/12/18/6b253700fc6c83565b8b4576.html",
    "f": "2026-12-18T13:37:57Z",
    "c": "general"
-  },
-  {
-   "t": "El encarecimiento del combustible golpea a una veintena de aerolíneas en 2026, entre quiebras y reestructuraciones",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/transportes-00343/noticia-encarecimiento-combustible-golpea-veintena-aerolineas-2026-quiebras-reestructuraciones-20261218141018.html",
-   "f": "2026-12-18T13:10:18Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Cruzar la calle, enamorarse y trabajar: llegar a la vida adulta con discapacidad intelectual",
-   "m": "El País",
-   "u": "https://elpais.com/economia/formacion/2026-12-18/cruzar-la-calle-enamorarse-y-trabajar-llegar-a-la-vida-adulta-con-discapacidad-intelectual.html",
-   "f": "2026-12-18T13:09:09Z",
-   "c": "general"
-  },
-  {
-   "t": "Cómo te afecta el hackeo a la Agencia Tributaria: los riesgos para los contribuyentes y cómo protegerse",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/como-te-afecta-hackeo-agencia-tributaria-los-riesgos-para-los-contribuyentes-como-protegerse_7075298_0.html",
-   "f": "2026-12-18T12:38:48Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Geely toma el control de la fábrica belga de Volvo por más de 300 millones tras aterrizar en Almussafes",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/geely-fabrica-volvo-300-millones-euros_7075314_0.html",
-   "f": "2026-12-18T12:36:03Z",
-   "c": "general"
-  },
-  {
-   "t": "Es oficial: la Seguridad Social permitirá aumentar la pensión de jubilación desde el 25 de diciembre",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/18/6b251a7fe9cf4a013c8b459c.html",
-   "f": "2026-12-18T12:11:28Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "España iguala a Reino Unido como potencia del turismo de negocio con 8,7 millones de llegadas previstas en 2027",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-iguala-reino-unido-como-potencia-turismo-negocio-con-8-7-millones-llegadas-previstas-2027_7075163_0.html",
-   "f": "2026-12-18T12:06:49Z",
-   "c": "transporte"
   }
  ]
 }
