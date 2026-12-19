@@ -1,24 +1,45 @@
 {
- "actualizado": "2026-12-19T06:12:06Z",
+ "actualizado": "2026-12-19T08:12:26Z",
  "items": [
+  {
+   "t": "El Consejo de Estado rechaza la vía de Sánchez para resolver el IVA de RTVE: 1.000 millones de euros en juego",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
+   "f": "2026-12-19T08:08:03Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Los gastos navideños suben casi un 20% en tres años y ya superan los 800 euros: \"Resulta habitual exceder el presupuesto\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-gastos-navidenos-suben-casi-un-20-tres-anos-ya-superan-los-800-euros-resulta-habitual-exceder-presupuesto_7073572_0.html",
+   "f": "2026-12-19T07:26:46Z",
+   "c": "general"
+  },
+  {
+   "t": "Cuánto cobran los trabajadores de Mercadona: así queda la tabla salarial para 2027 tras la última subida",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-cobran-trabajadores-mercadona-tabla-salarial_7075275_0.html",
+   "f": "2026-12-19T06:47:58Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Un defecto de frenos obliga a revisar más de 25.000 coches de lujo de JAC y Huawei",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261219/11712689/defecto-frenos-obliga-revisar-mas-25-000-coches-lujo-jac-huawei.html",
+   "f": "2026-12-19T06:47:32Z",
+   "c": "transporte"
+  },
+  {
+   "t": "¿Cómo saber si es una estafa? La Generalitat crea un bot de IA para ayudar a detectar el fraude",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261219/11712367/generalitat-crea-bot-ia-ayudar-detectar-fraude-informatico.html",
+   "f": "2026-12-19T06:00:00Z",
+   "c": "tecnologia"
+  },
   {
    "t": "La política económica de Maragall",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261219/11712382/politica-economica-maragall.html",
-   "f": "2026-12-19T05:00:00Z",
-   "c": "general"
-  },
-  {
-   "t": "Bestprice sale a bolsa con una valoración de 54 millones",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261219/11712381/bestprice-sale-bolsa-valoracion-54-millones.html",
-   "f": "2026-12-19T05:00:00Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Los expertos temen una oleada de ciberestafas tras el robo masivo de datos",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
    "f": "2026-12-19T05:00:00Z",
    "c": "general"
   },
@@ -35,27 +56,6 @@
    "u": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
    "f": "2026-12-19T04:45:01Z",
    "c": "vivienda"
-  },
-  {
-   "t": "La nueva congelación de la cuota de los autónomos aleja las mejoras en su pensión",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-19/la-nueva-congelacion-de-la-cuota-de-los-autonomos-aleja-las-mejoras-en-su-pension.html",
-   "f": "2026-12-19T04:45:01Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "El encarecimiento del crédito amenaza las hipotecas por debajo del 3% en 2027",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-19/el-encarecimiento-del-credito-amenaza-las-hipotecas-por-debajo-del-3-en-2027.html",
-   "f": "2026-12-19T04:30:01Z",
-   "c": "tipos"
-  },
-  {
-   "t": "El tope del Gobierno a la tarifa regulada del gas deja en el 10,6% una subida que sería del 42%",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-19/la-tarifa-regulada-del-gas-natural-subira-un-10-por-el-tope-que-fijo-el-gobierno-en-octubre.html",
-   "f": "2026-12-19T04:15:00Z",
-   "c": "energia"
   }
  ]
 }
