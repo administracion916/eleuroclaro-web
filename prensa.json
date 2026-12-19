@@ -1,11 +1,46 @@
 {
- "actualizado": "2026-12-19T19:55:18Z",
+ "actualizado": "2026-12-19T23:14:24Z",
  "items": [
   {
-   "t": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
+   "t": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261219/11712913/red-sufre-ciberataque-asegura-detectado-filtracion-datos-personales.html",
-   "f": "2026-12-19T18:24:44Z",
+   "u": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html",
+   "f": "2026-12-19T23:05:00Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "La Navidad pierde la pelea contra el ‘black friday’",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261220/11712888/navidad-pierde-pelea-black-friday.html",
+   "f": "2026-12-19T23:05:00Z",
+   "c": "general"
+  },
+  {
+   "t": "Pascal Soriot: Un todoterreno de la farmacia",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261220/11712880/pascal-soriot-todoterreno-farmacia.html",
+   "f": "2026-12-19T23:05:00Z",
+   "c": "general"
+  },
+  {
+   "t": "Desde los negocios de la familia Trump (que van mucho más allá del agua del G20) al 'made in China' que hace una de cada tres \"cosas\" del mundo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/20/6b256177e85ece36418b45ae.html",
+   "f": "2026-12-19T23:02:16Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Restablecida la alta velocidad Madrid-Andalucía tras un corte por la caída de un árbol sobre una catenaria debido al temporal Diane",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
+   "f": "2026-12-19T19:55:29Z",
+   "c": "general"
+  },
+  {
+   "t": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-redes-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales-20261219185739.html",
+   "f": "2026-12-19T17:57:39Z",
    "c": "tecnologia"
   },
   {
@@ -21,41 +56,6 @@
    "u": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
    "f": "2026-12-19T16:45:00Z",
    "c": "vivienda"
-  },
-  {
-   "t": "Interrumpida la circulación de trenes entre Madrid y Andalucía debido a una falta de tensión provocada por los fuertes vientos de la borrasca Diane",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
-   "f": "2026-12-19T16:28:59Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
-   "f": "2026-12-19T16:10:17Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Madrid eleva de 6.010 a 12.000 euros el límite de las multas leves por las fianzas del alquiler",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261219/11712854/madrid-endurece-multas-caseros-depositan-fianza-alquiler.html",
-   "f": "2026-12-19T16:04:00Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "La fórmula para donar una casa a los hijos sin pagar IRPF: el beneficio fiscal para mayores de 65 años",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/formula-para-donar-una-casa-los-hijos-sin-pagar-irpf-beneficio-fiscal-para-mayores-65-anos_7075710_0.html",
-   "f": "2026-12-19T15:58:34Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Gonzalo Bernardos, economista, sobre la inmigración: \"Hemos de intentar ordenarla, que vengan con un trabajo indefinido para que España vaya mejor\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gonzalo-bernardos-economista-sobre-inmigracion-hemos-intentar-ordenarla-que-vengan-con-un-trabajo-indefinido-para-que-espana-vaya-mejor_7075511_0.html",
-   "f": "2026-12-19T13:15:31Z",
-   "c": "general"
   }
  ]
 }
