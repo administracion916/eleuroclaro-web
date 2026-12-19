@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-19T10:11:59Z",
+ "actualizado": "2026-12-19T10:54:50Z",
  "items": [
+  {
+   "t": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de su deuda",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
+   "f": "2026-12-19T10:20:02Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El precio de la luz se desploma este sábado un 73,5% hasta los 46,11 euros por MWh",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-luz-se-desploma-este-sabado-un-73-5-hasta-los-46-11-euros-por-mwh_7075621_0.html",
+   "f": "2026-12-19T09:40:28Z",
+   "c": "energia"
+  },
   {
    "t": "El Consejo de Estado invoca la nulidad de pleno derecho para rechazar la solución de Pedro Sánchez al IVA de RTVE",
    "m": "El Mundo",
@@ -42,20 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261219/11712382/politica-economica-maragall.html",
    "f": "2026-12-19T05:00:00Z",
    "c": "general"
-  },
-  {
-   "t": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-   "f": "2026-12-19T04:45:01Z",
-   "c": "general"
-  },
-  {
-   "t": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
-   "m": "El País",
-   "u": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
-   "f": "2026-12-19T04:45:01Z",
-   "c": "vivienda"
   }
  ]
 }
