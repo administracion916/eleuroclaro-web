@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-19T10:54:50Z",
+ "actualizado": "2026-12-19T14:12:11Z",
  "items": [
   {
-   "t": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de su deuda",
+   "t": "Gonzalo Bernardos, economista, sobre la inmigración: \"Hemos de intentar ordenarla, que vengan con un trabajo indefinido para que España vaya mejor\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gonzalo-bernardos-economista-sobre-inmigracion-hemos-intentar-ordenarla-que-vengan-con-un-trabajo-indefinido-para-que-espana-vaya-mejor_7075511_0.html",
+   "f": "2026-12-19T13:15:31Z",
+   "c": "general"
+  },
+  {
+   "t": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales de proveedores y destinatarios",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
+   "f": "2026-12-19T13:13:36Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
+   "f": "2026-12-19T13:01:58Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+   "f": "2026-12-19T12:53:39Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La ola de ciberataques también golpea a la empresa de paquetería GLS",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
+   "f": "2026-12-19T12:45:52Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Las viviendas heredadas rozan un nuevo récord histórico",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-viviendas-heredadas-rozan-un-nuevo-record-historico_7075668_0.html",
+   "f": "2026-12-19T12:05:55Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Más de 2.000 candidatos se examinan para 144 plazas de Renfe de operadores de centros de gestión y operaciones",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/transportes-00343/noticia-mas-2000-candidatos-examinan-144-plazas-renfe-operadores-centros-gestion-operaciones-20261219123757.html",
+   "f": "2026-12-19T11:37:57Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de sus 1.300 millones de deuda",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
    "f": "2026-12-19T10:20:02Z",
    "c": "empresas"
-  },
-  {
-   "t": "El precio de la luz se desploma este sábado un 73,5% hasta los 46,11 euros por MWh",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-luz-se-desploma-este-sabado-un-73-5-hasta-los-46-11-euros-por-mwh_7075621_0.html",
-   "f": "2026-12-19T09:40:28Z",
-   "c": "energia"
-  },
-  {
-   "t": "El Consejo de Estado invoca la nulidad de pleno derecho para rechazar la solución de Pedro Sánchez al IVA de RTVE",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
-   "f": "2026-12-19T09:06:53Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Los gastos navideños suben casi un 20% en tres años y ya superan los 800 euros: \"Resulta habitual exceder el presupuesto\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-gastos-navidenos-suben-casi-un-20-tres-anos-ya-superan-los-800-euros-resulta-habitual-exceder-presupuesto_7073572_0.html",
-   "f": "2026-12-19T07:26:46Z",
-   "c": "general"
-  },
-  {
-   "t": "Cuánto cobran los trabajadores de Mercadona: así queda la tabla salarial para 2027 tras la última subida",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-cobran-trabajadores-mercadona-tabla-salarial_7075275_0.html",
-   "f": "2026-12-19T06:47:58Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Un defecto de frenos obliga a revisar más de 25.000 coches de lujo de JAC y Huawei",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261219/11712689/defecto-frenos-obliga-revisar-mas-25-000-coches-lujo-jac-huawei.html",
-   "f": "2026-12-19T06:47:32Z",
-   "c": "transporte"
-  },
-  {
-   "t": "¿Cómo saber si es una estafa? La Generalitat crea un bot de IA para ayudar a detectar el fraude",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261219/11712367/generalitat-crea-bot-ia-ayudar-detectar-fraude-informatico.html",
-   "f": "2026-12-19T06:00:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "La política económica de Maragall",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261219/11712382/politica-economica-maragall.html",
-   "f": "2026-12-19T05:00:00Z",
-   "c": "general"
   }
  ]
 }
