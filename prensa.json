@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-18T22:12:57Z",
+ "actualizado": "2026-12-19T01:28:00Z",
  "items": [
+  {
+   "t": "Mercadona se distancia de sus rivales con una subida salarial mientras las grandes superficies plantean recortes",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/19/6b257e1ae4d4d85d408b45a7.html",
+   "f": "2026-12-19T01:07:34Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Jaime Gil Aluja, reelegido presidente de la Real Academia de Ciencias Económicas y Financieras",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261219/11712677/jaime-gil-aluja-reelegido-presidente-real-academia-ciencias-economicas-financieras.html",
+   "f": "2026-12-18T23:44:52Z",
+   "c": "general"
+  },
+  {
+   "t": "La 'trampa' de comprar sin tocar dinero físico: cómo los pagos digitales reducen tu percepción del gasto",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/19/6b253bf6e85eceeb018b457b.html",
+   "f": "2026-12-18T23:06:19Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La Navidad se cocina menos en casa: los platos preparados ganan terreno en la mesa más cara desde 2018",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/19/6b255ee4e9cf4ade3b8b45c5.html",
+   "f": "2026-12-18T23:06:18Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Los economistas piden reducir el peso del IRPF como puntal para sostener el gasto público",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/18/economistas-piden-reducir-peso-irpf-puntal-sostener-gasto-publico.html",
+   "f": "2026-12-18T22:28:44Z",
+   "c": "impuestos"
+  },
   {
    "t": "El próximo fin de semana, gratis con EXPANSIÓN, Los pronósticos para 2027 de grandes gurús globales",
    "m": "Expansión",
@@ -21,41 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-18/una-avalancha-de-peticiones-anomala-alerto-a-hacienda-de-la-fuga-masiva-de-datos-de-la-agencia-tributaria.html",
    "f": "2026-12-18T18:30:33Z",
    "c": "impuestos"
-  },
-  {
-   "t": "Amber Capital reduce su posición en Indra hasta el 1,79% del capital",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-18/amber-capital-reduce-su-posicion-en-indra-a-minimos-historicos-hasta-el-179.html",
-   "f": "2026-12-18T18:22:35Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Renfe sufrió un ciberataque el pasado viernes y confirma que se robaron datos de usuarios",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html",
-   "f": "2026-12-18T18:07:18Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
-   "f": "2026-12-18T17:59:47Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Prim negocia la compra de Newpath Med para crecer en implantes y dispositivos quirúrgicos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-18/prim-negocia-la-compra-de-newpath-med-para-crecer-en-implantes-y-dispositivos-quirurgicos.html",
-   "f": "2026-12-18T17:48:26Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Cox pone el foco en su hoja de ruta a 2029 en acelerar la expansión en las Américas",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-18/cox-pone-el-foco-en-su-hoja-de-ruta-a-2029-en-acelerar-la-expansion-en-las-americas.html",
-   "f": "2026-12-18T17:46:45Z",
-   "c": "empresas"
   }
  ]
 }
