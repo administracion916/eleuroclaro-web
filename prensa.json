@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-19T23:14:24Z",
+ "actualizado": "2026-12-20T06:12:12Z",
  "items": [
+  {
+   "t": "Presión sobre las negociaciones PP-Vox",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html",
+   "f": "2026-12-20T05:00:00Z",
+   "c": "general"
+  },
   {
    "t": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html",
-   "f": "2026-12-19T23:05:00Z",
+   "f": "2026-12-20T05:00:00Z",
    "c": "impuestos"
   },
   {
    "t": "La Navidad pierde la pelea contra el ‘black friday’",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261220/11712888/navidad-pierde-pelea-black-friday.html",
-   "f": "2026-12-19T23:05:00Z",
+   "f": "2026-12-20T05:00:00Z",
    "c": "general"
   },
   {
-   "t": "Pascal Soriot: Un todoterreno de la farmacia",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261220/11712880/pascal-soriot-todoterreno-farmacia.html",
-   "f": "2026-12-19T23:05:00Z",
+   "t": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+   "f": "2026-12-20T04:30:01Z",
    "c": "general"
   },
   {
-   "t": "Desde los negocios de la familia Trump (que van mucho más allá del agua del G20) al 'made in China' que hace una de cada tres \"cosas\" del mundo",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/20/6b256177e85ece36418b45ae.html",
-   "f": "2026-12-19T23:02:16Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Restablecida la alta velocidad Madrid-Andalucía tras un corte por la caída de un árbol sobre una catenaria debido al temporal Diane",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
-   "f": "2026-12-19T19:55:29Z",
+   "t": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+   "f": "2026-12-20T04:30:01Z",
    "c": "general"
   },
   {
-   "t": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-redes-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales-20261219185739.html",
-   "f": "2026-12-19T17:57:39Z",
+   "t": "Cómo prevenir estafas bancarias y qué hacer si ya le han robado dinero de la cuenta",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
+   "f": "2026-12-20T04:30:01Z",
+   "c": "bancos"
+  },
+  {
+   "t": "La amenaza de un único ciberataque pone en apuros a toda la industria aseguradora",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/amenaza-un-unico-ciberataque-pone-apuros-toda-industria-aseguradora_7075481_0.html",
+   "f": "2026-12-20T04:00:00Z",
    "c": "tecnologia"
   },
   {
-   "t": "El IVA cero en alimentación, un debate abierto en Europa que apenas prospera",
+   "t": "La economía estadounidense desafía al indicador que anticipó sus últimas siete recesiones",
    "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/iva-cero-alimentacion-un-debate-abierto-europa-que-apenas-prospera_7075721_0.html",
-   "f": "2026-12-19T16:52:19Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Si está pensando en comprar o alquilar esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
-   "m": "El País",
-   "u": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
-   "f": "2026-12-19T16:45:00Z",
-   "c": "vivienda"
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/economia-estadounidense-desafia-indicador-que-anticipo-sus-ultimas-siete-recesiones_7075492_0.html",
+   "f": "2026-12-20T04:00:00Z",
+   "c": "economia"
   }
  ]
 }
