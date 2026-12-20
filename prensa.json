@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-20T18:11:59Z",
+ "actualizado": "2026-12-20T23:44:43Z",
  "items": [
+  {
+   "t": "Semana clave para el traspaso de poderes y la constitución de las Cortes antes de Navidad",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/21/semana-clave-traspaso-poderes-constitucion-cortes-navidad.html",
+   "f": "2026-12-20T23:13:50Z",
+   "c": "general"
+  },
+  {
+   "t": "CEOE urgirá al nuevo Gobierno a derogar la prevalencia del convenio autonómico",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/21/ceoe-urgira-nuevo-gobierno-derogar-prevalencia-convenio-autonomico.html",
+   "f": "2026-12-20T23:03:02Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Cuando la regulación empieza a abrir mercado",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/21/6b256a3d21efa0e6678b45ab.html",
+   "f": "2026-12-20T23:00:11Z",
+   "c": "general"
+  },
+  {
+   "t": "España frena en 2025 la caída de la fecundidad gracias a las nacidas en España y a las madres primerizas",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/21/6b256852e4d4d846728b4598.html",
+   "f": "2026-12-20T23:00:10Z",
+   "c": "general"
+  },
+  {
+   "t": "El Gobierno indultará este lunes al ex fiscal general del Estado Álvaro García Ortiz",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html",
+   "f": "2026-12-20T22:42:19Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "De McDonald's a El Corte Inglés: la patronal lleva la batalla contra el absentismo a los convenios y condiciona las subidas salariales a recortar el pago de…",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/20/6b1c2530e85ecee0288b457a.html",
+   "f": "2026-12-20T22:10:11Z",
+   "c": "empleo"
+  },
   {
    "t": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
    "m": "Cinco Días",
@@ -14,48 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261220/11713399/fiscalia-francesa-duplica-220-millones-euros-impacto-ciberataque-banco-credit-mutuel-arkea.html",
    "f": "2026-12-20T15:53:24Z",
    "c": "impuestos"
-  },
-  {
-   "t": "Así quedan las nuevas cuantías de las pensiones no contributivas de 2027: esto es lo que se cobrará al mes",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-quedan-las-nuevas-cuantias-las-pensiones-no-contributivas-2027-esto-es-que-se-cobrara-mes_7074286_0.html",
-   "f": "2026-12-20T13:35:49Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "Una incidencia en Torrejón de Velasco causa detenciones y demoras en la alta velocidad de Madrid con Andalucía, Comunidad Valenciana y Murcia",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/20/6b27d60ce4d4d8d5528b4580.html",
-   "f": "2026-12-20T13:26:49Z",
-   "c": "general"
-  },
-  {
-   "t": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
-   "f": "2026-12-20T13:25:29Z",
-   "c": "bancos"
-  },
-  {
-   "t": "El Santander y los sindicatos retoman este lunes la negociación del ERE de sus filiales tecnológicas",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-20/el-santander-y-los-sindicatos-retoman-este-lunes-la-negociacion-del-ere-de-sus-filiales-tecnologicas.html",
-   "f": "2026-12-20T13:03:47Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Bouygues, Free-Iliad y Orange firman la compra definitiva de SFR por 20.350 millones",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
-   "f": "2026-12-20T12:58:57Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Técnicas Reunidas vuelve al Ibex 35 siete años después para sustituir a Acciona Energía",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-tecnicas-reunidas-vuelve-ibex-35-siete-anos-despues-sustituir-acciona-energia-20261220130002.html",
-   "f": "2026-12-20T12:00:02Z",
-   "c": "energia"
   }
  ]
 }
