@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-20T23:44:43Z",
+ "actualizado": "2026-12-21T06:12:01Z",
  "items": [
   {
-   "t": "Semana clave para el traspaso de poderes y la constitución de las Cortes antes de Navidad",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/21/semana-clave-traspaso-poderes-constitucion-cortes-navidad.html",
-   "f": "2026-12-20T23:13:50Z",
-   "c": "general"
-  },
-  {
-   "t": "CEOE urgirá al nuevo Gobierno a derogar la prevalencia del convenio autonómico",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/21/ceoe-urgira-nuevo-gobierno-derogar-prevalencia-convenio-autonomico.html",
-   "f": "2026-12-20T23:03:02Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Cuando la regulación empieza a abrir mercado",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/21/6b256a3d21efa0e6678b45ab.html",
-   "f": "2026-12-20T23:00:11Z",
-   "c": "general"
-  },
-  {
-   "t": "España frena en 2025 la caída de la fecundidad gracias a las nacidas en España y a las madres primerizas",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/21/6b256852e4d4d846728b4598.html",
-   "f": "2026-12-20T23:00:10Z",
-   "c": "general"
-  },
-  {
-   "t": "El Gobierno indultará este lunes al ex fiscal general del Estado Álvaro García Ortiz",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html",
-   "f": "2026-12-20T22:42:19Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "De McDonald's a El Corte Inglés: la patronal lleva la batalla contra el absentismo a los convenios y condiciona las subidas salariales a recortar el pago de…",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/20/6b1c2530e85ecee0288b457a.html",
-   "f": "2026-12-20T22:10:11Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
-   "f": "2026-12-20T16:35:16Z",
-   "c": "bancos"
-  },
-  {
-   "t": "La fiscalía francesa duplica a 220 millones de euros el impacto del ciberataque al banco Crédit Mutuel Arkea",
+   "t": "Comprar IA para defenderse de la IA",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261220/11713399/fiscalia-francesa-duplica-220-millones-euros-impacto-ciberataque-banco-credit-mutuel-arkea.html",
-   "f": "2026-12-20T15:53:24Z",
+   "u": "https://www.lavanguardia.com/economia/20261221/11713470/comprar-ia-defenderse-ia.html",
+   "f": "2026-12-21T05:00:00Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El 54% de los contratos de alquiler supera los topes legales en Catalunya",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261221/11713453/54-contratos-alquiler-supera-topes-legales-catalunya.html",
+   "f": "2026-12-21T05:00:00Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Ciberseguridad de proximidad",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261221/11713430/ciberseguridad-proximidad.html",
+   "f": "2026-12-21T05:00:00Z",
+   "c": "general"
+  },
+  {
+   "t": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
+   "f": "2026-12-21T04:45:01Z",
+   "c": "economia"
+  },
+  {
+   "t": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html",
+   "f": "2026-12-21T04:45:01Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Los europeos tenemos mucho que perder",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
+   "f": "2026-12-21T04:45:01Z",
+   "c": "general"
+  },
+  {
+   "t": "El plan estratégico de Indra seduce a los inversores, pero depende de La Moncloa",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-21/el-plan-estrategico-de-indra-seduce-a-los-inversores-pero-depende-de-la-moncloa.html",
+   "f": "2026-12-21T04:30:00Z",
+   "c": "general"
+  },
+  {
+   "t": "Consejos de ultimísima hora para rebajar la factura fiscal de 2026",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/consejos-de-ultimisima-hora-para-rebajar-la-factura-fiscal-de-2026.html",
+   "f": "2026-12-21T04:25:00Z",
    "c": "impuestos"
   }
  ]
