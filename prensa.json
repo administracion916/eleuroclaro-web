@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-21T18:12:49Z",
+ "actualizado": "2026-12-21T20:12:07Z",
  "items": [
+  {
+   "t": "El mayor banco de Portugal, Caixa Geral de Depositos, suspende toda su operativa online por un ciberataque",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-21/el-mayor-banco-de-portugal-caixa-geral-de-depositos-suspende-toda-su-operativa-online-por-un-ciberataque.html",
+   "f": "2026-12-21T20:02:32Z",
+   "c": "bancos"
+  },
+  {
+   "t": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
+   "f": "2026-12-21T19:44:37Z",
+   "c": "empleo"
+  },
+  {
+   "t": "La Cambra: la inmigración no precariza el mercado laboral",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261221/11714340/cambra-inmigracion-precariza-mercado-laboral.html",
+   "f": "2026-12-21T19:27:08Z",
+   "c": "general"
+  },
+  {
+   "t": "UGT reclama una mejora sustancial de las indemnizaciones por despido a causa de la IA",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-21/ugt-reclama-una-mejora-sustancial-de-las-indemnizaciones-por-despido-a-causa-de-la-ia.html",
+   "f": "2026-12-21T18:13:39Z",
+   "c": "empleo"
+  },
+  {
+   "t": "El Tesoro emitirá 60.000 millones de deuda en 2027, un 3% más, con la expectativa de que el inversor extranjero gane protagonismo",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/tesoro-estrategia-financiacion-deuda-publica_7076346_0.html",
+   "f": "2026-12-21T18:00:24Z",
+   "c": "general"
+  },
   {
    "t": "El Tesoro eleva a 60.000 millones la emisión neta prevista para 2027",
    "m": "Expansión",
@@ -16,46 +51,11 @@
    "c": "empleo"
   },
   {
-   "t": "El Tesoro eleva a 60.000 millones la emisión neta para 2027 en pleno repunte del coste de la deuda",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/el-tesoro-eleva-a-60000-millones-la-emision-neta-para-2027-en-pleno-repunte-del-coste-de-la-deuda.html",
-   "f": "2026-12-21T17:31:41Z",
-   "c": "general"
-  },
-  {
    "t": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
    "f": "2026-12-21T17:29:10Z",
    "c": "general"
-  },
-  {
-   "t": "La deuda pública española en manos internacionales marca máximo histórico al alcanzar un 51%",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261221/11714263/deuda-publica-espanola-manos-internacionales-marca-maximo-historico-alcanzar-51.html",
-   "f": "2026-12-21T17:27:37Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Cambio en la cúpula de Prim: el director financiero pasa a ser primer ejecutivo",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-21/cambio-en-la-cupula-de-prim-el-director-financiero-pasa-a-ser-primer-ejecutivo.html",
-   "f": "2026-12-21T17:11:27Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Hachazo a 1,3 millones de autónomos societarios: su cuota sube un 50% en dos años",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/21/hachazo-1-3-millones-autonomos-societarios-cuota-sube-50-dos-anos.html",
-   "f": "2026-12-21T17:07:29Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El Ibex 35 avanza un 0,71% al cierre y se afianza por encima de los 19.100 puntos",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-avanza-071-cierre-afianza-encima-19100-puntos-20261221180601.html",
-   "f": "2026-12-21T17:06:01Z",
-   "c": "empresas"
   }
  ]
 }
