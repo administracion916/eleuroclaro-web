@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-21T08:12:28Z",
+ "actualizado": "2026-12-21T10:13:46Z",
  "items": [
   {
-   "t": "Las Bolsas arrancan la semana de Navidad con ganancias",
+   "t": "Altria descarta una opa sobre Logista, que cae con fuerza en Bolsa",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-21T08:03:15Z",
+   "u": "https://cincodias.elpais.com/companias/2026-12-21/altria-descarta-una-opa-sobre-logista-que-cae-con-fuerza-en-bolsa.html",
+   "f": "2026-12-21T09:39:12Z",
+   "c": "empresas"
+  },
+  {
+   "t": "La actualización de las normas contables de infraestructuras de mercados entrarán en vigor en enero",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-actualizacion-normas-contables-infraestructuras-mercados-entraran-vigor-enero-20261221102559.html",
+   "f": "2026-12-21T09:25:59Z",
    "c": "general"
   },
   {
-   "t": "Alertan de la proliferación de falsas tiendas online y fraudes vinculados a la paquetería durante la Navidad",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/21/6b28d8d9e9cf4ad8678b456d.html",
-   "f": "2026-12-21T07:46:33Z",
+   "t": "easyJet transportará casi 4,3 millones de pasajeros en Navidad, la cifra más alta de su historia",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-easyjet-transportara-casi-43-millones-pasajeros-navidad-cifra-mas-alta-historia-20261221102420.html",
+   "f": "2026-12-21T09:24:20Z",
    "c": "general"
   },
   {
-   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
-   "f": "2026-12-21T07:27:13Z",
-   "c": "bancos"
-  },
-  {
-   "t": "CaixaBank compra a BNP Paribas su negocio de consumo en Portugal por 620 millones",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/caixabank-compra-negocio-consumo-portugal-bnp-paribas_7075979_0.html",
-   "f": "2026-12-21T07:19:30Z",
-   "c": "bancos"
-  },
-  {
-   "t": "CaixaBank crece en Portugal con la compra de Portugal por 620 millones",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261221/11713685/caixabank-crece-compra-cetelem-portugal-620-millones.html",
-   "f": "2026-12-21T06:51:18Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Comprar IA para defenderse de la IA",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261221/11713470/comprar-ia-defenderse-ia.html",
-   "f": "2026-12-21T05:00:00Z",
+   "t": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
+   "f": "2026-12-21T09:17:03Z",
    "c": "tecnologia"
   },
   {
-   "t": "El 54% de los contratos de alquiler supera los topes legales en Catalunya",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261221/11713453/54-contratos-alquiler-supera-topes-legales-catalunya.html",
-   "f": "2026-12-21T05:00:00Z",
-   "c": "vivienda"
+   "t": "La oleada de ciberataques en Bélgica se extiende a Carrefour y al banco Argenta",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/21/6b28ea10e9cf4ac7418b4577.html",
+   "f": "2026-12-21T08:57:54Z",
+   "c": "bancos"
   },
   {
-   "t": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
-   "f": "2026-12-21T04:45:01Z",
-   "c": "economia"
+   "t": "Anthropic se incorpora este lunes al Nasdaq 100",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-anthropic-incorpora-lunes-nasdaq-100-20261221095123.html",
+   "f": "2026-12-21T08:51:23Z",
+   "c": "general"
+  },
+  {
+   "t": "Precio de los huevos desde hoy, lunes 21 de diciembre, en los supermercados: cuánto cuestan en Mercadona, Carrefour o Alcampo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/21/6b28e09ae9cf4a587b8b4577.html",
+   "f": "2026-12-21T08:50:13Z",
+   "c": "precios"
+  },
+  {
+   "t": "Precio del aceite de oliva virgen extra desde hoy, lunes 21 de diciembre en los supermercados: cuánto cuesta en Mercadona, Carrefour o Alcampo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/21/6b28e1f3fdddff98708b4579.html",
+   "f": "2026-12-21T08:42:16Z",
+   "c": "precios"
   }
  ]
 }
