@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-21T13:21:50Z",
+ "actualizado": "2026-12-21T16:13:11Z",
  "items": [
   {
-   "t": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
-   "f": "2026-12-21T12:53:10Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Euríbor hoy, lunes 21 de diciembre: nuevo repunte a las puertas de cerrar el año",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/21/6b291808e4d4d899188b4594.html",
-   "f": "2026-12-21T12:21:50Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Ciberataques en España: qué empresas y organismos han sido afectados, qué datos se han filtrado y cómo protegerse",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-ciberataques-espana-empresas-organismos-sido-afectados-datos-filtrado-protegerse-20261221132117.html",
-   "f": "2026-12-21T12:21:17Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Eurostar, como Renfe, confirma que sufrió un ciberataque que comprometió datos de clientes",
+   "t": "La UE se encalla al negociar sobre el 'Made in Europe' y el futuro del coche de combustión",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261221/11713989/eurostar-renfe-confirma-sufrio-ciberataque-comprometio-datos-clientes.html",
-   "f": "2026-12-21T12:12:56Z",
+   "u": "https://www.lavanguardia.com/economia/20261221/11714036/ue-encalla-negociar-sobre-made-in-europe-futuro-coche-combustion.html",
+   "f": "2026-12-21T15:57:34Z",
    "c": "transporte"
   },
   {
-   "t": "El Gobierno prorroga un año más el 'escudo antiopas' ante el actual contexto internacional",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/21/6b2916a2e9cf4a07208b4583.html",
-   "f": "2026-12-21T12:10:30Z",
-   "c": "general"
-  },
-  {
-   "t": "La multinacional gallega Cortizo invertirá más de 40 millones en una fábrica de PVC en Rumanía",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-21/la-multinacional-gallega-cortizo-invertira-mas-de-40-millones-en-una-fabrica-de-pvc-en-rumania.html",
-   "f": "2026-12-21T12:05:29Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El Gobierno prorroga un mes el escudo social con descuentos de hasta 20 céntimos en gasóleo",
+   "t": "La solar fotovoltaica lidera por primera vez el 'mix' 'eléctrico anual de España",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261221/11713983/gobierno-prorroga-mes-escudo-social-descuentos-20-centimos-gasoleo.html",
-   "f": "2026-12-21T12:04:55Z",
+   "u": "https://www.lavanguardia.com/economia/20261221/11714177/solar-fotovoltaica-lidera-primera-vez-mix-electrico-anual-espana.html",
+   "f": "2026-12-21T15:57:26Z",
    "c": "energia"
   },
   {
-   "t": "Santiago Niño Becerra, economista, explica por qué los españoles serán más pobres en 2027: \"La clase media será la gran perdedora\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-explica-por-que-espanoles-seran-mas-pobres-clase-media-sera-gran-perdedora_7076173_0.html",
-   "f": "2026-12-21T11:59:50Z",
+   "t": "El BCE recomienda tener efectivo en casa ante la oleada de ciberataques",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261221/11714150/bce-recomienda-efectivo-casa-oleada-ciberataques.html",
+   "f": "2026-12-21T15:49:06Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
+   "f": "2026-12-21T15:40:49Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Ana Botín aprovecha la volatilidad del sector y compra acciones del Santander por 2 millones días después de desvelarse el ataque a Redsys",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/21/6b2944ccfc6c83ac0a8b45a0.html",
+   "f": "2026-12-21T15:28:42Z",
+   "c": "bancos"
+  },
+  {
+   "t": "La producción de petróleo ruso baja al menor nivel en un cuarto de siglo por los ataques de Ucrania",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/la-produccion-de-petroleo-ruso-baja-al-menor-nivel-en-un-cuarto-de-siglo-por-los-ataques-de-ucrania.html",
+   "f": "2026-12-21T15:22:16Z",
+   "c": "energia"
+  },
+  {
+   "t": "El milagro eslavo: por qué Eslovenia es la economía con mejor desempeño de 2026, según 'The Economist'",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-milagro-eslavo-eslovenia-economia-mejor-desempeno-2026-the-economist-20261221161404.html",
+   "f": "2026-12-21T15:14:04Z",
    "c": "general"
+  },
+  {
+   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
+   "f": "2026-12-21T13:49:53Z",
+   "c": "bancos"
   }
  ]
 }
