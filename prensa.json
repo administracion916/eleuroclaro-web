@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-21T20:12:07Z",
+ "actualizado": "2026-12-21T21:48:02Z",
  "items": [
+  {
+   "t": "Banco Santander reduce los afectados por el ERE por segunda vez y plantea a los sindicatos 1.730 salidas",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/santander-reduce-afectados-ere_7076427_0.html",
+   "f": "2026-12-21T20:30:25Z",
+   "c": "empleo"
+  },
   {
    "t": "El mayor banco de Portugal, Caixa Geral de Depositos, suspende toda su operativa online por un ciberataque",
    "m": "Cinco Días",
@@ -49,13 +56,6 @@
    "u": "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html",
    "f": "2026-12-21T17:33:46Z",
    "c": "empleo"
-  },
-  {
-   "t": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
-   "f": "2026-12-21T17:29:10Z",
-   "c": "general"
   }
  ]
 }
