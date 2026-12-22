@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-21T21:48:02Z",
+ "actualizado": "2026-12-22T03:24:25Z",
  "items": [
+  {
+   "t": "La encrucijada financiera de RTVE tras la marcha atrás del Gobierno: 1.000 millones de euros pendientes del nuevo Congreso",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/22/6b2934ff21efa027578b458e.html",
+   "f": "2026-12-22T00:07:50Z",
+   "c": "general"
+  },
+  {
+   "t": "Bruselas arremete contra la Ley MATCH de Estados Unidos, que amenaza con restringir la soberanía económica de Europa",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-21/bruselas-arremete-contra-la-ley-match-de-estados-unidos-que-amenaza-con-restringir-la-soberania-economica-de-europa.html",
+   "f": "2026-12-21T23:35:14Z",
+   "c": "comercio"
+  },
+  {
+   "t": "La Diputación Permanente vota hoy la subida de pensiones, el impuesto a la banca, los nuevos permisos y el paquete fiscal para autónomos",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html",
+   "f": "2026-12-21T23:16:56Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "El traspaso de poderes avanza hoy con dos reuniones técnicas en economía y política exterior",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/22/traspaso-poderes-avanza-hoy-dos-reuniones-tecnicas-economia-politica-exterior.html",
+   "f": "2026-12-21T23:13:40Z",
+   "c": "general"
+  },
+  {
+   "t": "Simplificar para seguir creciendo: así evoluciona Luzia, el asistente de IA con 95 millones de descargas y sede en Madrid",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/22/6b256f7afc6c83dc2b8b4577.html",
+   "f": "2026-12-21T23:04:32Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Cómo una emotiva reseña sobre un todoterreno chino se convirtió en un símbolo de la crisis de la industria automovilística europea",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/22/6b291300e9cf4a587b8b4591.html",
+   "f": "2026-12-21T23:04:30Z",
+   "c": "transporte"
+  },
+  {
+   "t": "El BCE recomienda guardar en casa dinero en efectivo ante el riesgo de ciberataques",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-recomienda-guardar-casa-dinero-efectivo-ante-riesgo-ciberataques_7076440_0.html",
+   "f": "2026-12-21T21:15:23Z",
+   "c": "tipos"
+  },
   {
    "t": "Banco Santander reduce los afectados por el ERE por segunda vez y plantea a los sindicatos 1.730 salidas",
    "m": "20minutos",
    "u": "https://www.20minutos.es/lainformacion/empresas/santander-reduce-afectados-ere_7076427_0.html",
    "f": "2026-12-21T20:30:25Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El mayor banco de Portugal, Caixa Geral de Depositos, suspende toda su operativa online por un ciberataque",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-21/el-mayor-banco-de-portugal-caixa-geral-de-depositos-suspende-toda-su-operativa-online-por-un-ciberataque.html",
-   "f": "2026-12-21T20:02:32Z",
-   "c": "bancos"
-  },
-  {
-   "t": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
-   "f": "2026-12-21T19:44:37Z",
-   "c": "empleo"
-  },
-  {
-   "t": "La Cambra: la inmigración no precariza el mercado laboral",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261221/11714340/cambra-inmigracion-precariza-mercado-laboral.html",
-   "f": "2026-12-21T19:27:08Z",
-   "c": "general"
-  },
-  {
-   "t": "UGT reclama una mejora sustancial de las indemnizaciones por despido a causa de la IA",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-21/ugt-reclama-una-mejora-sustancial-de-las-indemnizaciones-por-despido-a-causa-de-la-ia.html",
-   "f": "2026-12-21T18:13:39Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El Tesoro emitirá 60.000 millones de deuda en 2027, un 3% más, con la expectativa de que el inversor extranjero gane protagonismo",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/tesoro-estrategia-financiacion-deuda-publica_7076346_0.html",
-   "f": "2026-12-21T18:00:24Z",
-   "c": "general"
-  },
-  {
-   "t": "El Tesoro eleva a 60.000 millones la emisión neta prevista para 2027",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/21/tesoro-eleva-60-000-millones-emision-neta-prevista-2027.html",
-   "f": "2026-12-21T17:33:55Z",
-   "c": "general"
-  },
-  {
-   "t": "La Diputación de Badajoz se suma a la DGT y sufre un ciberataque que deja sin ordenadores ni teléfonos a los trabajadores durante toda la jornada laboral",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html",
-   "f": "2026-12-21T17:33:46Z",
    "c": "empleo"
   }
  ]
