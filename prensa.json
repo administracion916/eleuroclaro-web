@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-23T00:36:24Z",
+ "actualizado": "2026-12-23T06:12:21Z",
  "items": [
   {
-   "t": "Madrid, una «escala» en el asalto a Latinoamérica de las firmas chinas",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/23/6b2b1541e85ece78388b457b.html",
-   "f": "2026-12-23T00:28:08Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Créditos al consumo: así queda la nueva protección al usuario aprobada por el Gobierno",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/23/creditos-consumo-asi-queda-nueva-proteccion-usuario-aprobada-gobierno.html",
-   "f": "2026-12-22T23:19:16Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Juguettos hace de la nostalgia adulta un motor para crecer en plenacrisis demográfica",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/23/6b23d4ae21efa07a528b4586.html",
-   "f": "2026-12-22T23:02:02Z",
+   "t": "La obligación de que te atienda un humano en un centro de atención telefónica",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261223/11714045/atencion-humana-telefono-pablo-foncillas-pf-video-seo-lv.html",
+   "f": "2026-12-23T05:00:00Z",
    "c": "general"
   },
   {
-   "t": "Bruselas recorta en 4.000 millones el saldo final de los fondos europeos sobre la cifra que ya había rebajado el Gobierno",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/22/6b2ab0d0fc6c830b6e8b459b.html",
-   "f": "2026-12-22T21:40:16Z",
-   "c": "comercio"
-  },
-  {
-   "t": "El Nasdaq 100 corrige ante el castigo en Bolsa a los semiconductores",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-22/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-22T20:43:14Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
+   "t": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
    "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
-   "f": "2026-12-22T20:38:56Z",
-   "c": "tecnologia"
+   "u": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
+   "f": "2026-12-23T04:45:01Z",
+   "c": "vivienda"
   },
   {
-   "t": "Cajamar sufre un ciberataque que afecta a los datos personales de sus clientes",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cajamar-sufre-un-ciberataque-que-afecta-los-datos-personales-sus-clientes_7076915_0.html",
-   "f": "2026-12-22T20:22:36Z",
-   "c": "bancos"
+   "t": "Los analistas auguran un invierno con un gas más caro y reservas en mínimos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/los-analistas-auguran-un-invierno-con-un-gas-mas-caro-y-reservas-en-minimos.html",
+   "f": "2026-12-23T04:30:01Z",
+   "c": "energia"
   },
   {
-   "t": "Occident sufre un ciberataque que expone los datos personales de sus clientes",
+   "t": "Bestprice culmina un año de recuperación de las salidas a Bolsa en España",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/bestprice-culmina-un-ano-de-recuperacion-de-las-salidas-a-bolsa-en-espana.html",
+   "f": "2026-12-23T04:30:01Z",
+   "c": "empresas"
+  },
+  {
+   "t": "La gestora española Miura toma el control del grupo de salud y nutrición animal Cerama",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-23/la-gestora-espanola-miura-toma-el-control-del-grupo-de-salud-y-nutricion-animal-cerama.html",
+   "f": "2026-12-23T04:30:01Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El dueño de Primark quiere dejarla volar sola en Bolsa en un momento de incertidumbre para la compañía",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-23/el-dueno-de-primark-quiere-dejarla-volar-sola-en-bolsa-en-un-momento-de-incertidumbre-para-la-compania.html",
+   "f": "2026-12-23T04:30:00Z",
+   "c": "empresas"
+  },
+  {
+   "t": "La competitividad de España se ralentiza, pero Madrid, País Vasco y Navarra siguen liderando el 'ranking'",
    "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/occident-sufre-un-ciberataque-que-expone-los-datos-personales-sus-clientes_7076912_0.html",
-   "f": "2026-12-22T19:54:21Z",
-   "c": "tecnologia"
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/competitividad-espana-se-ralentiza-pero-madrid-pais-vasco-navarra-siguen-liderando-ranking_7076862_0.html",
+   "f": "2026-12-23T04:00:00Z",
+   "c": "general"
+  },
+  {
+   "t": "EEUU confía a Ferrovial un contrato millonario para levantar 15 polvorines en la base de Morón",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/eeuu-confia-ferrovial-contrato-millonario-levantar-15-polvorines-base-moron_7076807_0.html",
+   "f": "2026-12-23T04:00:00Z",
+   "c": "comercio"
   }
  ]
 }
