@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-23T19:39:32Z",
+ "actualizado": "2026-12-23T22:12:28Z",
  "items": [
+  {
+   "t": "EEUU y China acuerdan extender seis meses la tregua comercial",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/23/eeuu-china-acuerdan-extender-seis-meses-tregua-comercial.html",
+   "f": "2026-12-23T21:27:01Z",
+   "c": "comercio"
+  },
+  {
+   "t": "¿Por qué el presidente del BCE tiene tanta influencia a nivel mundial?",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-presidente-bce-tiene-influencia-nivel-mundial_7077354_0.html",
+   "f": "2026-12-23T20:05:07Z",
+   "c": "tipos"
+  },
   {
    "t": "Altria y Japan Tobacco se lanzan a por Imperial Brands",
    "m": "La Vanguardia",
@@ -42,20 +56,6 @@
    "u": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
    "f": "2026-12-23T16:11:02Z",
    "c": "general"
-  },
-  {
-   "t": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
-   "f": "2026-12-23T15:49:22Z",
-   "c": "energia"
-  },
-  {
-   "t": "Banco Santander lanza la OPA por el 10% que no controla de su filial brasileña",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/banco-santander-opa-control-total-filial-brasil_7077272_0.html",
-   "f": "2026-12-23T15:34:16Z",
-   "c": "bancos"
   }
  ]
 }
