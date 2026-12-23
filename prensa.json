@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-23T06:12:21Z",
+ "actualizado": "2026-12-23T08:12:14Z",
  "items": [
+  {
+   "t": "El Ibex rebota en su quinta jornada al alza y toca los 19.400 puntos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-23T08:05:35Z",
+   "c": "empleo"
+  },
+  {
+   "t": "El PIB crece un 0,7% en el tercer trimestre apoyado por el consumo y en las exportaciones",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html",
+   "f": "2026-12-23T08:02:38Z",
+   "c": "economia"
+  },
+  {
+   "t": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-inflacion-industrial-modera-196-noviembre-abaratamiento-refino-petroleo-20261223090031.html",
+   "f": "2026-12-23T08:00:31Z",
+   "c": "energia"
+  },
+  {
+   "t": "El PIB creció un 0,7% en verano, una décima más de lo esperado, tras acelerarse el gasto público",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html",
+   "f": "2026-12-23T08:00:21Z",
+   "c": "economia"
+  },
+  {
+   "t": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+   "f": "2026-12-23T08:00:09Z",
+   "c": "economia"
+  },
+  {
+   "t": "La Navidad pasa factura antes de enero: cuánto gastamos realmente en diciembre",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/23/navidad-pasa-factura-enero-cuanto-gastamos-realmente-diciembre.html",
+   "f": "2026-12-23T07:02:00Z",
+   "c": "empresas"
+  },
   {
    "t": "La obligación de que te atienda un humano en un centro de atención telefónica",
    "m": "La Vanguardia",
@@ -14,48 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
    "f": "2026-12-23T04:45:01Z",
    "c": "vivienda"
-  },
-  {
-   "t": "Los analistas auguran un invierno con un gas más caro y reservas en mínimos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/los-analistas-auguran-un-invierno-con-un-gas-mas-caro-y-reservas-en-minimos.html",
-   "f": "2026-12-23T04:30:01Z",
-   "c": "energia"
-  },
-  {
-   "t": "Bestprice culmina un año de recuperación de las salidas a Bolsa en España",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/bestprice-culmina-un-ano-de-recuperacion-de-las-salidas-a-bolsa-en-espana.html",
-   "f": "2026-12-23T04:30:01Z",
-   "c": "empresas"
-  },
-  {
-   "t": "La gestora española Miura toma el control del grupo de salud y nutrición animal Cerama",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-23/la-gestora-espanola-miura-toma-el-control-del-grupo-de-salud-y-nutricion-animal-cerama.html",
-   "f": "2026-12-23T04:30:01Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El dueño de Primark quiere dejarla volar sola en Bolsa en un momento de incertidumbre para la compañía",
-   "m": "El País",
-   "u": "https://elpais.com/economia/negocios/2026-12-23/el-dueno-de-primark-quiere-dejarla-volar-sola-en-bolsa-en-un-momento-de-incertidumbre-para-la-compania.html",
-   "f": "2026-12-23T04:30:00Z",
-   "c": "empresas"
-  },
-  {
-   "t": "La competitividad de España se ralentiza, pero Madrid, País Vasco y Navarra siguen liderando el 'ranking'",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/competitividad-espana-se-ralentiza-pero-madrid-pais-vasco-navarra-siguen-liderando-ranking_7076862_0.html",
-   "f": "2026-12-23T04:00:00Z",
-   "c": "general"
-  },
-  {
-   "t": "EEUU confía a Ferrovial un contrato millonario para levantar 15 polvorines en la base de Morón",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/eeuu-confia-ferrovial-contrato-millonario-levantar-15-polvorines-base-moron_7076807_0.html",
-   "f": "2026-12-23T04:00:00Z",
-   "c": "comercio"
   }
  ]
 }
