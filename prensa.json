@@ -1,12 +1,40 @@
 {
- "actualizado": "2026-12-23T16:12:33Z",
+ "actualizado": "2026-12-23T18:12:24Z",
  "items": [
   {
-   "t": "Banca March compra a Colonial SFL el edificio sede de Vocento en Madrid",
+   "t": "Indra y Amper firman un pacto para desarrollar un sistema español contra aeronaves no tripuladas",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-23/banca-march-compra-a-colonial-sfl-el-edificio-sede-de-vocento-en-madrid.html",
-   "f": "2026-12-23T16:06:48Z",
+   "u": "https://cincodias.elpais.com/companias/2026-12-23/indra-y-amper-firman-un-pacto-para-desarrollar-un-sistema-espanol-contra-aeronaves-no-tripuladas.html",
+   "f": "2026-12-23T18:03:06Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Volotea prorroga tres meses su preconcurso tras pactar con la SEPI, Santander y CaixaBank",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-23/volotea-prorroga-tres-meses-su-preconcurso-tras-pactar-con-la-sepi-santander-y-caixabank.html",
+   "f": "2026-12-23T17:28:04Z",
    "c": "bancos"
+  },
+  {
+   "t": "El Ibex busca los 19.500 puntos tras un minirally navideño del 4,4% con cinco sesiones al alza",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-23T17:10:47Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El Ibex 35 choca contra los 19.500 puntos, pero mantiene su 'rally' prenavideño (+0,85%)",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-ibex-35-choca-contra-19500-puntos-mantiene-rally-prenavideno-085-20261223180859.html",
+   "f": "2026-12-23T17:08:59Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+   "f": "2026-12-23T16:11:02Z",
+   "c": "general"
   },
   {
    "t": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
@@ -28,34 +56,6 @@
    "u": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html",
    "f": "2026-12-23T15:16:40Z",
    "c": "tipos"
-  },
-  {
-   "t": "Las fábricas con las que China construye un nuevo orden mundial",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/financial-times/2026/12/23/fabricas-china-construye-nuevo-orden-mundial.html",
-   "f": "2026-12-23T15:15:10Z",
-   "c": "comercio"
-  },
-  {
-   "t": "El Banco Santander lanza una oferta de hasta 1.700 millones de euros para comprar el 10% de Santander Brasil que aún no tiene",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-23/el-banco-santander-lanza-una-oferta-de-hasta-1700-millones-de-euros-para-comprar-el-10-de-santander-brasil-que-aun-no-tiene.html",
-   "f": "2026-12-23T15:11:41Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Euríbor hoy, miércoles 23 de diciembre: recupera la tendencia al alza",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/23/6b2a5f42e9cf4abc6b8b4585.html",
-   "f": "2026-12-23T15:06:20Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Al menos 12 muertos en ataques rusos contra Zaporiyia y Kiev horas antes de la tregua navideña",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/23/6b2be2affc6c8301628b45ac.html",
-   "f": "2026-12-23T15:04:18Z",
-   "c": "general"
   }
  ]
 }
