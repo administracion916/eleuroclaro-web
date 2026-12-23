@@ -1,12 +1,40 @@
 {
- "actualizado": "2026-12-23T12:32:12Z",
+ "actualizado": "2026-12-23T14:12:32Z",
  "items": [
+  {
+   "t": "El PIB de EEUU crece al 1,1% en el tercer trimestre, en línea con las estimaciones previas",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-eeuu-crece-11-tercer-trimestre-linea-estimaciones-previas-20261223144247.html",
+   "f": "2026-12-23T13:42:47Z",
+   "c": "economia"
+  },
+  {
+   "t": "El precio de la gasolina cae a mínimos anuales a las puertas de la Navidad",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261223/11715752/precio-gasolina-cae-minimos-anuales-puertas-navidad.html",
+   "f": "2026-12-23T12:53:16Z",
+   "c": "energia"
+  },
   {
    "t": "El Ibex rebota en su quinta jornada al alza y supera los 19.500 puntos",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-23T12:27:06Z",
+   "f": "2026-12-23T12:39:22Z",
    "c": "empleo"
+  },
+  {
+   "t": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
+   "f": "2026-12-23T12:34:45Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El precio de la vivienda en Alemania baja por primera vez en dos años",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-vivienda-alemania-baja-primera-vez-dos-anos-20261223131620.html",
+   "f": "2026-12-23T12:16:20Z",
+   "c": "vivienda"
   },
   {
    "t": "Comercios y supermercados pierden 938 millones por hurtos en Navidad",
@@ -23,39 +51,11 @@
    "c": "tecnologia"
   },
   {
-   "t": "El Ibex 35 mantiene su 'rally' prenavideño en la media sesión y busca recuperar los 19.500 puntos",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-mantiene-rally-prenavideno-media-sesion-busca-recuperar-19500-puntos-20261223122220.html",
-   "f": "2026-12-23T11:22:20Z",
-   "c": "empresas"
-  },
-  {
    "t": "Entrepinares prevé facturar este año alrededor de 750 millones de euros, un 4% más que en 2025",
    "m": "20minutos",
    "u": "https://www.20minutos.es/lainformacion/empresas/entrepinares-preve-facturar-este-ano-750-millones-euros-mas-2025_7077083_0.html",
    "f": "2026-12-23T11:19:21Z",
    "c": "empresas"
-  },
-  {
-   "t": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
-   "f": "2026-12-23T10:59:17Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El 3,2% de los trabajadores secundó la huelga general del 11N",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261223/11715596/3-2-trabajadores-secundo-huelga-general-11n.html",
-   "f": "2026-12-23T10:47:16Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Los roscones rellenos se encarecen en el súper un 6,4% este año pese a que su calidad se mantiene a la baja",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-roscones-rellenos-se-encarecen-super-un-6-4-este-ano-pese-que-su-calidad-se-mantiene-baja_7077055_0.html",
-   "f": "2026-12-23T10:28:05Z",
-   "c": "precios"
   }
  ]
 }
