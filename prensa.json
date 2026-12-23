@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-23T12:12:37Z",
+ "actualizado": "2026-12-23T12:32:12Z",
  "items": [
+  {
+   "t": "El Ibex rebota en su quinta jornada al alza y supera los 19.500 puntos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-23T12:27:06Z",
+   "c": "empleo"
+  },
   {
    "t": "Comercios y supermercados pierden 938 millones por hurtos en Navidad",
    "m": "Europa Press",
@@ -49,13 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-roscones-rellenos-se-encarecen-super-un-6-4-este-ano-pese-que-su-calidad-se-mantiene-baja_7077055_0.html",
    "f": "2026-12-23T10:28:05Z",
    "c": "precios"
-  },
-  {
-   "t": "El 3,2% de los trabajadores secundó la huelga general del 11N, un total de 619.000",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/laboral-00346/noticia-32-trabajadores-secundo-huelga-general-11n-total-619000-20261223105747.html",
-   "f": "2026-12-23T09:57:47Z",
-   "c": "empleo"
   }
  ]
 }
