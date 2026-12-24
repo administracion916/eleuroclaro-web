@@ -1,19 +1,26 @@
 {
- "actualizado": "2026-12-24T16:12:38Z",
+ "actualizado": "2026-12-24T19:37:06Z",
  "items": [
+  {
+   "t": "Trump asegura que promulgará la ley de chips a pesar de la oposición de China",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/24/6b2d66a7e9cf4a4e218b4594.html",
+   "f": "2026-12-24T18:41:38Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Las Bolsas cierran Nochebuena con alzas suaves y el Ibex los 19.500 puntos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-24T18:37:48Z",
+   "c": "empresas"
+  },
   {
    "t": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
    "m": "Europa Press",
    "u": "https://www.europapress.es/economia/noticia-paises-bajos-prohibe-meta-vender-gafas-inteligentes-pais-20261224162120.html",
    "f": "2026-12-24T15:21:20Z",
    "c": "general"
-  },
-  {
-   "t": "Las Bolsas europeas cierran Nochebuena con alzas suaves y el Ibex recupera los 19.500 puntos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-24T14:52:00Z",
-   "c": "empresas"
   },
   {
    "t": "Sam Altman, CEO de OpenAI, pide a Washington crear una agencia que vele por la seguridad de la IA",
@@ -49,13 +56,6 @@
    "u": "https://cincodias.elpais.com/companias/2026-12-24/santalucia-negocia-la-compra-de-la-aseguradora-medvida-al-fondo-elliott.html",
    "f": "2026-12-24T12:33:39Z",
    "c": "empresas"
-  },
-  {
-   "t": "Andrés Millán, abogado, sobre la paga extra de Navidad: \"Parece un regalo, pero te va a hacer perder dinero\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/andres-millan-abogado-paga-extra-navidad-parece-regalo-hacer-perder-dinero_7077575_0.html",
-   "f": "2026-12-24T12:28:37Z",
-   "c": "general"
   }
  ]
 }
