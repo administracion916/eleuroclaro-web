@@ -1,19 +1,40 @@
 {
- "actualizado": "2026-12-24T14:12:19Z",
+ "actualizado": "2026-12-24T16:12:38Z",
  "items": [
+  {
+   "t": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-paises-bajos-prohibe-meta-vender-gafas-inteligentes-pais-20261224162120.html",
+   "f": "2026-12-24T15:21:20Z",
+   "c": "general"
+  },
+  {
+   "t": "Las Bolsas europeas cierran Nochebuena con alzas suaves y el Ibex recupera los 19.500 puntos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-24T14:52:00Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Sam Altman, CEO de OpenAI, pide a Washington crear una agencia que vele por la seguridad de la IA",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/24/6b2d2fe5fc6c834a598b4593.html",
+   "f": "2026-12-24T14:47:45Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Singapur dice que Megaspeed será imputada tras las denuncias de desvío de chips de Nvidia",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2d29fdfc6c8393658b456d.html",
+   "f": "2026-12-24T14:19:43Z",
+   "c": "tecnologia"
+  },
   {
    "t": "El Ibex 35 prolonga el 'rally navideño' y despide la semana por encima de 19.500 puntos",
    "m": "Europa Press",
    "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-anota-subida-035-sesion-consolida-encima-19500-puntos-20261224143058.html",
    "f": "2026-12-24T13:30:58Z",
    "c": "empleo"
-  },
-  {
-   "t": "Las Bolsas europeas cierran Nochebuena con alzas suaves y el Ibex recupera los 19.500 puntos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-24T13:22:39Z",
-   "c": "empresas"
   },
   {
    "t": "Cabify ingresa un 1,7% menos en España mientras negocia un ERE para hasta 130 empleados",
@@ -35,27 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/andres-millan-abogado-paga-extra-navidad-parece-regalo-hacer-perder-dinero_7077575_0.html",
    "f": "2026-12-24T12:28:37Z",
    "c": "general"
-  },
-  {
-   "t": "Golpe a Meta en Países Bajos: un tribunal ordena suspender las ventas de gafas inteligentes",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html",
-   "f": "2026-12-24T12:15:58Z",
-   "c": "empresas"
-  },
-  {
-   "t": "CGT denuncia el despido de un maquinista por expresar su miedo tras el accidente de tren de Adamuz",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/24/6b2d0a01e9cf4a75798b457f.html",
-   "f": "2026-12-24T12:03:16Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Toyota, Nissan y Honda valoran alianzas para enfrentarse a la competencia de China",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html",
-   "f": "2026-12-24T11:50:00Z",
-   "c": "comercio"
   }
  ]
 }
