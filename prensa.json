@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-24T12:41:12Z",
+ "actualizado": "2026-12-24T14:12:19Z",
  "items": [
+  {
+   "t": "El Ibex 35 prolonga el 'rally navideño' y despide la semana por encima de 19.500 puntos",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-anota-subida-035-sesion-consolida-encima-19500-puntos-20261224143058.html",
+   "f": "2026-12-24T13:30:58Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Las Bolsas europeas cierran Nochebuena con alzas suaves y el Ibex recupera los 19.500 puntos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-24T13:22:39Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Cabify ingresa un 1,7% menos en España mientras negocia un ERE para hasta 130 empleados",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-24/cabify-ingresa-un-17-menos-en-espana-mientras-negocia-un-ere-para-hasta-130-empleados.html",
+   "f": "2026-12-24T12:46:42Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Santalucía negocia la compra de la aseguradora Medvida al fondo Elliott",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-24/santalucia-negocia-la-compra-de-la-aseguradora-medvida-al-fondo-elliott.html",
+   "f": "2026-12-24T12:33:39Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Andrés Millán, abogado, sobre la paga extra de Navidad: \"Parece un regalo, pero te va a hacer perder dinero\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/andres-millan-abogado-paga-extra-navidad-parece-regalo-hacer-perder-dinero_7077575_0.html",
+   "f": "2026-12-24T12:28:37Z",
+   "c": "general"
+  },
   {
    "t": "Golpe a Meta en Países Bajos: un tribunal ordena suspender las ventas de gafas inteligentes",
    "m": "La Vanguardia",
@@ -21,41 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html",
    "f": "2026-12-24T11:50:00Z",
    "c": "comercio"
-  },
-  {
-   "t": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html",
-   "f": "2026-12-24T11:33:42Z",
-   "c": "general"
-  },
-  {
-   "t": "Italia obligará a pagar los sueldos en cuentas individuales para garantizar la autonomía de las mujeres",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/24/6b2d018ce85ece9b0d8b458c.html",
-   "f": "2026-12-24T11:27:09Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Endesa denuncia un ciberataque a un proveedor que compromete datos personales y números de teléfonos de sus clientes",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2cfd2f21efa038468b45a8.html",
-   "f": "2026-12-24T11:14:42Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Subidas en las Bolsas por la tregua comercial entre China y EE UU",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-24T11:13:31Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Nissan se dispara en Bolsa casi un 13% por sus posibles alianzas con Honda y Toyota",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-24/nissan-se-dispara-en-bolsa-casi-un-13-por-sus-posibles-alianzas-con-honda-y-toyota.html",
-   "f": "2026-12-24T11:08:51Z",
-   "c": "empresas"
   }
  ]
 }
