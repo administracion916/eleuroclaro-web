@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-24T19:37:06Z",
+ "actualizado": "2026-12-24T22:13:03Z",
  "items": [
+  {
+   "t": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
+   "f": "2026-12-24T20:11:56Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html",
+   "f": "2026-12-24T19:49:42Z",
+   "c": "tipos"
+  },
+  {
+   "t": "El regreso de Elizabeth Holmes: del fraude de Theranos al fenómeno del año que podría hacer historia en los Oscar",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/24/6b2ce7b0e85ecec77a8b4570.html",
+   "f": "2026-12-24T19:38:13Z",
+   "c": "general"
+  },
   {
    "t": "Trump asegura que promulgará la ley de chips a pesar de la oposición de China",
    "m": "El Mundo",
@@ -24,16 +45,9 @@
   },
   {
    "t": "Sam Altman, CEO de OpenAI, pide a Washington crear una agencia que vele por la seguridad de la IA",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/24/6b2d2fe5fc6c834a598b4593.html",
-   "f": "2026-12-24T14:47:45Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Singapur dice que Megaspeed será imputada tras las denuncias de desvío de chips de Nvidia",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2d29fdfc6c8393658b456d.html",
-   "f": "2026-12-24T14:19:43Z",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-sam-altman-ceo-openai-pide-washington-crear-agencia-vele-seguridad-ia-20261224151120.html",
+   "f": "2026-12-24T14:11:20Z",
    "c": "tecnologia"
   },
   {
@@ -42,20 +56,6 @@
    "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-anota-subida-035-sesion-consolida-encima-19500-puntos-20261224143058.html",
    "f": "2026-12-24T13:30:58Z",
    "c": "empleo"
-  },
-  {
-   "t": "Cabify ingresa un 1,7% menos en España mientras negocia un ERE para hasta 130 empleados",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-24/cabify-ingresa-un-17-menos-en-espana-mientras-negocia-un-ere-para-hasta-130-empleados.html",
-   "f": "2026-12-24T12:46:42Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Santalucía negocia la compra de la aseguradora Medvida al fondo Elliott",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-24/santalucia-negocia-la-compra-de-la-aseguradora-medvida-al-fondo-elliott.html",
-   "f": "2026-12-24T12:33:39Z",
-   "c": "empresas"
   }
  ]
 }
