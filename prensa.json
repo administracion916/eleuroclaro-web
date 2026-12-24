@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-24T00:33:15Z",
+ "actualizado": "2026-12-24T06:12:17Z",
  "items": [
   {
-   "t": "El crecimiento económico resiste con el impulso del gasto público, pero la desaceleración del consumo de los hogares y la inversión pone a prueba su fortaleza",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/24/6b2bb60be85ece82108b457e.html",
-   "f": "2026-12-24T00:24:07Z",
-   "c": "economia"
-  },
-  {
-   "t": "Barcelona dispara la fiscalidad a cruceros y pisos turísticos",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/24/barcelona-dispara-fiscalidad-cruceros-pisos-turisticos.html",
-   "f": "2026-12-23T23:56:51Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "El agujero millonario del comercio en Navidad: las pérdidas por hurtos se disparan un 15% y rozan los 940 millones",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/23/6b2c124621efa007558b4589.html",
-   "f": "2026-12-23T22:59:32Z",
-   "c": "general"
-  },
-  {
-   "t": "La Policía inicia los trámites para renovar el DNI con un nuevo chip y un sistema electrónico ante la amenaza de los nuevos ciberataques",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/algoritmo/2026/12/23/6b20f449fdddff2e738b4572.html",
-   "f": "2026-12-23T22:59:31Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Estados Unidos y China acuerdan extender seis meses su tregua comercial",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/estados-unidos-china-acuerdan-extender-seis-meses-su-tregua-comercial_7077412_0.html",
-   "f": "2026-12-23T21:39:15Z",
-   "c": "comercio"
-  },
-  {
-   "t": "EEUU y China acuerdan extender seis meses la tregua comercial",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/23/eeuu-china-acuerdan-extender-seis-meses-tregua-comercial.html",
-   "f": "2026-12-23T21:27:01Z",
-   "c": "comercio"
-  },
-  {
-   "t": "¿Por qué el presidente del BCE tiene tanta influencia a nivel mundial?",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-presidente-bce-tiene-influencia-nivel-mundial_7077354_0.html",
-   "f": "2026-12-23T20:05:07Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Altria y Japan Tobacco se lanzan a por Imperial Brands",
+   "t": "El sector de la energía fotovoltaica teme una marcha atrás del nuevo ejecutivo",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261223/11716032/altria-japan-tobacco-lanzan-imperial-brands.html",
-   "f": "2026-12-23T18:44:17Z",
+   "u": "https://www.lavanguardia.com/economia/20261224/11716048/sector-energia-fotovoltaica-teme-marcha-nuevo-ejecutivo.html",
+   "f": "2026-12-24T05:00:00Z",
+   "c": "energia"
+  },
+  {
+   "t": "Ideas para el nuevo gobierno",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261224/11716031/ideas-nuevo-gobierno.html",
+   "f": "2026-12-24T05:00:00Z",
    "c": "general"
+  },
+  {
+   "t": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
+   "f": "2026-12-24T04:45:01Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+   "f": "2026-12-24T04:45:01Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Un 2027 volátil: Kutxabank alerta del riesgo de crédito y liquidez en la IA",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/un-2027-volatil-kutxabank-alerta-del-riesgo-de-credito-y-liquidez-en-la-ia.html",
+   "f": "2026-12-24T04:30:01Z",
+   "c": "bancos"
+  },
+  {
+   "t": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
+   "f": "2026-12-24T04:30:00Z",
+   "c": "general"
+  },
+  {
+   "t": "Naturgy adapta su estructura financiera para una gran operación corporativa",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-24/naturgy-adapta-su-estructura-financiera-para-una-gran-operacion-corporativa.html",
+   "f": "2026-12-24T04:15:00Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
+   "f": "2026-12-24T04:15:00Z",
+   "c": "impuestos"
   }
  ]
 }
