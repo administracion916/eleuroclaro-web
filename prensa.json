@@ -1,12 +1,26 @@
 {
- "actualizado": "2026-12-24T12:12:23Z",
+ "actualizado": "2026-12-24T12:41:12Z",
  "items": [
+  {
+   "t": "Golpe a Meta en Países Bajos: un tribunal ordena suspender las ventas de gafas inteligentes",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html",
+   "f": "2026-12-24T12:15:58Z",
+   "c": "empresas"
+  },
   {
    "t": "CGT denuncia el despido de un maquinista por expresar su miedo tras el accidente de tren de Adamuz",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/2026/12/24/6b2d0a01e9cf4a75798b457f.html",
    "f": "2026-12-24T12:03:16Z",
    "c": "transporte"
+  },
+  {
+   "t": "Toyota, Nissan y Honda valoran alianzas para enfrentarse a la competencia de China",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html",
+   "f": "2026-12-24T11:50:00Z",
+   "c": "comercio"
   },
   {
    "t": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
@@ -42,20 +56,6 @@
    "u": "https://cincodias.elpais.com/companias/2026-12-24/nissan-se-dispara-en-bolsa-casi-un-13-por-sus-posibles-alianzas-con-honda-y-toyota.html",
    "f": "2026-12-24T11:08:51Z",
    "c": "empresas"
-  },
-  {
-   "t": "El BOE activa los últimos decretos de protección social",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
-   "f": "2026-12-24T11:02:59Z",
-   "c": "general"
-  },
-  {
-   "t": "El BOE publica los reales decretos para subir las pensiones y prorrogar el impuesto a la banca",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/24/boe-publica-reales-decretos-subir-pensiones-prorrogar-impuesto-banca.html",
-   "f": "2026-12-24T10:59:37Z",
-   "c": "pensiones"
   }
  ]
 }
