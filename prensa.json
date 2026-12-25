@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-25T10:12:24Z",
+ "actualizado": "2026-12-25T12:12:33Z",
  "items": [
+  {
+   "t": "Ikea sufre un ciberataque que expone los nombres y correos electrónicos de sus clientes",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261225/11716988/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes.html",
+   "f": "2026-12-25T11:28:01Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+   "f": "2026-12-25T11:05:43Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+   "f": "2026-12-25T10:17:37Z",
+   "c": "empresas"
+  },
   {
    "t": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
    "m": "El Mundo",
@@ -35,27 +56,6 @@
    "u": "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
    "f": "2026-12-25T08:31:32Z",
    "c": "pensiones"
-  },
-  {
-   "t": "Huelga en el sector del 'delivery' en Navidad y Año Nuevo: los 'riders' denuncian su precariedad",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261225/11716961/huelga-sector-delivery-navidad-ano-nuevo-riders-denuncian-precariedad.html",
-   "f": "2026-12-25T08:00:43Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Bruselas avanza hacia una tasa digital a las grandes tecnológicas del 3% al 5%",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261225/11716686/bruselas-avanza-tasa-digital-grandes-tecnologicas-3-5.html",
-   "f": "2026-12-25T05:00:00Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
-   "m": "El País",
-   "u": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
-   "f": "2026-12-25T04:45:01Z",
-   "c": "vivienda"
   }
  ]
 }
