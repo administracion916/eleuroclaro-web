@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-25T16:12:09Z",
+ "actualizado": "2026-12-25T18:12:04Z",
  "items": [
+  {
+   "t": "Iberia sufre un ciberataque al sistema de gestión de equipaje extraviado",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html",
+   "f": "2026-12-25T17:10:52Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Ordenan retirar un aceite de oliva picante por la posible presencia de semillas \"altamente tóxicas\"",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/25/6b2ea32de9cf4a6d188b458a.html",
+   "f": "2026-12-25T17:09:05Z",
+   "c": "precios"
+  },
+  {
+   "t": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html",
+   "f": "2026-12-25T17:08:12Z",
+   "c": "empleo"
+  },
   {
    "t": "CCOO celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
    "m": "20minutos",
@@ -30,31 +51,10 @@
    "c": "empresas"
   },
   {
-   "t": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2e3e3cfc6c83dc128b45af.html",
-   "f": "2026-12-25T09:58:27Z",
-   "c": "general"
-  },
-  {
    "t": "El negocio de las tarjetas regalo en Navidad o por qué a las tiendas les interesa vender saldo",
    "m": "Expansión",
    "u": "https://www.expansion.com/economia/2026/12/25/negocio-tarjetas-regalo-navidad-tiendas-les-interesa-vender-saldo.html",
    "f": "2026-12-25T09:37:22Z",
-   "c": "general"
-  },
-  {
-   "t": "Siete 'startups' españolas que no dependen de la IA para dejar huella",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/25/6b2babe621efa0856b8b458a.html",
-   "f": "2026-12-25T08:43:28Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Trinidad: para regalos y caprichos",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2577ebe85ececb798b457c.html",
-   "f": "2026-12-25T08:43:27Z",
    "c": "general"
   }
  ]
