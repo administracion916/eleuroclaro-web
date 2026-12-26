@@ -1,26 +1,47 @@
 {
- "actualizado": "2026-12-25T18:12:04Z",
+ "actualizado": "2026-12-26T00:20:23Z",
  "items": [
   {
-   "t": "Iberia sufre un ciberataque al sistema de gestión de equipaje extraviado",
+   "t": "Cada vez más empresas españolas obtienen financiación sin pasar por un banco: el crédito privado se dispara un 7,5%",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html",
-   "f": "2026-12-25T17:10:52Z",
-   "c": "tecnologia"
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
+   "f": "2026-12-25T23:40:12Z",
+   "c": "bancos"
   },
   {
-   "t": "Ordenan retirar un aceite de oliva picante por la posible presencia de semillas \"altamente tóxicas\"",
+   "t": "Organizarse bien no evita la asfixia a fin de mes para el 84% de los hogares: así salta la presión económica a la jornada laboral",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/25/6b2ea32de9cf4a6d188b458a.html",
-   "f": "2026-12-25T17:09:05Z",
-   "c": "precios"
-  },
-  {
-   "t": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html",
-   "f": "2026-12-25T17:08:12Z",
+   "u": "https://www.elmundo.es/economia/2026/12/26/6b2ba39321efa0da568b4589.html",
+   "f": "2026-12-25T23:40:11Z",
    "c": "empleo"
+  },
+  {
+   "t": "Vivienda 2027: Bajará el ritmo por el freno del crédito y la incertidumbre regulatoria",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/26/vivienda-2027-bajara-ritmo-freno-credito-incertidumbre-regulatoria.html",
+   "f": "2026-12-25T23:15:25Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Entre el redondeo y la euforia: así llegó el euro hace 25 años",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261226/11716718/redondeo-euforia-asi-llego-euro-25-anos.html",
+   "f": "2026-12-25T23:05:00Z",
+   "c": "general"
+  },
+  {
+   "t": "El euro cumple 25 años: así ha cambiado la economía española con la moneda única",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html",
+   "f": "2026-12-25T23:05:00Z",
+   "c": "economia"
+  },
+  {
+   "t": "La distancia entre dos personas",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/26/6b2e49d1e85eceee748b4573.html",
+   "f": "2026-12-25T23:00:11Z",
+   "c": "general"
   },
   {
    "t": "CCOO celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
@@ -35,27 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261225/11716988/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes.html",
    "f": "2026-12-25T11:28:01Z",
    "c": "tecnologia"
-  },
-  {
-   "t": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-   "f": "2026-12-25T11:05:43Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
-   "f": "2026-12-25T10:17:37Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El negocio de las tarjetas regalo en Navidad o por qué a las tiendas les interesa vender saldo",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/25/negocio-tarjetas-regalo-navidad-tiendas-les-interesa-vender-saldo.html",
-   "f": "2026-12-25T09:37:22Z",
-   "c": "general"
   }
  ]
 }
