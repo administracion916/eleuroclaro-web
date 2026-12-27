@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T20:12:02Z",
+ "actualizado": "2026-12-27T22:12:07Z",
  "items": [
   {
    "t": "Los mutualistas de Muface podrán cambiar de entidad sanitaria entre el 1 y el 31 de enero",
@@ -37,6 +37,13 @@
    "c": "empleo"
   },
   {
+   "t": "Scope ve menor margen para fusiones en el sector de las telecos a corto plazo en España",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-scope-ve-menor-margen-fusiones-sector-telecos-corto-plazo-espana-20261227120150.html",
+   "f": "2026-12-27T11:01:50Z",
+   "c": "empresas"
+  },
+  {
    "t": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
    "m": "Europa Press",
    "u": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
@@ -44,18 +51,11 @@
    "c": "vivienda"
   },
   {
-   "t": "Transpiración sin inspiración",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bef0ee4d4d851368b4595.html",
-   "f": "2026-12-27T09:44:44Z",
-   "c": "general"
-  },
-  {
-   "t": "La Navidad del niño Claude",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2beb52e4d4d8e61c8b4597.html",
-   "f": "2026-12-27T07:40:04Z",
-   "c": "general"
+   "t": "Urbar celebra junta extraordinaria para aprobar OPA por exclusión presentada por dos principales accionistas",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-urbar-celebra-junta-extraordinaria-aprobar-opa-exclusion-presentada-dos-principales-accionistas-20261227105650.html",
+   "f": "2026-12-27T09:56:50Z",
+   "c": "empresas"
   }
  ]
 }
