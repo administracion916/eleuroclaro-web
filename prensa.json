@@ -1,26 +1,47 @@
 {
- "actualizado": "2026-12-26T22:11:36Z",
+ "actualizado": "2026-12-27T01:45:09Z",
  "items": [
+  {
+   "t": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html",
+   "f": "2026-12-27T01:18:02Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Desde la Inteligencia Artificial, que se tira a la piscina (y al Mar del Norte), hasta el 'libertario' Milei que mete a Argentina en el 'rescate permanente'",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bf984fc6c83e9658b4587.html",
+   "f": "2026-12-27T01:18:00Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La automoción española afronta en el 2027 el examen de su apuesta eléctrica",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261227/11717228/automocion-espanola-afronta-2027-examen-apuesta-electrica.html",
+   "f": "2026-12-26T23:05:00Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Las muñecas de Famosa se dirigen ahora a Asia",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261227/11716410/munecas-famosa-dirigen-asia.html",
+   "f": "2026-12-26T23:05:00Z",
+   "c": "general"
+  },
+  {
+   "t": "BP abandona el mar del Norte tras décadas de explotación petrolera",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261227/11716399/bp-abandona-mar-norte-decadas-explotacion-petrolera.html",
+   "f": "2026-12-26T23:05:00Z",
+   "c": "general"
+  },
   {
    "t": "Ignacio Galán, el ingeniero detrás de la 'supereléctrica': \"Fuimos pioneros en anticipar la electrificación y hoy somos líderes haciéndola realidad\"",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/empresas/2026/12/26/6b25692be9cf4a415d8b456e.html",
    "f": "2026-12-26T21:41:39Z",
    "c": "energia"
-  },
-  {
-   "t": "De una fábrica en China a su árbol de Navidad: así opera la ruta del papel asiático que tiene en jaque a la industria española",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/26/6b197555fdddff39488b4590.html",
-   "f": "2026-12-26T21:40:09Z",
-   "c": "comercio"
-  },
-  {
-   "t": "¿Qué política fiscal nos espera?",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261226/11717316/que-politica-fiscal-espera.html",
-   "f": "2026-12-26T20:14:59Z",
-   "c": "impuestos"
   },
   {
    "t": "Vivienda, salarios, alimentos, electricidad, gas... Qué sube y qué baja en 2027",
@@ -34,27 +55,6 @@
    "m": "20minutos",
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/marc-vidal-analista-economico-sobre-siguiente-paso-inteligencia-artificial-van-querer-nacionalizarla_7077889_0.html",
    "f": "2026-12-26T19:14:20Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Hasta dos millones de BMW deben pasar por el taller por riesgo de incendio",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261226/11717258/dos-millones-bmw-deben-pasar-taller-riesgo-incendio.html",
-   "f": "2026-12-26T18:23:03Z",
-   "c": "general"
-  },
-  {
-   "t": "Natalia Lara, asesora financiera, explica el \"método más antiguo\" para ahorrar dinero estas Navidades",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/natalia-lara-asesora-financiera-explica-metodo-mas-antiguo-ahorrar-dinero-navidades_7077947_0.html",
-   "f": "2026-12-26T17:27:13Z",
-   "c": "general"
-  },
-  {
-   "t": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
-   "m": "El País",
-   "u": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
-   "f": "2026-12-26T16:45:00Z",
    "c": "tecnologia"
   }
  ]
