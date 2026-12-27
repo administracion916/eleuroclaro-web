@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-27T10:12:08Z",
+ "actualizado": "2026-12-27T11:57:15Z",
  "items": [
+  {
+   "t": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
+   "f": "2026-12-27T10:00:50Z",
+   "c": "vivienda"
+  },
   {
    "t": "Transpiración sin inspiración",
    "m": "El Mundo",
@@ -49,13 +56,6 @@
    "u": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
    "f": "2026-12-27T04:45:00Z",
    "c": "pensiones"
-  },
-  {
-   "t": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
-   "f": "2026-12-27T04:45:00Z",
-   "c": "tecnologia"
   }
  ]
 }
