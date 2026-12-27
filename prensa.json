@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-27T11:57:15Z",
+ "actualizado": "2026-12-27T14:12:08Z",
  "items": [
+  {
+   "t": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+   "f": "2026-12-27T14:10:20Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El gobernador del Banco de Israel, Amir Yaron, anuncia su dimisión",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261227/11717656/gobernador-banco-israel-amir-yaron-anuncia-dimision.html",
+   "f": "2026-12-27T13:26:48Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Los grandes almacenes BHV de París cierran tras 170 años y dejan 650 empleos en el aire",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/27/6b3101d5e9cf4a23348b4576.html",
+   "f": "2026-12-27T12:23:20Z",
+   "c": "empleo"
+  },
   {
    "t": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
    "m": "Europa Press",
@@ -35,27 +56,6 @@
    "u": "https://www.lavanguardia.com/economia/20261227/11717229/madrid-segunda-ciudad-europea-aperturas-futuras-hoteles-lujo.html",
    "f": "2026-12-27T05:00:00Z",
    "c": "transporte"
-  },
-  {
-   "t": "La influyente hermana Amodei",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261227/11717218/influyente-hermana-amodei.html",
-   "f": "2026-12-27T05:00:00Z",
-   "c": "general"
-  },
-  {
-   "t": "Los ciberataques encienden las alertas en empresas, bancos y autoridades",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
-   "f": "2026-12-27T05:00:00Z",
-   "c": "bancos"
-  },
-  {
-   "t": "España ya no vende casas solo a jubilados británicos o alemanes",
-   "m": "El País",
-   "u": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-   "f": "2026-12-27T04:45:00Z",
-   "c": "pensiones"
   }
  ]
 }
