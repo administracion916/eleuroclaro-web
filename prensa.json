@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-28T10:13:01Z",
+ "actualizado": "2026-12-28T12:12:13Z",
  "items": [
   {
-   "t": "Precio de los huevos desde hoy, lunes 28 de diciembre, en los supermercados: cuánto cuestan en Mercadona, Carrefour o Alcampo",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/28/6b3233a7e9cf4aea1d8b457a.html",
-   "f": "2026-12-28T10:07:07Z",
-   "c": "precios"
-  },
-  {
-   "t": "CIE acelera en su estrategia inorgánica y compra Zanini por 230 millones",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-28/cie-acelera-en-su-estrategia-inorganica-y-compra-zanini-por-230-millones.html",
-   "f": "2026-12-28T09:44:34Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia",
+   "t": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
    "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
-   "f": "2026-12-28T09:32:33Z",
-   "c": "tecnologia"
+   "u": "https://elpais.com/economia/2026-12-28/el-ataque-de-estados-unidos-a-cuba-llega-con-las-empresas-espanolas-en-retirada-de-la-isla.html",
+   "f": "2026-12-28T11:59:26Z",
+   "c": "comercio"
   },
   {
-   "t": "Atención humana y menos de 3 minutos de espera: lo que cambia desde hoy al llamar a una empresa",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/28/6b322853fc6c831f688b458b.html",
-   "f": "2026-12-28T09:27:37Z",
-   "c": "empresas"
-  },
-  {
-   "t": "BBVA amplía su oferta para nuevos clientes extranjeros con transferencias internacionales sin comisión",
+   "t": "La Ley de Servicio de Atención a la Clientela exige desde hoy atención humana en menos de tres minutos",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-amplia-oferta-nuevos-clientes-extranjeros-transferencias-internacionales-comision-20261228102621.html",
-   "f": "2026-12-28T09:26:21Z",
-   "c": "bancos"
-  },
-  {
-   "t": "El sector de las empresas de gestión de impagados facturó 1.850 millones en 2025, un 5,7% más, según Informa",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-sector-empresas-gestion-impagados-facturo-1850-millones-2025-57-mas-informa-20261228102431.html",
-   "f": "2026-12-28T09:24:31Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Ballenoil alcanza las 450 gasolineras en España tras abrir 86 en 2026 y apunta a las 500 el próximo año",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-ballenoil-alcanza-450-gasolineras-espana-abrir-86-2026-apunta-500-proximo-ano-20261228100956.html",
-   "f": "2026-12-28T09:09:56Z",
+   "u": "https://www.europapress.es/economia/noticia-ley-servicio-atencion-clientela-exige-hoy-atencion-humana-menos-tres-minutos-20261228125249.html",
+   "f": "2026-12-28T11:52:49Z",
    "c": "general"
   },
   {
    "t": "Cautela en las Bolsas europeas por las tensiones tecnológicas y el bombardeo de EE UU a Cuba",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-28T09:09:17Z",
+   "f": "2026-12-28T11:36:57Z",
    "c": "tecnologia"
+  },
+  {
+   "t": "El Ibex 35 salva por la mínima los 19.500 puntos en la media sesión tras el ataque de EEUU a Cuba",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-salva-minima-19500-puntos-media-sesion-ataque-eeuu-cuba-20261228123539.html",
+   "f": "2026-12-28T11:35:39Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Hacienda y el dinero que recibes por Bizum en Navidad: cuándo es un regalo y cuándo puede tener consecuencias fiscales",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/28/6b323bacfc6c83e7178b45b5.html",
+   "f": "2026-12-28T11:31:09Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "España limita el impacto económico del conflicto en Cuba: las hoteleras salieron en julio",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261228/11718133/espana-limita-impacto-economico-conflicto-cuba-hoteleras-salieron-julio.html",
+   "f": "2026-12-28T11:22:17Z",
+   "c": "transporte"
+  },
+  {
+   "t": "El yen cae a mínimos de julio tras el ataque de EE UU a Cuba y crecen los rumores de intervención del Banco de Japón",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/el-yen-cae-a-minimos-de-julio-tras-el-ataque-de-ee-uu-a-cuba-y-crecen-los-rumores-de-intervencion-del-banco-de-japon.html",
+   "f": "2026-12-28T11:11:27Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Las exportaciones de España a Cuba se desplomaron un 39% hasta octubre",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/28/exportaciones-espana-cuba-desplomaron-39-octubre.html",
+   "f": "2026-12-28T11:05:32Z",
+   "c": "comercio"
   }
  ]
 }
