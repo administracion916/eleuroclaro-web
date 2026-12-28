@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-27T22:32:28Z",
+ "actualizado": "2026-12-28T06:12:24Z",
  "items": [
   {
-   "t": "Trump cambia de opinión y no firmará la ley de control de chips que rechaza China",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/27/trump-cambia-opinion-firmara-ley-control-chips-rechaza-china.html",
-   "f": "2026-12-27T22:20:15Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Los mutualistas de Muface podrán cambiar de entidad sanitaria entre el 1 y el 31 de enero",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-mutualistas-muface-podran-cambiar-entidad-sanitaria-entre-1-31-enero_7078106_0.html",
-   "f": "2026-12-27T18:32:08Z",
-   "c": "general"
-  },
-  {
-   "t": "China concluye dos investigaciones sobre EE.UU. tras prorrogar la tregua comercial",
+   "t": "El acceso a la vivienda sigue presionado por el Euribor y la compra de extranjeros",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261227/11717745/china-concluye-dos-investigaciones-sobre-ee-uu-prorrogar-tregua-comercial.html",
-   "f": "2026-12-27T17:56:25Z",
+   "u": "https://www.lavanguardia.com/economia/20261228/11717740/acceso-vivienda-sigue-presionado-euribor-compra-extranjeros.html",
+   "f": "2026-12-28T05:00:00Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Las empresas extranjeras financian con sus impuestos un tercio del gasto militar de Rusia",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261228/11717713/empresas-extranjeras-financian-impuestos-tercio-gasto-militar-rusia.html",
+   "f": "2026-12-28T05:00:00Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "El aeropuerto de El Prat cierra al límite de pasajeros y con la incógnita de su gestión",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261228/11717711/aeropuerto-prat-cierra-limite-pasajeros-incognita-gestion.html",
+   "f": "2026-12-28T05:00:00Z",
+   "c": "transporte"
+  },
+  {
+   "t": "La guerra de Irán mueve el dominio petrolero hacia América",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-guerra-de-iran-mueve-el-dominio-petrolero-hacia-america.html",
+   "f": "2026-12-28T04:45:01Z",
    "c": "comercio"
   },
   {
-   "t": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
-   "f": "2026-12-27T14:10:20Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El gobernador del Banco de Israel, Amir Yaron, anuncia su dimisión",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261227/11717656/gobernador-banco-israel-amir-yaron-anuncia-dimision.html",
-   "f": "2026-12-27T13:26:48Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Los grandes almacenes BHV de París cierran tras 170 años y dejan 650 empleos en el aire",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/27/6b3101d5e9cf4a23348b4576.html",
-   "f": "2026-12-27T12:23:20Z",
+   "t": "Examen a cinco años de reforma laboral: más empleo, menos temporalidad y todavía mucho paro",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html",
+   "f": "2026-12-28T04:45:00Z",
    "c": "empleo"
   },
   {
-   "t": "Scope ve menor margen para fusiones en el sector de las telecos a corto plazo en España",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-scope-ve-menor-margen-fusiones-sector-telecos-corto-plazo-espana-20261227120150.html",
-   "f": "2026-12-27T11:01:50Z",
-   "c": "empresas"
+   "t": "Impuestos a los privilegiados",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-28/impuestos-a-los-privilegiados.html",
+   "f": "2026-12-28T04:30:01Z",
+   "c": "impuestos"
   },
   {
-   "t": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
-   "f": "2026-12-27T10:00:50Z",
-   "c": "vivienda"
+   "t": "Las pólizas de guerra se disparan ante la inseguridad en los mares y llegan hasta el 40% del valor de un barco",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/las-polizas-de-guerra-se-disparan-ante-la-inseguridad-en-los-mares-y-llegan-hasta-el-40-del-valor-de-un-barco.html",
+   "f": "2026-12-28T04:30:00Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Grifols se queda sin el timonel que enderezó el rumbo",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-28/grifols-se-queda-sin-el-timonel-que-enderezo-el-rumbo.html",
+   "f": "2026-12-28T04:30:00Z",
+   "c": "general"
   }
  ]
 }
