@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-28T06:12:24Z",
+ "actualizado": "2026-12-28T08:12:18Z",
  "items": [
+  {
+   "t": "Las Bolsas europeas desafían la preocupación en torno a los semiconductores",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-28T08:09:04Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "EEUU ataca Cuba: Trump lanza una ofensiva sobre una fábrica de misiles y drones y promete ser \"mucho más contundente\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/internacional/trump-anuncia-un-ataque-contra-cuba-para-destruir-su-programa-drones-misiles_7078166_0.html",
+   "f": "2026-12-28T07:22:55Z",
+   "c": "comercio"
+  },
   {
    "t": "El acceso a la vivienda sigue presionado por el Euribor y la compra de extranjeros",
    "m": "La Vanguardia",
@@ -42,20 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-28/impuestos-a-los-privilegiados.html",
    "f": "2026-12-28T04:30:01Z",
    "c": "impuestos"
-  },
-  {
-   "t": "Las pólizas de guerra se disparan ante la inseguridad en los mares y llegan hasta el 40% del valor de un barco",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/las-polizas-de-guerra-se-disparan-ante-la-inseguridad-en-los-mares-y-llegan-hasta-el-40-del-valor-de-un-barco.html",
-   "f": "2026-12-28T04:30:00Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Grifols se queda sin el timonel que enderezó el rumbo",
-   "m": "El País",
-   "u": "https://elpais.com/economia/negocios/2026-12-28/grifols-se-queda-sin-el-timonel-que-enderezo-el-rumbo.html",
-   "f": "2026-12-28T04:30:00Z",
-   "c": "general"
   }
  ]
 }
