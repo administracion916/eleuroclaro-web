@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-28T08:12:18Z",
+ "actualizado": "2026-12-28T10:13:01Z",
  "items": [
   {
-   "t": "Las Bolsas europeas desafían la preocupación en torno a los semiconductores",
+   "t": "Precio de los huevos desde hoy, lunes 28 de diciembre, en los supermercados: cuánto cuestan en Mercadona, Carrefour o Alcampo",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/28/6b3233a7e9cf4aea1d8b457a.html",
+   "f": "2026-12-28T10:07:07Z",
+   "c": "precios"
+  },
+  {
+   "t": "CIE acelera en su estrategia inorgánica y compra Zanini por 230 millones",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-28T08:09:04Z",
+   "u": "https://cincodias.elpais.com/companias/2026-12-28/cie-acelera-en-su-estrategia-inorganica-y-compra-zanini-por-230-millones.html",
+   "f": "2026-12-28T09:44:34Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+   "f": "2026-12-28T09:32:33Z",
    "c": "tecnologia"
   },
   {
-   "t": "EEUU ataca Cuba: Trump lanza una ofensiva sobre una fábrica de misiles y drones y promete ser \"mucho más contundente\"",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/internacional/trump-anuncia-un-ataque-contra-cuba-para-destruir-su-programa-drones-misiles_7078166_0.html",
-   "f": "2026-12-28T07:22:55Z",
-   "c": "comercio"
+   "t": "Atención humana y menos de 3 minutos de espera: lo que cambia desde hoy al llamar a una empresa",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/28/6b322853fc6c831f688b458b.html",
+   "f": "2026-12-28T09:27:37Z",
+   "c": "empresas"
   },
   {
-   "t": "El acceso a la vivienda sigue presionado por el Euribor y la compra de extranjeros",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261228/11717740/acceso-vivienda-sigue-presionado-euribor-compra-extranjeros.html",
-   "f": "2026-12-28T05:00:00Z",
-   "c": "tipos"
+   "t": "BBVA amplía su oferta para nuevos clientes extranjeros con transferencias internacionales sin comisión",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-amplia-oferta-nuevos-clientes-extranjeros-transferencias-internacionales-comision-20261228102621.html",
+   "f": "2026-12-28T09:26:21Z",
+   "c": "bancos"
   },
   {
-   "t": "Las empresas extranjeras financian con sus impuestos un tercio del gasto militar de Rusia",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261228/11717713/empresas-extranjeras-financian-impuestos-tercio-gasto-militar-rusia.html",
-   "f": "2026-12-28T05:00:00Z",
-   "c": "impuestos"
+   "t": "El sector de las empresas de gestión de impagados facturó 1.850 millones en 2025, un 5,7% más, según Informa",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-sector-empresas-gestion-impagados-facturo-1850-millones-2025-57-mas-informa-20261228102431.html",
+   "f": "2026-12-28T09:24:31Z",
+   "c": "empresas"
   },
   {
-   "t": "El aeropuerto de El Prat cierra al límite de pasajeros y con la incógnita de su gestión",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261228/11717711/aeropuerto-prat-cierra-limite-pasajeros-incognita-gestion.html",
-   "f": "2026-12-28T05:00:00Z",
-   "c": "transporte"
+   "t": "Ballenoil alcanza las 450 gasolineras en España tras abrir 86 en 2026 y apunta a las 500 el próximo año",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-ballenoil-alcanza-450-gasolineras-espana-abrir-86-2026-apunta-500-proximo-ano-20261228100956.html",
+   "f": "2026-12-28T09:09:56Z",
+   "c": "general"
   },
   {
-   "t": "La guerra de Irán mueve el dominio petrolero hacia América",
+   "t": "Cautela en las Bolsas europeas por las tensiones tecnológicas y el bombardeo de EE UU a Cuba",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-guerra-de-iran-mueve-el-dominio-petrolero-hacia-america.html",
-   "f": "2026-12-28T04:45:01Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Examen a cinco años de reforma laboral: más empleo, menos temporalidad y todavía mucho paro",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html",
-   "f": "2026-12-28T04:45:00Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Impuestos a los privilegiados",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-28/impuestos-a-los-privilegiados.html",
-   "f": "2026-12-28T04:30:01Z",
-   "c": "impuestos"
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-28T09:09:17Z",
+   "c": "tecnologia"
   }
  ]
 }
