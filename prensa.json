@@ -1,6 +1,34 @@
 {
- "actualizado": "2026-12-28T14:40:26Z",
+ "actualizado": "2026-12-28T16:12:23Z",
  "items": [
+  {
+   "t": "Cautela en las Bolsas europeas por las tensiones tecnológicas y el bombardeo de EE UU a Cuba",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-28T16:01:59Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La morosidad de la banca profundiza en los mínimos de 2008 pese a la subida de tipos",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/morosidad-banca-profundiza-los-minimos-2008-pese-subida-tipos_7078413_0.html",
+   "f": "2026-12-28T15:33:37Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Amper acelera en su avance en defensa con dos nuevos contratos con Navantia",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-28/amper-acelera-en-su-avance-en-defensa-con-dos-nuevos-contratos-con-navantia.html",
+   "f": "2026-12-28T15:07:44Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Wall Street arranca en rojo la sesión tras el ataque de EEUU a Cuba",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-wall-street-arranca-rojo-sesion-ataque-eeuu-cuba-20261228154748.html",
+   "f": "2026-12-28T14:47:48Z",
+   "c": "comercio"
+  },
   {
    "t": "Jainaga y dos directivos de su grupo Mirai entran en el consejo de Azkoyen",
    "m": "Cinco Días",
@@ -9,7 +37,14 @@
    "c": "empresas"
   },
   {
-   "t": "España 'sostiene' a la automoción cubana como tercer gran proveedor de componentes para su envejecido parque móvil",
+   "t": "La jubilación en España cambia el 1 de enero: estos son los años que tendrás que cotizar para retirarte a los 65",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261228/11718228/jubilacion-espana-cambia-1-enero-son-anos-tendras-cotizar-retirarte-65.html",
+   "f": "2026-12-28T14:26:58Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "España 'sostiene' a la automoción cubana como segundo gran proveedor de recambios para su envejecido parque móvil",
    "m": "20minutos",
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-sostiene-automocion-cubana-gran-proveedor-componentes_7078353_0.html",
    "f": "2026-12-28T14:24:40Z",
@@ -21,41 +56,6 @@
    "u": "https://www.elmundo.es/economia/empresas/2026/12/28/6b326d6fe85ece703f8b4581.html",
    "f": "2026-12-28T14:09:16Z",
    "c": "empresas"
-  },
-  {
-   "t": "La agencia federal de aviación de EEUU restringe vuelos con Cuba tras ataques contra el puerto de La Habana",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/transportes-00343/noticia-agencia-federal-aviacion-eeuu-restringe-vuelos-cuba-ataques-contra-puerto-habana-20261228144318.html",
-   "f": "2026-12-28T13:43:18Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Air Europa suspende sus operaciones a la isla tras el ataque de Estados Unidos",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/air-europa-suspende-vuelos-cuba-ataque-estados-unidos_7078369_0.html",
-   "f": "2026-12-28T13:34:08Z",
-   "c": "comercio"
-  },
-  {
-   "t": "La CNMC fija por primera vez los criterios de acceso y conexión entre redes de distribuidoras eléctricas",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/energia-00341/noticia-cnmc-fija-primera-vez-criterios-acceso-conexion-redes-distribuidoras-electricas-20261228143336.html",
-   "f": "2026-12-28T13:33:36Z",
-   "c": "energia"
-  },
-  {
-   "t": "Iberia Express volverá a operar vuelos directos a Israel en enero, tras recuperar la ruta este invierno",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-iberia-express-volvera-operar-vuelos-directos-israel-enero-recuperar-ruta-invierno-20261228142944.html",
-   "f": "2026-12-28T13:29:44Z",
-   "c": "transporte"
-  },
-  {
-   "t": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html",
-   "f": "2026-12-28T13:21:46Z",
-   "c": "pensiones"
   }
  ]
 }
