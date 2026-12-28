@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-28T14:12:21Z",
+ "actualizado": "2026-12-28T14:40:26Z",
  "items": [
+  {
+   "t": "Jainaga y dos directivos de su grupo Mirai entran en el consejo de Azkoyen",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-28/jainaga-y-dos-directivos-de-su-grupo-mirai-entran-en-el-consejo-de-azkoyen.html",
+   "f": "2026-12-28T14:33:09Z",
+   "c": "empresas"
+  },
+  {
+   "t": "España 'sostiene' a la automoción cubana como tercer gran proveedor de componentes para su envejecido parque móvil",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-sostiene-automocion-cubana-gran-proveedor-componentes_7078353_0.html",
+   "f": "2026-12-28T14:24:40Z",
+   "c": "transporte"
+  },
   {
    "t": "El Supremo ordena a Telefónica y Yoigo remitir facturas en papel a los clientes si no hay consentimiento expreso",
    "m": "El Mundo",
@@ -14,6 +28,13 @@
    "u": "https://www.europapress.es/economia/transportes-00343/noticia-agencia-federal-aviacion-eeuu-restringe-vuelos-cuba-ataques-contra-puerto-habana-20261228144318.html",
    "f": "2026-12-28T13:43:18Z",
    "c": "transporte"
+  },
+  {
+   "t": "Air Europa suspende sus operaciones a la isla tras el ataque de Estados Unidos",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/air-europa-suspende-vuelos-cuba-ataque-estados-unidos_7078369_0.html",
+   "f": "2026-12-28T13:34:08Z",
+   "c": "comercio"
   },
   {
    "t": "La CNMC fija por primera vez los criterios de acceso y conexión entre redes de distribuidoras eléctricas",
@@ -35,27 +56,6 @@
    "u": "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html",
    "f": "2026-12-28T13:21:46Z",
    "c": "pensiones"
-  },
-  {
-   "t": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-28/el-ataque-de-estados-unidos-a-cuba-llega-con-las-empresas-espanolas-en-retirada-de-la-isla.html",
-   "f": "2026-12-28T13:17:01Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Precio de la leche desde hoy, lunes, 28 de diciembre de 2026: cuánto cuestan en Mercadona, Carrefour o Alcampo",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/28/6b325ccd21efa0cf6f8b4587.html",
-   "f": "2026-12-28T13:06:47Z",
-   "c": "precios"
-  },
-  {
-   "t": "La nueva Ley de Servicio de Atención a la Clientela exige desde hoy atención humana en menos de tres minutos",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nueva-ley-servicio-atencion-clientela-exige-desde-hoy-atencion-humana-menos-tres-minutos_7078354_0.html",
-   "f": "2026-12-28T12:58:11Z",
-   "c": "general"
   }
  ]
 }
