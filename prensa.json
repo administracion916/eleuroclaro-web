@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-28T12:12:13Z",
+ "actualizado": "2026-12-28T14:12:21Z",
  "items": [
+  {
+   "t": "El Supremo ordena a Telefónica y Yoigo remitir facturas en papel a los clientes si no hay consentimiento expreso",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/28/6b326d6fe85ece703f8b4581.html",
+   "f": "2026-12-28T14:09:16Z",
+   "c": "empresas"
+  },
+  {
+   "t": "La agencia federal de aviación de EEUU restringe vuelos con Cuba tras ataques contra el puerto de La Habana",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/transportes-00343/noticia-agencia-federal-aviacion-eeuu-restringe-vuelos-cuba-ataques-contra-puerto-habana-20261228144318.html",
+   "f": "2026-12-28T13:43:18Z",
+   "c": "transporte"
+  },
+  {
+   "t": "La CNMC fija por primera vez los criterios de acceso y conexión entre redes de distribuidoras eléctricas",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/energia-00341/noticia-cnmc-fija-primera-vez-criterios-acceso-conexion-redes-distribuidoras-electricas-20261228143336.html",
+   "f": "2026-12-28T13:33:36Z",
+   "c": "energia"
+  },
+  {
+   "t": "Iberia Express volverá a operar vuelos directos a Israel en enero, tras recuperar la ruta este invierno",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-iberia-express-volvera-operar-vuelos-directos-israel-enero-recuperar-ruta-invierno-20261228142944.html",
+   "f": "2026-12-28T13:29:44Z",
+   "c": "transporte"
+  },
+  {
+   "t": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html",
+   "f": "2026-12-28T13:21:46Z",
+   "c": "pensiones"
+  },
   {
    "t": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
    "m": "El País",
    "u": "https://elpais.com/economia/2026-12-28/el-ataque-de-estados-unidos-a-cuba-llega-con-las-empresas-espanolas-en-retirada-de-la-isla.html",
-   "f": "2026-12-28T11:59:26Z",
+   "f": "2026-12-28T13:17:01Z",
    "c": "comercio"
   },
   {
-   "t": "La Ley de Servicio de Atención a la Clientela exige desde hoy atención humana en menos de tres minutos",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-ley-servicio-atencion-clientela-exige-hoy-atencion-humana-menos-tres-minutos-20261228125249.html",
-   "f": "2026-12-28T11:52:49Z",
-   "c": "general"
-  },
-  {
-   "t": "Cautela en las Bolsas europeas por las tensiones tecnológicas y el bombardeo de EE UU a Cuba",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-28T11:36:57Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El Ibex 35 salva por la mínima los 19.500 puntos en la media sesión tras el ataque de EEUU a Cuba",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-salva-minima-19500-puntos-media-sesion-ataque-eeuu-cuba-20261228123539.html",
-   "f": "2026-12-28T11:35:39Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Hacienda y el dinero que recibes por Bizum en Navidad: cuándo es un regalo y cuándo puede tener consecuencias fiscales",
+   "t": "Precio de la leche desde hoy, lunes, 28 de diciembre de 2026: cuánto cuestan en Mercadona, Carrefour o Alcampo",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/28/6b323bacfc6c83e7178b45b5.html",
-   "f": "2026-12-28T11:31:09Z",
-   "c": "impuestos"
+   "u": "https://www.elmundo.es/economia/2026/12/28/6b325ccd21efa0cf6f8b4587.html",
+   "f": "2026-12-28T13:06:47Z",
+   "c": "precios"
   },
   {
-   "t": "España limita el impacto económico del conflicto en Cuba: las hoteleras salieron en julio",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261228/11718133/espana-limita-impacto-economico-conflicto-cuba-hoteleras-salieron-julio.html",
-   "f": "2026-12-28T11:22:17Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El yen cae a mínimos de julio tras el ataque de EE UU a Cuba y crecen los rumores de intervención del Banco de Japón",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/el-yen-cae-a-minimos-de-julio-tras-el-ataque-de-ee-uu-a-cuba-y-crecen-los-rumores-de-intervencion-del-banco-de-japon.html",
-   "f": "2026-12-28T11:11:27Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Las exportaciones de España a Cuba se desplomaron un 39% hasta octubre",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/28/exportaciones-espana-cuba-desplomaron-39-octubre.html",
-   "f": "2026-12-28T11:05:32Z",
-   "c": "comercio"
+   "t": "La nueva Ley de Servicio de Atención a la Clientela exige desde hoy atención humana en menos de tres minutos",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nueva-ley-servicio-atencion-clientela-exige-desde-hoy-atencion-humana-menos-tres-minutos_7078354_0.html",
+   "f": "2026-12-28T12:58:11Z",
+   "c": "general"
   }
  ]
 }
