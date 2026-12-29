@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-29T13:48:18Z",
+ "actualizado": "2026-12-29T16:12:26Z",
  "items": [
   {
-   "t": "Los cargos eléctricos bajarán un 5,6% en 2027 y los peajes se reducirán un 4,2%",
+   "t": "Las matriculaciones se paralizan por el ciberataque a la DGT en pleno cierre de año y dejan en el aire las ayudas",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/matriculaciones-paralizan-ciberataque-dgt-aire-ayudas_7078793_0.html",
+   "f": "2026-12-29T15:58:18Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Amper gana un contrato de comunicaciones críticas en Omán y se dispara en Bolsa un 23% en una semana",
    "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-29/los-cargos-electricos-bajaran-un-56-en-2027-y-los-peajes-se-reduciran-un-42.html",
-   "f": "2026-12-29T13:30:47Z",
-   "c": "energia"
+   "u": "https://cincodias.elpais.com/companias/2026-12-29/amper-gana-un-contrato-de-comunicaciones-criticas-en-oman-y-se-dispara-en-bolsa-un-23-en-una-semana.html",
+   "f": "2026-12-29T15:49:55Z",
+   "c": "empresas"
   },
   {
-   "t": "La SEPI registra un deterioro de 155 millones en Telefónica y Talgo mientras el PP se plantea su venta",
+   "t": "País Vasco blinda las zonas tensionadas de alquiler pero asume que puede perder los topes de precios si PP y Vox los derogan",
    "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-29/la-sepi-registra-un-deterioro-de-155-millones-en-telefonica-y-talgo-mientras-el-pp-se-plantea-su-venta.html",
-   "f": "2026-12-29T13:20:54Z",
-   "c": "general"
-  },
-  {
-   "t": "Las empleadas del hogar en régimen externo deberán cobrar al menos 10,06 euros por hora a partir del 1 de enero",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261229/11718740/empleadas-hogar-regimen-externo-deberan-cobrar-10-06-euros-hora-partir-1-enero.html",
-   "f": "2026-12-29T13:19:13Z",
-   "c": "general"
-  },
-  {
-   "t": "El precio de la vivienda desacelera pese a subir un 13% en el último trimestre",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261229/11718819/precio-pisos-cuarto-trimestre-2026.html",
-   "f": "2026-12-29T13:17:14Z",
+   "u": "https://elpais.com/economia/vivienda/2026-12-29/pais-vasco-blinda-las-zonas-tensionadas-de-alquiler-pero-asume-que-puede-perder-los-topes-de-precios-si-pp-y-vox-los-derogan.html",
+   "f": "2026-12-29T15:07:58Z",
    "c": "vivienda"
   },
   {
-   "t": "Calma en las Bolsas europeas, que esquivan las tensiones geopolíticas y comerciales",
+   "t": "El Ibex retiene los 19.500 puntos, con los inversores más pendientes de China que de Cuba",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-29T13:04:29Z",
+   "f": "2026-12-29T15:07:27Z",
    "c": "comercio"
   },
   {
-   "t": "Quito conquista por cuarta vez el título de Mejor Destino Urbano de Sudamérica en los World Travel Awards",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-quito-conquista-cuarta-vez-titulo-mejor-destino-urbano-sudamerica-world-travel-awards-20261229133554.html",
-   "f": "2026-12-29T12:35:54Z",
-   "c": "general"
-  },
-  {
-   "t": "La pensión media de los nuevos jubilados se dispara un 13% en la última década hasta los 1.620 euros",
+   "t": "Santiago Niño Becerra, economista, sobre la entrada de España en el euro: \"No tenía la productividad suficiente para sostenerse y la inflación y el…",
    "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html",
-   "f": "2026-12-29T11:33:35Z",
-   "c": "pensiones"
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/santiago-nino-becerra-economista-sobre-entrada-espana-euro-no-tenia-productividad-suficiente-para-sostenerse-inflacion-desempleo-fueron-las-consecuencias_7078464_0.html",
+   "f": "2026-12-29T14:54:18Z",
+   "c": "precios"
   },
   {
-   "t": "El consumo de cemento cae un 11,1% en noviembre, hasta los 1,38 millones de toneladas",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-consumo-cemento-cae-111-noviembre-138-millones-toneladas-20261229123125.html",
-   "f": "2026-12-29T11:31:25Z",
-   "c": "general"
+   "t": "La discusión técnica lleva al límite del plazo la candidatura para la gigafactoría europea de IA",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-29/la-discusion-tecnica-lleva-al-limite-del-plazo-la-candidatura-para-la-gigafactoria-europea-de-ia.html",
+   "f": "2026-12-29T14:05:04Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Telefónica, Stellantis, PowerCo y Orange lideraron las ayudas públicas en 2024",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-29/telefonica-stellantis-powerco-y-orange-lideraron-las-ayudas-publicas-en-2024.html",
+   "f": "2026-12-29T13:55:12Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Gonzalo Bernardos, economista, compara las pensiones de España y Alemania: \"Aquí se cobra el 83% del último sueldo y allí, el 49%\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gonzalo-bernardos-economista-compara-las-pensiones-espana-alemania-aqui-se-cobra-83-ultimo-sueldo-alli-49_7078751_0.html",
+   "f": "2026-12-29T13:35:03Z",
+   "c": "pensiones"
   }
  ]
 }
