@@ -1,11 +1,32 @@
 {
- "actualizado": "2026-12-29T20:12:22Z",
+ "actualizado": "2026-12-29T21:25:02Z",
  "items": [
   {
+   "t": "Hacienda eleva a 1.033 euros la deducción del IRPF para los trabajadores con salarios bajos a partir del 1 de enero",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261229/11718666/hacienda-eleva-1-033-euros-deduccion-irpf-trabajadores-salarios-bajos-partir-1-enero.html",
+   "f": "2026-12-29T20:25:00Z",
+   "c": "empleo"
+  },
+  {
    "t": "Crédito y Caución sufre un incidente de ciberseguridad que afecta a sus sistemas en España y Portugal",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/credito-caucion-sufre-un-incidente-ciberseguridad-que-afecta-sus-sistemas-espana-portugal_7078896_0.html",
+   "f": "2026-12-29T20:13:45Z",
+   "c": "bancos"
+  },
+  {
+   "t": "¿Por qué muchas personas prefieren recibir 50 euros ahora que 60 dentro de un mes? Lo contamos en un minuto",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-personas-prefieren-cincuenta-euros-ahora-sesenta-despues_7078861_0.html",
+   "f": "2026-12-29T20:05:30Z",
+   "c": "general"
+  },
+  {
+   "t": "Lula nombra a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil",
    "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-credito-caucion-sufre-incidente-ciberseguridad-afecta-sistemas-espana-portugal-20261229205852.html",
-   "f": "2026-12-29T19:58:52Z",
+   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-lula-nombra-rossano-maranho-nuevo-consejero-delegado-banco-do-brasil-20261229205130.html",
+   "f": "2026-12-29T19:51:30Z",
    "c": "bancos"
   },
   {
@@ -35,27 +56,6 @@
    "u": "https://cincodias.elpais.com/companias/2026-12-29/correos-subira-un-73-el-precio-de-las-cartas-y-un-56-el-de-los-paquetes-en-2027.html",
    "f": "2026-12-29T17:26:48Z",
    "c": "precios"
-  },
-  {
-   "t": "La Agencia Tributaria avisa de otra brecha de seguridad que ha expuesto datos personales de contribuyentes",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/29/6b33ea23fdddff79598b458c.html",
-   "f": "2026-12-29T17:23:42Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "La Agencia Tributaria detecta un nuevo ciberataque que sustrajo más datos personales",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261229/11719019/agencia-tributaria-detecta-nuevo-ciberataque-sustrajo-mas-datos-personales.html",
-   "f": "2026-12-29T17:21:34Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-   "f": "2026-12-29T17:17:55Z",
-   "c": "impuestos"
   }
  ]
 }
