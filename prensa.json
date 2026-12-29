@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-29T18:13:07Z",
+ "actualizado": "2026-12-29T20:12:22Z",
  "items": [
+  {
+   "t": "Crédito y Caución sufre un incidente de ciberseguridad que afecta a sus sistemas en España y Portugal",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-credito-caucion-sufre-incidente-ciberseguridad-afecta-sistemas-espana-portugal-20261229205852.html",
+   "f": "2026-12-29T19:58:52Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Un nuevo ciberataque a la Agencia Tributaria expone los datos de miles de contribuyentes",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/29/nuevo-ciberataque-agencia-tributaria-expone-datos-miles-contribuyentes.html",
+   "f": "2026-12-29T19:20:16Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Los CEOs de Anthropic, Google, Meta, OpenAI y SpaceX comparecerán en el Congreso de EEUU en febrero",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-ceos-anthropic-google-meta-openai-spacex-compareceran-congreso-eeuu-febrero-20261229192656.html",
+   "f": "2026-12-29T18:26:56Z",
+   "c": "tecnologia"
+  },
   {
    "t": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
    "m": "El País",
@@ -35,27 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
    "f": "2026-12-29T17:17:55Z",
    "c": "impuestos"
-  },
-  {
-   "t": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-nuevos-accesos-no-autorizados-datos-personales-sede-electronica-20261229181521.html",
-   "f": "2026-12-29T17:15:21Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-29T17:09:53Z",
-   "c": "general"
-  },
-  {
-   "t": "Amper gana un contrato de comunicaciones críticas en Omán y se dispara en Bolsa un 23% en una semana",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-29/amper-gana-un-contrato-de-comunicaciones-criticas-en-oman-y-se-dispara-en-bolsa-un-23-en-una-semana.html",
-   "f": "2026-12-29T17:08:04Z",
-   "c": "empresas"
   }
  ]
 }
