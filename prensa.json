@@ -1,19 +1,26 @@
 {
- "actualizado": "2026-12-29T06:12:41Z",
+ "actualizado": "2026-12-29T08:12:13Z",
  "items": [
+  {
+   "t": "Alzas moderadas en las Bolsas europeas, que aparcan las tensiones geopolíticas y comerciales",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-29T08:09:18Z",
+   "c": "comercio"
+  },
+  {
+   "t": "La llegada de más de 100 millones de turistas, el dato económico del año según Funcas",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/llegada-mas-100-millones-turistas-dato-economico-ano-segun-funcas_7078558_0.html",
+   "f": "2026-12-29T07:57:58Z",
+   "c": "transporte"
+  },
   {
    "t": "¿Se hunde el MBA o se hunden las expectativas?",
    "m": "La Vanguardia",
    "u": "https://www.lavanguardia.com/economia/20261229/11718384/mba-crisis-pablo-foncillas-pf-video-seo-lv.html",
    "f": "2026-12-29T05:00:00Z",
    "c": "general"
-  },
-  {
-   "t": "Por qué el ataque de Trump a Cuba apenas inquieta a los mercados financieros",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/por-que-el-ataque-de-trump-a-cuba-apenas-inquieta-a-los-mercados-financieros.html",
-   "f": "2026-12-29T04:30:01Z",
-   "c": "comercio"
   },
   {
    "t": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
@@ -30,6 +37,13 @@
    "c": "bancos"
   },
   {
+   "t": "Por qué el ataque de Trump a Cuba apenas inquieta a los mercados financieros",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/por-que-el-ataque-de-trump-a-cuba-apenas-inquieta-a-los-mercados-financieros.html",
+   "f": "2026-12-29T04:30:01Z",
+   "c": "comercio"
+  },
+  {
    "t": "Agricultura achaca el desplome del precio en origen del aceite de oliva a “maniobras” de la industria",
    "m": "El País",
    "u": "https://elpais.com/economia/2026-12-29/agricultura-achaca-el-desplome-del-precio-en-origen-del-aceite-de-oliva-a-maniobras-de-la-industria.html",
@@ -42,20 +56,6 @@
    "u": "https://elpais.com/economia/negocios/2026-12-29/la-marca-blanca-se-come-el-turron-de-los-fabricantes.html",
    "f": "2026-12-29T04:30:00Z",
    "c": "general"
-  },
-  {
-   "t": "El sector energético, en la encrucijada política",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-29/el-sector-energetico-en-la-encrucijada-politica.html",
-   "f": "2026-12-29T04:15:00Z",
-   "c": "energia"
-  },
-  {
-   "t": "Cuba, una economía al límite por la falta de combustible, los apagones o la inflación",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuba-una-economia-limite-por-falta-combustible-los-apagones-inflacion_7078184_0.html",
-   "f": "2026-12-29T04:00:00Z",
-   "c": "energia"
   }
  ]
 }
