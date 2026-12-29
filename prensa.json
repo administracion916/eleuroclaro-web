@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-28T22:12:15Z",
+ "actualizado": "2026-12-29T00:15:35Z",
  "items": [
+  {
+   "t": "Escribano y Santa Bárbara se posicionan para desarrollar los nuevos retos tecnológicos de Defensa frente a Indra y Airbus",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/29/6b32a0a6e9cf4ab0508b4588.html",
+   "f": "2026-12-28T23:01:41Z",
+   "c": "tecnologia"
+  },
   {
    "t": "España-Cuba: un comercio bilateral reducido y menguante",
    "m": "Expansión",
@@ -30,6 +37,13 @@
    "c": "empresas"
   },
   {
+   "t": "DBRS advierte de subidas en las primas de los seguros marítimos y de aviación por el ataque de EE.UU. a Cuba",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-dbrs-advierte-subidas-primas-seguros-maritimos-aviacion-ataque-eeuu-cuba-20261228210713.html",
+   "f": "2026-12-28T20:07:13Z",
+   "c": "comercio"
+  },
+  {
    "t": "El SEPE cambiará en 2027 el límite de ingresos para cobrar el subsidio para mayores de 52 años",
    "m": "20minutos",
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sepe-cambiara-2027-limite-ingresos-para-cobrar-subsidio-para-mayores-52-anos_7078454_0.html",
@@ -42,20 +56,6 @@
    "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuba-admite-produccion-alimentos-2027-sera-insuficiente-colmar-demanda-interna-20261228181348.html",
    "f": "2026-12-28T17:13:48Z",
    "c": "precios"
-  },
-  {
-   "t": "El Ibex 35 cierra plano y salva los 19.500 puntos tras el ataque de EEUU a Cuba",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-plano-salva-19500-puntos-ataque-eeuu-cuba-20261228180839.html",
-   "f": "2026-12-28T17:08:39Z",
-   "c": "comercio"
-  },
-  {
-   "t": "El precio del petróleo cae a mínimos de dos semanas ante el optimismo de Trump sobre Irán",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/energia-00341/noticia-precio-petroleo-cae-minimos-dos-semanas-optimismo-trump-iran-20261228173918.html",
-   "f": "2026-12-28T16:39:18Z",
-   "c": "energia"
   }
  ]
 }
