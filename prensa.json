@@ -1,6 +1,48 @@
 {
- "actualizado": "2026-12-29T12:12:13Z",
+ "actualizado": "2026-12-29T13:48:18Z",
  "items": [
+  {
+   "t": "Los cargos eléctricos bajarán un 5,6% en 2027 y los peajes se reducirán un 4,2%",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-29/los-cargos-electricos-bajaran-un-56-en-2027-y-los-peajes-se-reduciran-un-42.html",
+   "f": "2026-12-29T13:30:47Z",
+   "c": "energia"
+  },
+  {
+   "t": "La SEPI registra un deterioro de 155 millones en Telefónica y Talgo mientras el PP se plantea su venta",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-29/la-sepi-registra-un-deterioro-de-155-millones-en-telefonica-y-talgo-mientras-el-pp-se-plantea-su-venta.html",
+   "f": "2026-12-29T13:20:54Z",
+   "c": "general"
+  },
+  {
+   "t": "Las empleadas del hogar en régimen externo deberán cobrar al menos 10,06 euros por hora a partir del 1 de enero",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261229/11718740/empleadas-hogar-regimen-externo-deberan-cobrar-10-06-euros-hora-partir-1-enero.html",
+   "f": "2026-12-29T13:19:13Z",
+   "c": "general"
+  },
+  {
+   "t": "El precio de la vivienda desacelera pese a subir un 13% en el último trimestre",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261229/11718819/precio-pisos-cuarto-trimestre-2026.html",
+   "f": "2026-12-29T13:17:14Z",
+   "c": "vivienda"
+  },
+  {
+   "t": "Calma en las Bolsas europeas, que esquivan las tensiones geopolíticas y comerciales",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-29T13:04:29Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Quito conquista por cuarta vez el título de Mejor Destino Urbano de Sudamérica en los World Travel Awards",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/noticia-quito-conquista-cuarta-vez-titulo-mejor-destino-urbano-sudamerica-world-travel-awards-20261229133554.html",
+   "f": "2026-12-29T12:35:54Z",
+   "c": "general"
+  },
   {
    "t": "La pensión media de los nuevos jubilados se dispara un 13% en la última década hasta los 1.620 euros",
    "m": "20minutos",
@@ -14,48 +56,6 @@
    "u": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-consumo-cemento-cae-111-noviembre-138-millones-toneladas-20261229123125.html",
    "f": "2026-12-29T11:31:25Z",
    "c": "general"
-  },
-  {
-   "t": "El Ibex 35 se mantiene plano en la media sesión en los 19.500 puntos, con el crudo en más de 90 dólares",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-mantiene-plano-media-sesion-19500-puntos-crudo-mas-90-dolares-20261229122734.html",
-   "f": "2026-12-29T11:27:34Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Telefónica, Orange, Power Holdco, Stellantis y Mercedes-Benz lideraron las mayores ayudas públicas en España",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-telefonica-orange-power-holdco-stellantis-mercedes-benz-lideraron-mayores-ayudas-publicas-espana-20261229122537.html",
-   "f": "2026-12-29T11:25:37Z",
-   "c": "general"
-  },
-  {
-   "t": "El coste de las tarjetas 'revolving' toca máximos desde 2020: devolver 1.000 euros ya cuesta 583 en intereses",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/interes-tarjetas-revolving-maximos-pandemia_7078629_0.html",
-   "f": "2026-12-29T11:14:19Z",
-   "c": "general"
-  },
-  {
-   "t": "Correos aumenta un 7,3% el precio de los sellos nacionales y un 5,6% el de paquetes para 2027",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/correos-aumenta-un-7-3-precio-los-sellos-nacionales-un-5-6-paquetes-para-2027_7078643_0.html",
-   "f": "2026-12-29T11:08:19Z",
-   "c": "precios"
-  },
-  {
-   "t": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html",
-   "f": "2026-12-29T10:55:57Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "El jubilado medio cobra 1.580 euros al mes, un 4,5% más que hace un año",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261229/11718686/cuanto-jubilado-medio-cobra-espana.html",
-   "f": "2026-12-29T10:06:05Z",
-   "c": "pensiones"
   }
  ]
 }
