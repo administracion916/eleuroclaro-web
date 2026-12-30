@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-29T21:25:02Z",
+ "actualizado": "2026-12-30T02:52:18Z",
  "items": [
+  {
+   "t": "El ataque de EEUU a Cuba agrava la incertidumbre del negocio español en retirada: del cese de Meliá a la suspensión de Iberia y el desplome del 39% de las…",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/30/6b32456fe4d4d8c71a8b4577.html",
+   "f": "2026-12-30T01:20:39Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "El ciberataque a la DGT deja 60.000 coches nuevos sin fecha de entrega por el bloqueo a las matriculaciones",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html",
+   "f": "2026-12-30T01:20:17Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
+   "f": "2026-12-29T23:18:51Z",
+   "c": "general"
+  },
+  {
+   "t": "La factura de las pensiones: el gasto aumenta un 58% en los últimos ocho años",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/29/factura-pensiones-gasto-aumenta-58-ultimos-ocho-anos.html",
+   "f": "2026-12-29T22:01:20Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "¿Por qué muchas personas prefieren recibir 50 euros ahora que 60 dentro de un mes? Lo contamos en un minuto",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-personas-prefieren-cincuenta-euros-ahora-sesenta-despues_7078861_0.html",
+   "f": "2026-12-29T21:30:00Z",
+   "c": "general"
+  },
   {
    "t": "Hacienda eleva a 1.033 euros la deducción del IRPF para los trabajadores con salarios bajos a partir del 1 de enero",
    "m": "La Vanguardia",
@@ -16,46 +51,11 @@
    "c": "bancos"
   },
   {
-   "t": "¿Por qué muchas personas prefieren recibir 50 euros ahora que 60 dentro de un mes? Lo contamos en un minuto",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-personas-prefieren-cincuenta-euros-ahora-sesenta-despues_7078861_0.html",
-   "f": "2026-12-29T20:05:30Z",
-   "c": "general"
-  },
-  {
    "t": "Lula nombra a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil",
    "m": "Europa Press",
    "u": "https://www.europapress.es/economia/finanzas-00340/noticia-lula-nombra-rossano-maranho-nuevo-consejero-delegado-banco-do-brasil-20261229205130.html",
    "f": "2026-12-29T19:51:30Z",
    "c": "bancos"
-  },
-  {
-   "t": "Un nuevo ciberataque a la Agencia Tributaria expone los datos de miles de contribuyentes",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/29/nuevo-ciberataque-agencia-tributaria-expone-datos-miles-contribuyentes.html",
-   "f": "2026-12-29T19:20:16Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Los CEOs de Anthropic, Google, Meta, OpenAI y SpaceX comparecerán en el Congreso de EEUU en febrero",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-ceos-anthropic-google-meta-openai-spacex-compareceran-congreso-eeuu-febrero-20261229192656.html",
-   "f": "2026-12-29T18:26:56Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-29/elon-musk-quiere-encender-internet-en-la-luna-spacex-lanza-lunarlink.html",
-   "f": "2026-12-29T17:39:23Z",
-   "c": "general"
-  },
-  {
-   "t": "Correos subirá un 7,3% el precio de las cartas y un 5,6% el de los paquetes en 2027",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-29/correos-subira-un-73-el-precio-de-las-cartas-y-un-56-el-de-los-paquetes-en-2027.html",
-   "f": "2026-12-29T17:26:48Z",
-   "c": "precios"
   }
  ]
 }
