@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-30T18:12:10Z",
+ "actualizado": "2026-12-30T20:21:20Z",
  "items": [
+  {
+   "t": "LVMH alcanza un acuerdo con un heredero de Hermès que reclamaba una indemnización de 14.000 millones de euros por una supuesta sustracción de acciones",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/empresas/lvmh-alcanza-un-acuerdo-con-un-heredero-hermes-que-reclamaba-una-indemnizacion-14-000-millones-euros-por-una-supuesta-sustraccion-acciones_7079298_0.html",
+   "f": "2026-12-30T19:54:49Z",
+   "c": "general"
+  },
+  {
+   "t": "Los miembros de la Fed no dudan de la necesidad de nuevas subidas de tipos ante una inflación persistente",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-miembros-fed-no-dudan-necesidad-nuevas-subidas-tipos-inflacion-persistente-20261230203412.html",
+   "f": "2026-12-30T19:34:12Z",
+   "c": "tipos"
+  },
   {
    "t": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
    "m": "El País",
@@ -42,20 +56,6 @@
    "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b351c2ce9cf4ab5578b4582.html",
    "f": "2026-12-30T15:10:20Z",
    "c": "empresas"
-  },
-  {
-   "t": "Air Europa cancela sus vuelos a Cuba hasta el 4 de enero",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-30/air-europa-cancela-sus-vuelos-a-cuba-hasta-el-4-de-diciembre.html",
-   "f": "2026-12-30T14:58:41Z",
-   "c": "transporte"
-  },
-  {
-   "t": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
-   "f": "2026-12-30T14:43:49Z",
-   "c": "tipos"
   }
  ]
 }
