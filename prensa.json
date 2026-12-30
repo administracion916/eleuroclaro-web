@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-30T13:00:02Z",
+ "actualizado": "2026-12-30T16:12:08Z",
  "items": [
+  {
+   "t": "Alexandr Wang, jefe de IA de Meta a los 29 años, llama \"retrasados\" a los humanos",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html",
+   "f": "2026-12-30T15:39:07Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El CEO de Kering (Gucci) se disculpa después de que un audio comparando a sus clientes con \"vacas a las que ordeñar\" hunda a la empresa en bolsa a niveles…",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b351c2ce9cf4ab5578b4582.html",
+   "f": "2026-12-30T15:10:20Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Air Europa cancela sus vuelos a Cuba hasta el 4 de enero",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-30/air-europa-cancela-sus-vuelos-a-cuba-hasta-el-4-de-diciembre.html",
+   "f": "2026-12-30T14:58:41Z",
+   "c": "transporte"
+  },
+  {
+   "t": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
+   "f": "2026-12-30T14:43:49Z",
+   "c": "tipos"
+  },
   {
    "t": "Bolsas estables y petróleo a la baja en la recta final del año",
    "m": "Cinco Días",
    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-30T12:52:55Z",
+   "f": "2026-12-30T14:42:18Z",
    "c": "energia"
   },
   {
-   "t": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
+   "t": "Euríbor hoy, miércoles 30 de diciembre: cierra el año en máximos de 2024",
    "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-   "f": "2026-12-30T12:51:09Z",
-   "c": "general"
+   "u": "https://www.elmundo.es/economia/2026/12/30/6b34eb41fc6c83c8798b4594.html",
+   "f": "2026-12-30T14:30:59Z",
+   "c": "tipos"
   },
   {
-   "t": "La banca privada de Bankinter adquiere el Eurobuilding, el hotel que acoge a DiverXo",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-30/la-banca-privada-de-bankinter-adquiere-el-eurobuilding-el-hotel-que-acoge-a-diverxo.html",
-   "f": "2026-12-30T12:42:19Z",
-   "c": "transporte"
+   "t": "Hacienda lanza una estadística sobre empleo público a quince días del cambio de gobierno",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-lanza-una-estadistica-sobre-empleo-publico-quince-dias-cambio-gobierno-con-un-alza-1-89-las-contrataciones_7079146_0.html",
+   "f": "2026-12-30T13:51:07Z",
+   "c": "empleo"
   },
   {
-   "t": "Air Europa alarga la cancelación de vuelos a Cuba hasta el 4 de enero",
+   "t": "El sector público alcanza los 3,7 millones de empleados en septiembre y la temporalidad cae al 30,6%",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261230/11719476/air-europa-vuelos-cuba-madrid-habana-cancelados-cancela-enero.html",
-   "f": "2026-12-30T11:37:38Z",
-   "c": "transporte"
-  },
-  {
-   "t": "La demanda de gas natural aumenta un 0,7% en 2026, impulsada por la generación para electricidad",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/energia-00341/noticia-demanda-gas-natural-aumenta-07-2026-impulsada-generacion-electricidad-20261230122227.html",
-   "f": "2026-12-30T11:22:27Z",
-   "c": "energia"
-  },
-  {
-   "t": "Madrid lidera saldo positivo en cambios de domicilio de firmas hasta septiembre y Cataluña se sitúa a la cola",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-madrid-lidera-saldo-positivo-cambios-domicilio-firmas-septiembre-cataluna-situa-cola-20261230122113.html",
-   "f": "2026-12-30T11:21:13Z",
-   "c": "general"
-  },
-  {
-   "t": "El Ibex aguanta el pulso en los 19.500 puntos con el crudo por debajo de los 88 dólares",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-aguanta-pulso-19500-puntos-crudo-debajo-88-dolares-20261230121903.html",
-   "f": "2026-12-30T11:19:03Z",
-   "c": "empresas"
-  },
-  {
-   "t": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
-   "f": "2026-12-30T10:47:20Z",
+   "u": "https://www.lavanguardia.com/economia/20261230/11719577/sector-publico-alcanza-3-7-millones-empleados-septiembre-temporalidad-cae-30-6.html",
+   "f": "2026-12-30T13:44:10Z",
    "c": "general"
   }
  ]
