@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-30T02:52:18Z",
+ "actualizado": "2026-12-30T06:12:16Z",
  "items": [
   {
-   "t": "El ataque de EEUU a Cuba agrava la incertidumbre del negocio español en retirada: del cese de Meliá a la suspensión de Iberia y el desplome del 39% de las…",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/30/6b32456fe4d4d8c71a8b4577.html",
-   "f": "2026-12-30T01:20:39Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "El ciberataque a la DGT deja 60.000 coches nuevos sin fecha de entrega por el bloqueo a las matriculaciones",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html",
-   "f": "2026-12-30T01:20:17Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-   "f": "2026-12-29T23:18:51Z",
-   "c": "general"
-  },
-  {
-   "t": "La factura de las pensiones: el gasto aumenta un 58% en los últimos ocho años",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/29/factura-pensiones-gasto-aumenta-58-ultimos-ocho-anos.html",
-   "f": "2026-12-29T22:01:20Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "¿Por qué muchas personas prefieren recibir 50 euros ahora que 60 dentro de un mes? Lo contamos en un minuto",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-personas-prefieren-cincuenta-euros-ahora-sesenta-despues_7078861_0.html",
-   "f": "2026-12-29T21:30:00Z",
-   "c": "general"
-  },
-  {
-   "t": "Hacienda eleva a 1.033 euros la deducción del IRPF para los trabajadores con salarios bajos a partir del 1 de enero",
+   "t": "La SEPI apunta a un beneficio superior a 130 millones por el boom de la defensa",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261229/11718666/hacienda-eleva-1-033-euros-deduccion-irpf-trabajadores-salarios-bajos-partir-1-enero.html",
-   "f": "2026-12-29T20:25:00Z",
+   "u": "https://www.lavanguardia.com/economia/20261230/11719053/sepi-apunta-beneficio-superior-130-millones-boom-defensa.html",
+   "f": "2026-12-30T05:00:00Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
+   "m": "El País",
+   "u": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
+   "f": "2026-12-30T04:30:01Z",
+   "c": "precios"
+  },
+  {
+   "t": "El oro defrauda como refugio en un año convulso y se desploma más del 30% desde sus máximos",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/el-oro-defrauda-como-refugio-en-un-ano-convulso-y-se-desploma-mas-del-30-desde-sus-maximos.html",
+   "f": "2026-12-30T04:30:01Z",
+   "c": "general"
+  },
+  {
+   "t": "2026, el año en el que las mega OPV cambiaron las reglas del juego",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/2026-el-ano-en-el-que-las-mega-opv-cambiaron-las-reglas-del-juego.html",
+   "f": "2026-12-30T04:30:01Z",
+   "c": "general"
+  },
+  {
+   "t": "Ciberataques, burbuja de la IA o crisis climáticas: por dónde pueden venir los sobresaltos para el inversor en 2027",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/ciberataques-burbuja-de-la-ia-o-crisis-climaticas-por-donde-pueden-venir-los-sobresaltos-para-el-inversor-en-2027.html",
+   "f": "2026-12-30T04:30:01Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "L’Oréal busca la belleza (y el dinero) con pinchazos",
+   "m": "El País",
+   "u": "https://elpais.com/economia/negocios/2026-12-30/loreal-busca-la-belleza-y-el-dinero-con-pinchazos.html",
+   "f": "2026-12-30T04:30:00Z",
+   "c": "general"
+  },
+  {
+   "t": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
+   "f": "2026-12-30T04:15:00Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "La Seguridad Social cambia la nómina de los trabajadores en enero: cuánto pagarás de más según tu sueldo",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261230/11718739/seguridad-social-cambia-nomina-trabajadores-enero-pagaras-mas-sueldo-pca.html",
+   "f": "2026-12-30T04:15:00Z",
    "c": "empleo"
-  },
-  {
-   "t": "Crédito y Caución sufre un incidente de ciberseguridad que afecta a sus sistemas en España y Portugal",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/credito-caucion-sufre-un-incidente-ciberseguridad-que-afecta-sus-sistemas-espana-portugal_7078896_0.html",
-   "f": "2026-12-29T20:13:45Z",
-   "c": "bancos"
-  },
-  {
-   "t": "Lula nombra a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/finanzas-00340/noticia-lula-nombra-rossano-maranho-nuevo-consejero-delegado-banco-do-brasil-20261229205130.html",
-   "f": "2026-12-29T19:51:30Z",
-   "c": "bancos"
   }
  ]
 }
