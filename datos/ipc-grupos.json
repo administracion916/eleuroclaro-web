@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "periodo": "noviembre de 2026",
  "anyo": 2026,
  "mes": 11,
@@ -72,11 +72,6 @@
   }
  ],
  "general_historia": [
-  {
-   "anyo": 2022,
-   "mes": 12,
-   "tasa": 5.7
-  },
   {
    "anyo": 2023,
    "mes": 1,
@@ -311,6 +306,11 @@
    "anyo": 2026,
    "mes": 11,
    "tasa": 4.0
+  },
+  {
+   "anyo": 2026,
+   "mes": 12,
+   "tasa": 3.5
   }
  ],
  "fuente": "INE, Índice de Precios de Consumo, variación anual por grupos (tabla 79181)",
