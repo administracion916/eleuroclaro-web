@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-30T12:12:04Z",
+ "actualizado": "2026-12-30T13:00:02Z",
  "items": [
+  {
+   "t": "Bolsas estables y petróleo a la baja en la recta final del año",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+   "f": "2026-12-30T12:52:55Z",
+   "c": "energia"
+  },
+  {
+   "t": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
+   "f": "2026-12-30T12:51:09Z",
+   "c": "general"
+  },
+  {
+   "t": "La banca privada de Bankinter adquiere el Eurobuilding, el hotel que acoge a DiverXo",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-30/la-banca-privada-de-bankinter-adquiere-el-eurobuilding-el-hotel-que-acoge-a-diverxo.html",
+   "f": "2026-12-30T12:42:19Z",
+   "c": "transporte"
+  },
   {
    "t": "Air Europa alarga la cancelación de vuelos a Cuba hasta el 4 de enero",
    "m": "La Vanguardia",
@@ -34,27 +55,6 @@
    "m": "El País",
    "u": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
    "f": "2026-12-30T10:47:20Z",
-   "c": "general"
-  },
-  {
-   "t": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
-   "f": "2026-12-30T10:24:40Z",
-   "c": "empresas"
-  },
-  {
-   "t": "La tasa de ahorro de los hogares españoles encadena siete trimestres de caídas y marca mínimos desde 2022",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/tasa-ahorro-hogares-nivel-bajo-cuatro-anos_7079006_0.html",
-   "f": "2026-12-30T10:14:14Z",
-   "c": "general"
-  },
-  {
-   "t": "El superávit por cuenta corriente se desploma en octubre casi un 85%, hasta 1.200 millones",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/30/superavit-cuenta-corriente-desploma-octubre-85-1-200-millones.html",
-   "f": "2026-12-30T10:06:56Z",
    "c": "general"
   }
  ]
