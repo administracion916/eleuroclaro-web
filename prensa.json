@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-31T06:12:10Z",
+ "actualizado": "2026-12-31T08:12:30Z",
  "items": [
+  {
+   "t": "Las Bolsas recortan en la última sesión del año, lastradas por las actas de la Fed",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
+   "f": "2026-12-31T08:02:40Z",
+   "c": "tipos"
+  },
+  {
+   "t": "Trump impone un arancel del 15% al cobre refinado: cómo puede afectar a España",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-impone-un-arancel-15-cobre-refinado-como-puede-afectar-espana_7079348_0.html",
+   "f": "2026-12-31T07:58:36Z",
+   "c": "comercio"
+  },
+  {
+   "t": "Una educación para todos: estas fueron las historias más relevantes de Formación que te acercamos en 2026",
+   "m": "El País",
+   "u": "https://elpais.com/economia/formacion/2026-12-31/una-educacion-para-todos-estas-fueron-las-historias-mas-relevantes-de-formacion-que-te-acercamos-en-2026.html",
+   "f": "2026-12-31T06:30:00Z",
+   "c": "general"
+  },
   {
    "t": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
    "m": "La Vanguardia",
@@ -35,27 +56,6 @@
    "u": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
    "f": "2026-12-31T04:30:01Z",
    "c": "impuestos"
-  },
-  {
-   "t": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-31/ultimo-dia-para-repostar-gasolina-con-20-centimos-de-descuento-que-mas-sube-y-baja-con-el-cambio-de-ano.html",
-   "f": "2026-12-31T04:30:01Z",
-   "c": "energia"
-  },
-  {
-   "t": "Petróleo, inflación y dudas en la IA: las Bolsas sortean un campo de minas para cerrar 2026 en positivo",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-   "f": "2026-12-31T04:25:00Z",
-   "c": "energia"
-  },
-  {
-   "t": "Naturgy frena en los tribunales a Hacienda en un litigio de 400 millones por el impuesto a las energéticas",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-31/naturgy-frena-en-los-tribunales-a-hacienda-en-un-litigio-de-400-millones-por-el-impuesto-a-las-energeticas.html",
-   "f": "2026-12-31T04:15:00Z",
-   "c": "energia"
   }
  ]
 }
