@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-31T13:19:51Z",
+ "actualizado": "2026-12-31T16:12:20Z",
  "items": [
   {
-   "t": "El Ibex cierra 2026 con un alza del 12,8% y la bolsa española duplica su valor en cuatro años de subidas",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
-   "f": "2026-12-31T13:09:02Z",
+   "t": "Varios bancos italianos suspenden sus servicios digitales hasta el 4 de enero para evitar ciberataques",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261231/11720347/bancos-italianos-suspenden-servicios-digitales-4-enero-evitar-ciberataques.html",
+   "f": "2026-12-31T15:17:45Z",
+   "c": "bancos"
+  },
+  {
+   "t": "El precio del petróleo repunta más de un 5% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
+   "f": "2026-12-31T14:39:26Z",
+   "c": "energia"
+  },
+  {
+   "t": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
+   "f": "2026-12-31T14:27:37Z",
+   "c": "pensiones"
+  },
+  {
+   "t": "El Ibex 35 despide un año convulso en los 19.500 puntos tras revalorizarse un 12,8%",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ibex-subida-ano-marcada-inflacion_7079513_0.html",
+   "f": "2026-12-31T14:00:51Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-31/amper-firma-un-contrato-de-110-millones-para-fabricar-contadores-de-agua-inteligentes.html",
+   "f": "2026-12-31T13:29:10Z",
    "c": "empresas"
   },
   {
-   "t": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-   "f": "2026-12-31T13:03:19Z",
-   "c": "precios"
+   "t": "Repsol lidera el Ibex 35 con una revalorización del 84,93% en 2026",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/energia-00341/noticia-repsol-lidera-ibex-35-revalorizacion-8493-2026-20261231142712.html",
+   "f": "2026-12-31T13:27:12Z",
+   "c": "empresas"
   },
   {
-   "t": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
-   "f": "2026-12-31T12:14:14Z",
-   "c": "energia"
+   "t": "El Ibex 35 cierra 2026 con un alza del 12,79% y encadena cuatro ejercicios consecutivos de subidas",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas-20261231142332.html",
+   "f": "2026-12-31T13:23:32Z",
+   "c": "empresas"
   },
   {
-   "t": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-   "f": "2026-12-31T12:06:15Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html",
-   "f": "2026-12-31T11:55:41Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "Los peajes de las autopistas subirán el 1 de enero entre un 4,5% y un 5,6%",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/31/6b363f2ee85ecea2058b45a2.html",
-   "f": "2026-12-31T11:45:32Z",
-   "c": "general"
-  },
-  {
-   "t": "Adif limita la velocidad a 120 km/h en un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/31/6b36396021efa00e778b4599.html",
-   "f": "2026-12-31T11:31:33Z",
-   "c": "general"
-  },
-  {
-   "t": "La gasolina vuelve a repuntar tras 12 semanas a la baja a punto de concluir el descuento de 20 céntimos",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasolina-repuntar-12-semanas-baja-descuento-20-centimos_7079442_0.html",
-   "f": "2026-12-31T11:15:29Z",
-   "c": "energia"
+   "t": "El Ibex cierra 2026 con subida anual del 12,8%",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html",
+   "f": "2026-12-31T13:19:00Z",
+   "c": "empresas"
   }
  ]
 }
