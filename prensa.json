@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-31T20:12:29Z",
+ "actualizado": "2026-12-31T22:11:54Z",
  "items": [
+  {
+   "t": "El precio del petróleo repunta más de un 7% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
+   "f": "2026-12-31T21:01:56Z",
+   "c": "energia"
+  },
   {
    "t": "Varios bancos de Italia se ven obligados a paralizar sus servicios digitales hasta el 4 de enero tras un ciberataque",
    "m": "Cinco Días",
@@ -28,13 +35,6 @@
    "u": "https://www.lavanguardia.com/economia/20261231/11720347/bancos-italianos-suspenden-servicios-digitales-4-enero-evitar-ciberataques.html",
    "f": "2026-12-31T15:17:45Z",
    "c": "bancos"
-  },
-  {
-   "t": "El precio del petróleo repunta más de un 5% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
-   "f": "2026-12-31T14:39:26Z",
-   "c": "energia"
   },
   {
    "t": "Fedea constata una ralentización de las reformas del Plan de Recuperación por la falta de una mayoría estable",
