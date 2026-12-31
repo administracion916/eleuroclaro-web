@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-31T12:12:08Z",
+ "actualizado": "2026-12-31T13:19:51Z",
  "items": [
+  {
+   "t": "El Ibex cierra 2026 con un alza del 12,8% y la bolsa española duplica su valor en cuatro años de subidas",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
+   "f": "2026-12-31T13:09:02Z",
+   "c": "empresas"
+  },
+  {
+   "t": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+   "f": "2026-12-31T13:03:19Z",
+   "c": "precios"
+  },
+  {
+   "t": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+   "f": "2026-12-31T12:14:14Z",
+   "c": "energia"
+  },
   {
    "t": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
    "m": "El País",
@@ -35,27 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasolina-repuntar-12-semanas-baja-descuento-20-centimos_7079442_0.html",
    "f": "2026-12-31T11:15:29Z",
    "c": "energia"
-  },
-  {
-   "t": "Cuánto sube la pensión en el 2027: así queda la nómina de un jubilado a partir de este 1 de enero",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261231/11720145/pension-jubilado-prestacion-jubilacion-subida-1-de-enero.html",
-   "f": "2026-12-31T11:09:36Z",
-   "c": "pensiones"
-  },
-  {
-   "t": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
-   "f": "2026-12-31T11:09:22Z",
-   "c": "comercio"
-  },
-  {
-   "t": "Los fondos europeos llegan a su fin con reformas pendientes en vivienda, industria, administración y lobbies",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261231/11720159/fondos-europeos-llegan-reformas-pendientes-vivienda-industria-administracion-lobbies.html",
-   "f": "2026-12-31T10:29:31Z",
-   "c": "vivienda"
   }
  ]
 }
