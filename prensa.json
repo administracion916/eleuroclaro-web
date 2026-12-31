@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-31T08:12:30Z",
+ "actualizado": "2026-12-31T10:12:14Z",
  "items": [
+  {
+   "t": "Hacienda y el salario mínimo de 2027: qué cambia en el IRPF de los trabajadores que menos cobran",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/31/6b361566fc6c839f6e8b456e.html",
+   "f": "2026-12-31T09:08:48Z",
+   "c": "empleo"
+  },
+  {
+   "t": "España cierra un mes de diciembre con una oleada de ciberataques e incidentes de seguridad",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/31/6b361628e9cf4a8e2d8b459a.html",
+   "f": "2026-12-31T09:01:22Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "Washington veta la compra de coches chinos en Estados Unidos durante los próximos 15 años",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html",
+   "f": "2026-12-31T08:51:20Z",
+   "c": "transporte"
+  },
+  {
+   "t": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+   "f": "2026-12-31T08:47:18Z",
+   "c": "transporte"
+  },
+  {
+   "t": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
+   "f": "2026-12-31T08:16:20Z",
+   "c": "precios"
+  },
   {
    "t": "Las Bolsas recortan en la última sesión del año, lastradas por las actas de la Fed",
    "m": "Cinco Días",
@@ -21,41 +56,6 @@
    "u": "https://elpais.com/economia/formacion/2026-12-31/una-educacion-para-todos-estas-fueron-las-historias-mas-relevantes-de-formacion-que-te-acercamos-en-2026.html",
    "f": "2026-12-31T06:30:00Z",
    "c": "general"
-  },
-  {
-   "t": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
-   "f": "2026-12-31T05:38:33Z",
-   "c": "transporte"
-  },
-  {
-   "t": "Los retos de la economía española en 2027: frenándose y sin fondos europeos",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261231/11719803/retos-economia-espanola-2027-frenandose-fondos-europeos.html",
-   "f": "2026-12-31T05:00:00Z",
-   "c": "economia"
-  },
-  {
-   "t": "Labocat duplica ingresos tras comprar tres empresas",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261231/11719781/labocat-duplica-ingresos-comprar-tres-empresas.html",
-   "f": "2026-12-31T05:00:00Z",
-   "c": "empresas"
-  },
-  {
-   "t": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-   "f": "2026-12-31T04:30:01Z",
-   "c": "general"
-  },
-  {
-   "t": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
-   "f": "2026-12-31T04:30:01Z",
-   "c": "impuestos"
   }
  ]
 }
