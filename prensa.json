@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-30T22:12:05Z",
+ "actualizado": "2026-12-31T01:12:24Z",
  "items": [
+  {
+   "t": "Fracaso del almacenamiento del aceite: precios en mínimos histórico y los olivareros en pie de guerra",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/31/6b351dc7e9cf4a1d218b45aa.html",
+   "f": "2026-12-31T00:18:27Z",
+   "c": "precios"
+  },
+  {
+   "t": "Más de 3,7 millones de empleados públicos reciben la subida salarial del 4,5%: 1.800 euros más en 2027",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/31/3-7-millones-empleados-publicos-reciben-subida-salarial-4-5-1-800-euros-2027.html",
+   "f": "2026-12-31T00:10:19Z",
+   "c": "empleo"
+  },
+  {
+   "t": "Cuarta prórroga automática de los Presupuestos de 2023 a la espera del nuevo Gobierno",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2026/12/31/cuarta-prorroga-automatica-presupuestos-2023-espera-nuevo-gobierno.html",
+   "f": "2026-12-30T23:59:12Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "2027: el año del zarpazo (o del hartazgo) definitivo de la IA",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/algoritmo/2026/12/31/6b354ca1fdddff60368b456d.html",
+   "f": "2026-12-30T23:02:18Z",
+   "c": "tecnologia"
+  },
+  {
+   "t": "El detenido en Barcelona usó la IA maliciosa Artex para convertir su ordenador en \"un ejército\" de 'hackers' atacando la DGT",
+   "m": "El Mundo",
+   "u": "https://www.elmundo.es/economia/2026/12/30/6b351cfc21efa0fc288b45bb.html",
+   "f": "2026-12-30T21:41:12Z",
+   "c": "tecnologia"
+  },
   {
    "t": "Cambios en el cálculo de la jubilación: la Seguridad Social permitirá en a partir de enero descartar cuatro meses malos de cotización",
    "m": "La Vanguardia",
@@ -21,41 +56,6 @@
    "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-miembros-fed-no-dudan-necesidad-nuevas-subidas-tipos-inflacion-persistente-20261230203412.html",
    "f": "2026-12-30T19:34:12Z",
    "c": "tipos"
-  },
-  {
-   "t": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-   "m": "El País",
-   "u": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
-   "f": "2026-12-30T17:09:42Z",
-   "c": "empleo"
-  },
-  {
-   "t": "El Ibex 35 fía los 19.600 puntos a la última jornada del año con el crudo en 87 dólares el barril",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-fia-19600-puntos-ultima-jornada-ano-crudo-87-dolares-barril-20261230180137.html",
-   "f": "2026-12-30T17:01:37Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
-   "f": "2026-12-30T16:56:53Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
-   "f": "2026-12-30T16:49:11Z",
-   "c": "tipos"
-  },
-  {
-   "t": "Alexandr Wang, jefe de IA de Meta a los 29 años, llama \"retrasados\" a los humanos",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html",
-   "f": "2026-12-30T15:39:07Z",
-   "c": "tecnologia"
   }
  ]
 }
