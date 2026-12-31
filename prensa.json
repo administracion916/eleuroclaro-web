@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-31T01:12:24Z",
+ "actualizado": "2026-12-31T06:12:10Z",
  "items": [
   {
-   "t": "Fracaso del almacenamiento del aceite: precios en mínimos histórico y los olivareros en pie de guerra",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/31/6b351dc7e9cf4a1d218b45aa.html",
-   "f": "2026-12-31T00:18:27Z",
-   "c": "precios"
-  },
-  {
-   "t": "Más de 3,7 millones de empleados públicos reciben la subida salarial del 4,5%: 1.800 euros más en 2027",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/31/3-7-millones-empleados-publicos-reciben-subida-salarial-4-5-1-800-euros-2027.html",
-   "f": "2026-12-31T00:10:19Z",
-   "c": "empleo"
-  },
-  {
-   "t": "Cuarta prórroga automática de los Presupuestos de 2023 a la espera del nuevo Gobierno",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2026/12/31/cuarta-prorroga-automatica-presupuestos-2023-espera-nuevo-gobierno.html",
-   "f": "2026-12-30T23:59:12Z",
-   "c": "impuestos"
-  },
-  {
-   "t": "2027: el año del zarpazo (o del hartazgo) definitivo de la IA",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/algoritmo/2026/12/31/6b354ca1fdddff60368b456d.html",
-   "f": "2026-12-30T23:02:18Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "El detenido en Barcelona usó la IA maliciosa Artex para convertir su ordenador en \"un ejército\" de 'hackers' atacando la DGT",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/2026/12/30/6b351cfc21efa0fc288b45bb.html",
-   "f": "2026-12-30T21:41:12Z",
-   "c": "tecnologia"
-  },
-  {
-   "t": "Cambios en el cálculo de la jubilación: la Seguridad Social permitirá en a partir de enero descartar cuatro meses malos de cotización",
+   "t": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
    "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20261230/11719397/seguridad-social-permitira-descartar-partir-1-enero-cuatro-meses-malos-cotizacion-calcular-jubilacion-pca.html",
-   "f": "2026-12-30T20:25:00Z",
-   "c": "pensiones"
+   "u": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
+   "f": "2026-12-31T05:38:33Z",
+   "c": "transporte"
   },
   {
-   "t": "LVMH alcanza un acuerdo con un heredero de Hermès que reclamaba una indemnización de 14.000 millones de euros por una supuesta sustracción de acciones",
-   "m": "20minutos",
-   "u": "https://www.20minutos.es/lainformacion/empresas/lvmh-alcanza-un-acuerdo-con-un-heredero-hermes-que-reclamaba-una-indemnizacion-14-000-millones-euros-por-una-supuesta-sustraccion-acciones_7079298_0.html",
-   "f": "2026-12-30T19:54:49Z",
+   "t": "Los retos de la economía española en 2027: frenándose y sin fondos europeos",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261231/11719803/retos-economia-espanola-2027-frenandose-fondos-europeos.html",
+   "f": "2026-12-31T05:00:00Z",
+   "c": "economia"
+  },
+  {
+   "t": "Labocat duplica ingresos tras comprar tres empresas",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261231/11719781/labocat-duplica-ingresos-comprar-tres-empresas.html",
+   "f": "2026-12-31T05:00:00Z",
+   "c": "empresas"
+  },
+  {
+   "t": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
+   "f": "2026-12-31T04:30:01Z",
    "c": "general"
   },
   {
-   "t": "Los miembros de la Fed no dudan de la necesidad de nuevas subidas de tipos ante una inflación persistente",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-miembros-fed-no-dudan-necesidad-nuevas-subidas-tipos-inflacion-persistente-20261230203412.html",
-   "f": "2026-12-30T19:34:12Z",
-   "c": "tipos"
+   "t": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
+   "f": "2026-12-31T04:30:01Z",
+   "c": "impuestos"
+  },
+  {
+   "t": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
+   "m": "El País",
+   "u": "https://elpais.com/economia/2026-12-31/ultimo-dia-para-repostar-gasolina-con-20-centimos-de-descuento-que-mas-sube-y-baja-con-el-cambio-de-ano.html",
+   "f": "2026-12-31T04:30:01Z",
+   "c": "energia"
+  },
+  {
+   "t": "Petróleo, inflación y dudas en la IA: las Bolsas sortean un campo de minas para cerrar 2026 en positivo",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+   "f": "2026-12-31T04:25:00Z",
+   "c": "energia"
+  },
+  {
+   "t": "Naturgy frena en los tribunales a Hacienda en un litigio de 400 millones por el impuesto a las energéticas",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-31/naturgy-frena-en-los-tribunales-a-hacienda-en-un-litigio-de-400-millones-por-el-impuesto-a-las-energeticas.html",
+   "f": "2026-12-31T04:15:00Z",
+   "c": "energia"
   }
  ]
 }
