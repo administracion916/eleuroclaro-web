@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-31T18:13:07Z",
+ "actualizado": "2026-12-31T20:12:29Z",
  "items": [
+  {
+   "t": "Varios bancos de Italia se ven obligados a paralizar sus servicios digitales hasta el 4 de enero tras un ciberataque",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html",
+   "f": "2026-12-31T19:43:10Z",
+   "c": "bancos"
+  },
+  {
+   "t": "Trump anuncia un arancel del 15% al cobre refinado a partir del 1 de enero de 2027",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20261231/11720406/trump-anuncia-arancel-15-cobre-refinado-partir-1-enero-2027.html",
+   "f": "2026-12-31T18:18:02Z",
+   "c": "comercio"
+  },
   {
    "t": "Un mundo llevado 'al límite' empieza a contar cada dólar invertido en IA",
    "m": "El Mundo",
@@ -23,6 +37,13 @@
    "c": "energia"
   },
   {
+   "t": "Fedea constata una ralentización de las reformas del Plan de Recuperación por la falta de una mayoría estable",
+   "m": "Europa Press",
+   "u": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fedea-constata-ralentizacion-reformas-plan-recuperacion-falta-mayoria-estable-20261231152953.html",
+   "f": "2026-12-31T14:29:53Z",
+   "c": "general"
+  },
+  {
    "t": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
    "m": "Expansión",
    "u": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
@@ -35,27 +56,6 @@
    "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ibex-subida-ano-marcada-inflacion_7079513_0.html",
    "f": "2026-12-31T14:00:51Z",
    "c": "empleo"
-  },
-  {
-   "t": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
-   "m": "Cinco Días",
-   "u": "https://cincodias.elpais.com/companias/2026-12-31/amper-firma-un-contrato-de-110-millones-para-fabricar-contadores-de-agua-inteligentes.html",
-   "f": "2026-12-31T13:29:10Z",
-   "c": "empresas"
-  },
-  {
-   "t": "Repsol lidera el Ibex 35 con una revalorización del 84,93% en 2026",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/energia-00341/noticia-repsol-lidera-ibex-35-revalorizacion-8493-2026-20261231142712.html",
-   "f": "2026-12-31T13:27:12Z",
-   "c": "empresas"
-  },
-  {
-   "t": "El Ibex 35 cierra 2026 con un alza del 12,79% y encadena cuatro ejercicios consecutivos de subidas",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas-20261231142332.html",
-   "f": "2026-12-31T13:23:32Z",
-   "c": "empresas"
   }
  ]
 }
