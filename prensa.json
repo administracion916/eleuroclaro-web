@@ -1,12 +1,40 @@
 {
- "actualizado": "2027-01-01T13:51:01Z",
+ "actualizado": "2027-01-01T16:12:06Z",
  "items": [
+  {
+   "t": "SMI, IVA para autónomos e impuesto a banca: las novedades fiscales de 2027",
+   "m": "Expansión",
+   "u": "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html",
+   "f": "2027-01-01T16:05:35Z",
+   "c": "empleo"
+  },
+  {
+   "t": "CCOO destaca un \"amplio\" seguimiento en la segunda huelga de 'riders' pese a las denuncias de \"represalias\"",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html",
+   "f": "2027-01-01T13:58:05Z",
+   "c": "empleo"
+  },
   {
    "t": "El SMI sube en 2027 un 5,3%, hasta los 1.286 euros mensuales",
    "m": "El Mundo",
    "u": "https://www.elmundo.es/economia/2027/01/01/6b37a613e85eceab298b457f.html",
    "f": "2027-01-01T13:34:04Z",
    "c": "empleo"
+  },
+  {
+   "t": "El servicio universal multiplica por diez la velocidad garantizada de internet y pone fin al monopolio de Telefónica",
+   "m": "Cinco Días",
+   "u": "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html",
+   "f": "2027-01-01T13:11:34Z",
+   "c": "empresas"
+  },
+  {
+   "t": "Pekín advierte represalias por la ley de EEUU que restringe durante 15 años los vehículos conectados chinos",
+   "m": "20minutos",
+   "u": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pekin-advierte-represalias-por-ley-eeuu-que-restringe-durante-15-anos-los-vehiculos-conectados-chinos_7079638_0.html",
+   "f": "2027-01-01T13:07:43Z",
+   "c": "transporte"
   },
   {
    "t": "Cuánto suben las pensiones y el salario mínimo en 2027",
@@ -28,34 +56,6 @@
    "u": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html",
    "f": "2027-01-01T12:15:23Z",
    "c": "pensiones"
-  },
-  {
-   "t": "Casa 47 sólo logró alquilar 125 de las casi 1.600 viviendas que ofertó a precios asequibles en 2026",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/noticia-casa-47-solo-logro-alquilar-125-casi-1600-viviendas-oferto-precios-asequibles-2026-20270101125948.html",
-   "f": "2027-01-01T11:59:48Z",
-   "c": "vivienda"
-  },
-  {
-   "t": "Telefónica, Orange y Vodafone suben un 3% de media sus tarifas en 2027 y DIGI las mantiene congeladas",
-   "m": "El Mundo",
-   "u": "https://www.elmundo.es/economia/ahorro-y-consumo/2027/01/01/6b37909de85ecead2a8b4570.html",
-   "f": "2027-01-01T11:45:51Z",
-   "c": "general"
-  },
-  {
-   "t": "Calendario laboral de 2027: días festivos, fines de semana de tres días y puentes largos",
-   "m": "Expansión",
-   "u": "https://www.expansion.com/economia/2027/01/01/calendario-laboral-2027-dias-festivos-fines-semana-tres-dias-puentes-largos.html",
-   "f": "2027-01-01T11:42:16Z",
-   "c": "general"
-  },
-  {
-   "t": "CCOO destaca un amplio seguimiento en la segunda huelga del 'delivery' pese a las denuncias de represalias",
-   "m": "Europa Press",
-   "u": "https://www.europapress.es/economia/laboral-00346/noticia-ccoo-destaca-amplio-seguimiento-segunda-huelga-delivery-pese-denuncias-represalias-20270101123116.html",
-   "f": "2027-01-01T11:31:16Z",
-   "c": "empleo"
   }
  ]
 }
