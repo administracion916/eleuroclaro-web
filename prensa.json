@@ -1,6 +1,13 @@
 {
- "actualizado": "2027-01-02T06:12:03Z",
+ "actualizado": "2027-01-02T10:12:12Z",
  "items": [
+  {
+   "t": "El precio del petróleo se dispara hasta un 7% después del ataque de EE.UU. e Israel contra Irán",
+   "m": "La Vanguardia",
+   "u": "https://www.lavanguardia.com/economia/20270102/11720860/precio-petroleo-dispara-7-ataque-ee-uu-e-israel-iran.html",
+   "f": "2027-01-02T09:58:30Z",
+   "c": "energia"
+  },
   {
    "t": "Catalunya y Madrid, dos locomotoras con la productividad gripada",
    "m": "La Vanguardia",
@@ -14,13 +21,6 @@
    "u": "https://www.lavanguardia.com/economia/20270102/11720316/buenos-deseos-ano-nuevo.html",
    "f": "2027-01-02T05:00:00Z",
    "c": "general"
-  },
-  {
-   "t": "El Ibex pierde el liderazgo de bolsa más rentable de Europa a favor de Italia",
-   "m": "La Vanguardia",
-   "u": "https://www.lavanguardia.com/economia/20270102/11720314/ibex-pierde-liderazgo-bolsa-mas-rentable-europa-favor-italia.html",
-   "f": "2027-01-02T05:00:00Z",
-   "c": "empresas"
   },
   {
    "t": "¿Qué nos pasaría sin el euro?",
